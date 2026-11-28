@@ -38,6 +38,8 @@ struct KanjiDetailView: View {
                 if !item.examples.isEmpty {
                     examplesSection
                 }
+
+                ReportMistakeButton(item: item.kanji, level: level, kind: "Kanji")
             }
             .padding()
             .padding(.bottom, 90)

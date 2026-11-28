@@ -199,7 +199,7 @@ struct QuizView: View {
                 HStack {
                     Text(writing.misses >= KanjiWritingPad.hintAfter
                          ? "Follow the red stroke from the dot."
-                         : "Write the kanji, stroke by stroke.")
+                         : "Write it stroke by stroke.")
                         .font(.footnote)
                         .foregroundColor(.secondary)
 

@@ -12,6 +12,7 @@ struct ContentView: View {
 
     var body: some View {
         BottomNavbar(selectedTab: $selectedTab)
+            .reviewPrompt()
             .tint(.primary)
             .environmentObject(bookmarks)
             .environmentObject(grammarBookmarks)

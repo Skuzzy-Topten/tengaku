@@ -11,7 +11,7 @@ struct QuizQuestion: Identifiable {
     let promptIsJapanese: Bool
     /// Listening questions hide the prompt until answered and play audio instead.
     var isListening = false
-    /// Writing questions ask the user to draw this kanji instead of picking an option.
+    /// Writing questions ask the user to draw this kanji or kana instead of picking an option.
     var writeKanji: String? = nil
     /// False for practice that sits outside goals and reviews, like kana drills.
     var tracksProgress = true
@@ -57,7 +57,8 @@ enum QuizBuilder {
         return pool.shuffled().prefix(count).map { grammarQuestion($0, pool: pool, direction: .randomGrammar) }
     }
 
-    /// Builds a kana drill: read the kana and pick its romaji, or the reverse.
+    /// Builds a kana drill: read the kana and pick its romaji, pick the kana for
+    /// a romaji, or write a single kana from its romaji.
     /// Kana that share a reading (じ/ぢ, ず/づ) are deduped so answers stay unique.
     nonisolated static func makeKanaQuiz(from items: [KanaCharacter], count: Int = 15) -> [QuizQuestion] {
         let pool = deduped(items, by: \.romaji)
@@ -65,8 +66,26 @@ enum QuizBuilder {
 
         return pool.shuffled().prefix(count).map { item in
             let others = pool.filter { $0.romaji != item.romaji }.shuffled().prefix(3)
+            // Combinations like きゃ are two characters, so they stay multiple choice.
+            let canWrite = item.kana.count == 1
+            let kind = Int.random(in: 0..<(canWrite ? 3 : 2))
 
-            if Bool.random() {
+            if kind == 2 {
+                let isKatakana = item.kana.unicodeScalars.first.map { (0x30A0...0x30FF).contains($0.value) } ?? false
+                var question = QuizQuestion(
+                    learnedID: "kana-\(item.kana)",
+                    prompt: item.romaji,
+                    // The romaji alone doesn't say which script to write.
+                    reading: isKatakana ? "Write it in katakana" : "Write it in hiragana",
+                    answer: item.kana,
+                    options: ([item.kana] + others.map(\.kana)).shuffled(),
+                    speakText: item.kana,
+                    promptIsJapanese: false,
+                    tracksProgress: false
+                )
+                question.writeKanji = item.kana
+                return question
+            } else if kind == 0 {
                 return QuizQuestion(
                     learnedID: "kana-\(item.kana)",
                     prompt: item.kana,

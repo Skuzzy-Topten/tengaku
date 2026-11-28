@@ -19,6 +19,8 @@ struct SettingsView: View {
     @State private var backupDocument = BackupDocument(data: Data())
     @State private var backupMessage: String?
     @State private var showingResetConfirm = false
+    @Environment(\.openURL) private var openURL
+    @State private var emailCopied = false
 
     private var reminderTime: Binding<Date> {
         Binding(
@@ -180,10 +182,12 @@ struct SettingsView: View {
 
                 resetCard
 
+                contactCard
+
                 creditsCard
             }
             .padding()
-            .padding(.bottom, 40)
+            .padding(.bottom, 90)
             }
             .scrollEdgeEffectHidden(true, for: .bottom)
             .navigationTitle("Settings")
@@ -307,6 +311,45 @@ struct SettingsView: View {
         }
         backupMessage = "Progress reset."
         clearBackupMessageSoon()
+    }
+
+    private var contactCard: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Text("Contact")
+                .font(.subheadline.weight(.medium))
+                .foregroundColor(.primary)
+
+            Text("Found a mistake or have an idea? Send an email to \(Feedback.email).")
+                .font(.caption)
+                .foregroundColor(.secondary)
+                .fixedSize(horizontal: false, vertical: true)
+
+            Button {
+                if let url = Feedback.mailURL(subject: "TenGaku feedback") {
+                    openURL(url) { accepted in
+                        if !accepted {
+                            UIPasteboard.general.string = Feedback.email
+                            withAnimation { emailCopied = true }
+                        }
+                    }
+                }
+            } label: {
+                Text(emailCopied ? "No mail app · email copied" : "Send feedback")
+                    .font(.subheadline.weight(.medium))
+                    .foregroundStyle(Color.primary)
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 10)
+                    .overlay(Capsule().stroke(Color.primary.opacity(0.3), lineWidth: 1))
+            }
+            .buttonStyle(.plain)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .padding(.horizontal, 14)
+        .padding(.vertical, 10)
+        .overlay(
+            RoundedRectangle(cornerRadius: 6)
+                .stroke(Color.primary.opacity(0.2), lineWidth: 1)
+        )
     }
 
     private var creditsCard: some View {

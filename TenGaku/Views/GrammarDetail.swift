@@ -33,6 +33,8 @@ struct GrammarDetailView: View {
                 if !item.examples.isEmpty {
                     examplesSection
                 }
+
+                ReportMistakeButton(item: item.pattern, level: level, kind: "Grammar")
             }
             .padding()
             .padding(.bottom, 90)

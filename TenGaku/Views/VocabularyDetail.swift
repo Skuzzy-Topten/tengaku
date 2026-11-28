@@ -28,6 +28,7 @@ struct VocabularyDetailView: View {
             VStack(alignment: .leading, spacing: 20) {
                 heroSection
                 detailSection
+                ReportMistakeButton(item: item.kanji.map { "\($0)（\(item.hiragana)）" } ?? item.hiragana, level: level, kind: "Vocabulary")
             }
             .padding()
             .padding(.bottom, 90)
