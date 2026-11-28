@@ -1,9 +1,9 @@
 {
   "level": "N3",
   "description": "N3 vocabulary in a single file. Each entry has a tier (basic, intermediate, advanced) so difficulty grouping is preserved. Fields: kanji, hiragana, romaji, english, type, tier. Words with no standard kanji form have kanji set to null.",
-  "count": 702,
+  "count": 699,
   "tiers": {
-    "basic": 199,
+    "basic": 196,
     "intermediate": 390,
     "advanced": 113
   },
@@ -53,7 +53,6 @@
     { "kanji": "近づく", "hiragana": "ちかづく", "romaji": "chikazuku", "english": "to approach; to draw near", "type": "verb", "tier": "intermediate" },
     { "kanji": "散る", "hiragana": "ちる", "romaji": "chiru", "english": "to scatter; to fall (petals)", "type": "verb", "tier": "intermediate" },
     { "kanji": "捕まえる", "hiragana": "つかまえる", "romaji": "tsukamaeru", "english": "to catch; to capture", "type": "verb", "tier": "intermediate" },
-    { "kanji": "付ける", "hiragana": "つける", "romaji": "tsukeru", "english": "to attach; to turn on", "type": "verb", "tier": "basic" },
     { "kanji": "伝わる", "hiragana": "つたわる", "romaji": "tsutawaru", "english": "to be conveyed; to be transmitted", "type": "verb", "tier": "intermediate" },
     { "kanji": "積む", "hiragana": "つむ", "romaji": "tsumu", "english": "to pile up; to load", "type": "verb", "tier": "intermediate" },
     { "kanji": "溶ける", "hiragana": "とける", "romaji": "tokeru", "english": "to melt; to dissolve", "type": "verb", "tier": "intermediate" },
@@ -138,13 +137,11 @@
     { "kanji": "行動", "hiragana": "こうどう", "romaji": "koudou", "english": "action; behavior", "type": "noun", "tier": "intermediate" },
     { "kanji": "個人", "hiragana": "こじん", "romaji": "kojin", "english": "individual", "type": "noun", "tier": "intermediate" },
     { "kanji": "混雑", "hiragana": "こんざつ", "romaji": "konzatsu", "english": "congestion; crowding", "type": "noun", "tier": "advanced" },
-    { "kanji": "財布", "hiragana": "さいふ", "romaji": "saifu", "english": "wallet", "type": "noun", "tier": "basic" },
     { "kanji": "作業", "hiragana": "さぎょう", "romaji": "sagyou", "english": "work; operation", "type": "noun", "tier": "intermediate" },
     { "kanji": "荒い", "hiragana": "あらい", "romaji": "arai", "english": "rough; wild", "type": "i-adjective", "tier": "intermediate" },
     { "kanji": "偉い", "hiragana": "えらい", "romaji": "erai", "english": "great; admirable", "type": "i-adjective", "tier": "intermediate" },
     { "kanji": "幼い", "hiragana": "おさない", "romaji": "osanai", "english": "very young; childish", "type": "i-adjective", "tier": "intermediate" },
     { "kanji": "賢い", "hiragana": "かしこい", "romaji": "kashikoi", "english": "clever; wise", "type": "i-adjective", "tier": "intermediate" },
-    { "kanji": "汚い", "hiragana": "きたない", "romaji": "kitanai", "english": "dirty; messy", "type": "i-adjective", "tier": "basic" },
     { "kanji": "苦しい", "hiragana": "くるしい", "romaji": "kurushii", "english": "painful; difficult", "type": "i-adjective", "tier": "intermediate" },
     { "kanji": "濃い", "hiragana": "こい", "romaji": "koi", "english": "thick; dark; strong (taste)", "type": "i-adjective", "tier": "intermediate" },
     { "kanji": "詳しい", "hiragana": "くわしい", "romaji": "kuwashii", "english": "detailed; familiar with", "type": "i-adjective", "tier": "intermediate" },

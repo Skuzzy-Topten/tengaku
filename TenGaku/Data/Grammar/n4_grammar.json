@@ -2,7 +2,7 @@
   "level": "N4",
   "type": "grammar",
   "description": "N4 grammar points covering the standard textbook scope (Genki II / Minna no Nihongo 26-50). Each entry has the pattern, a romaji reading, meaning, formation structure, a category, a short explanation, and example sentences with kanji, hiragana, romaji, and English.",
-  "count": 49,
+  "count": 48,
   "grammar": [
     {
       "pattern": "〜たことがある",
@@ -530,17 +530,6 @@
       "explanation": "Indicates that an action takes place within the span of another ongoing state.",
       "examples": [
         { "kanji": "母が寝ている間に、掃除しました。", "hiragana": "ははがねているあいだに、そうじしました。", "romaji": "Haha ga nete iru aida ni, souji shimashita.", "english": "I cleaned while my mother was sleeping." }
-      ]
-    },
-    {
-      "pattern": "〜しか〜ない",
-      "romaji": "~ shika ~ nai",
-      "meaning": "only; nothing but (with negative)",
-      "structure": "Noun + しか + Verb (negative)",
-      "category": "particle",
-      "explanation": "Emphasizes a limited amount. Always used with a negative predicate, with a nuance of 'only this much'.",
-      "examples": [
-        { "kanji": "百円しかありません。", "hiragana": "ひゃくえんしかありません。", "romaji": "Hyaku-en shika arimasen.", "english": "I only have 100 yen." }
       ]
     }
   ]

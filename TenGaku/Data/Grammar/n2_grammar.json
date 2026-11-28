@@ -2,19 +2,8 @@
   "level": "N2",
   "type": "grammar",
   "description": "N2 grammar points covering the standard upper-intermediate scope. Each entry has the pattern, a romaji reading, meaning, formation structure, a category, a short explanation, and example sentences with kanji, hiragana, romaji, and English.",
-  "count": 50,
+  "count": 42,
   "grammar": [
-    {
-      "pattern": "〜において",
-      "romaji": "~ ni oite",
-      "meaning": "in; at; regarding (formal)",
-      "structure": "Noun + において / における",
-      "category": "place and context",
-      "explanation": "A formal way to mark the place, time, or field in which something occurs.",
-      "examples": [
-        { "kanji": "会議は大阪において開催された。", "hiragana": "かいぎはおおさかにおいてかいさいされた。", "romaji": "Kaigi wa Oosaka ni oite kaisai sareta.", "english": "The conference was held in Osaka." }
-      ]
-    },
     {
       "pattern": "〜に基づいて",
       "romaji": "~ ni motozuite",
@@ -35,28 +24,6 @@
       "explanation": "Something changes flexibly to match a condition or situation.",
       "examples": [
         { "kanji": "収入に応じて税金が決まる。", "hiragana": "しゅうにゅうにおうじてぜいきんがきまる。", "romaji": "Shuunyuu ni oujite zeikin ga kimaru.", "english": "Taxes are decided according to income." }
-      ]
-    },
-    {
-      "pattern": "〜に対して",
-      "romaji": "~ ni taishite",
-      "meaning": "toward; in contrast to",
-      "structure": "Noun + に対して",
-      "category": "target and contrast",
-      "explanation": "Marks the target of an action or attitude, or a contrast between two things.",
-      "examples": [
-        { "kanji": "質問に対して丁寧に答えた。", "hiragana": "しつもんにたいしていねいにこたえた。", "romaji": "Shitsumon ni taishite teinei ni kotaeta.", "english": "I answered the question politely." }
-      ]
-    },
-    {
-      "pattern": "〜に関して",
-      "romaji": "~ ni kanshite",
-      "meaning": "concerning; with regard to",
-      "structure": "Noun + に関して",
-      "category": "topic",
-      "explanation": "A formal way to mark the topic of discussion or thought.",
-      "examples": [
-        { "kanji": "この事件に関して調査中です。", "hiragana": "このじけんにかんしてちょうさちゅうです。", "romaji": "Kono jiken ni kanshite chousa-chuu desu.", "english": "We are investigating regarding this incident." }
       ]
     },
     {
@@ -123,17 +90,6 @@
       "explanation": "Points out that a result is unexpected given the standard implied.",
       "examples": [
         { "kanji": "値段のわりに味がいい。", "hiragana": "ねだんのわりにあじがいい。", "romaji": "Nedan no wari ni aji ga ii.", "english": "It tastes good for the price." }
-      ]
-    },
-    {
-      "pattern": "〜くせに",
-      "romaji": "~ kuse ni",
-      "meaning": "even though (with criticism)",
-      "structure": "Verb / い-adj (plain) + くせに; な-adj/Noun + な/のくせに",
-      "category": "concession",
-      "explanation": "Like のに, but always carries blame or contempt toward the subject.",
-      "examples": [
-        { "kanji": "知っているくせに、教えてくれない。", "hiragana": "しっているくせに、おしえてくれない。", "romaji": "Shitte iru kuse ni, oshiete kurenai.", "english": "Even though he knows, he won't tell me." }
       ]
     },
     {
@@ -225,17 +181,6 @@
       ]
     },
     {
-      "pattern": "〜っぽい",
-      "romaji": "~ ppoi",
-      "meaning": "-ish; tends to; looks like",
-      "structure": "Noun / Verb (masu-stem) / い-adj (drop い) + っぽい",
-      "category": "tendency",
-      "explanation": "Adds a nuance of resembling or tending toward something.",
-      "examples": [
-        { "kanji": "彼は怒りっぽい性格だ。", "hiragana": "かれはおこりっぽいせいかくだ。", "romaji": "Kare wa okorippoi seikaku da.", "english": "He has a short-tempered personality." }
-      ]
-    },
-    {
       "pattern": "〜げ",
       "romaji": "~ ge",
       "meaning": "seeming; looking (an emotion)",
@@ -313,17 +258,6 @@
       ]
     },
     {
-      "pattern": "〜わけだ",
-      "romaji": "~ wake da",
-      "meaning": "no wonder; that means",
-      "structure": "Verb / い-adj (plain) + わけだ",
-      "category": "conclusion",
-      "explanation": "Draws a logical conclusion from the situation.",
-      "examples": [
-        { "kanji": "国に帰ったのか。だから会えないわけだ。", "hiragana": "くににかえったのか。だからあえないわけだ。", "romaji": "Kuni ni kaetta no ka. Dakara aenai wake da.", "english": "He went back home? No wonder I can't meet him." }
-      ]
-    },
-    {
       "pattern": "〜どころか",
       "romaji": "~ dokoroka",
       "meaning": "far from; let alone; on the contrary",
@@ -365,17 +299,6 @@
       "explanation": "Warns of a possible negative outcome; common in news and formal writing.",
       "examples": [
         { "kanji": "午後から雨が降るおそれがあります。", "hiragana": "ごごからあめがふるおそれがあります。", "romaji": "Gogo kara ame ga furu osore ga arimasu.", "english": "There is a risk of rain from the afternoon." }
-      ]
-    },
-    {
-      "pattern": "〜に違いない",
-      "romaji": "~ ni chigai nai",
-      "meaning": "must be; surely",
-      "structure": "Verb / い-adj / Noun (plain) + に違いない",
-      "category": "certainty",
-      "explanation": "Expresses strong conviction based on evidence.",
-      "examples": [
-        { "kanji": "この字は彼が書いたに違いない。", "hiragana": "このじはかれがかいたにちがいない。", "romaji": "Kono ji wa kare ga kaita ni chigai nai.", "english": "This handwriting must be his." }
       ]
     },
     {
@@ -541,17 +464,6 @@
       "explanation": "Shows the degree of something, often with a comparison.",
       "examples": [
         { "kanji": "泣きたいほど嬉しかった。", "hiragana": "なきたいほどうれしかった。", "romaji": "Nakitai hodo ureshikatta.", "english": "I was so happy I could have cried." }
-      ]
-    },
-    {
-      "pattern": "〜ば〜ほど",
-      "romaji": "~ ba ~ hodo",
-      "meaning": "the more ... the more ...",
-      "structure": "Verb (ば-form) + Verb (dictionary) + ほど",
-      "category": "correlation",
-      "explanation": "As one thing increases, the other increases proportionally.",
-      "examples": [
-        { "kanji": "考えれば考えるほど分からなくなる。", "hiragana": "かんがえればかんがえるほどわからなくなる。", "romaji": "Kangaereba kangaeru hodo wakaranaku naru.", "english": "The more I think, the less I understand." }
       ]
     }
   ]

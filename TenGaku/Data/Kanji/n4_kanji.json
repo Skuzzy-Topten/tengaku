@@ -2,7 +2,7 @@
   "level": "N4",
   "type": "kanji",
   "description": "N4 kanji set covering the commonly cited N4 scope. Each entry has the character, English meaning(s), on'yomi (katakana) and kun'yomi (hiragana) readings, stroke count, and example words with hiragana, romaji, and English. Kanji with no commonly taught reading in a category have an empty array there.",
-  "count": 113,
+  "count": 112,
   "kanji": [
     { "kanji": "会", "meaning": ["meeting", "to meet"], "onyomi": ["カイ", "エ"], "kunyomi": ["あ"], "strokes": 6, "examples": [ { "word": "会社", "hiragana": "かいしゃ", "romaji": "kaisha", "english": "company" }, { "word": "会う", "hiragana": "あう", "romaji": "au", "english": "to meet" } ] },
     { "kanji": "社", "meaning": ["company", "shrine", "society"], "onyomi": ["シャ"], "kunyomi": ["やしろ"], "strokes": 7, "examples": [ { "word": "会社", "hiragana": "かいしゃ", "romaji": "kaisha", "english": "company" }, { "word": "社会", "hiragana": "しゃかい", "romaji": "shakai", "english": "society" } ] },
@@ -112,7 +112,6 @@
     { "kanji": "音", "meaning": ["sound", "noise"], "onyomi": ["オン", "イン"], "kunyomi": ["おと", "ね"], "strokes": 9, "examples": [ { "word": "音", "hiragana": "おと", "romaji": "oto", "english": "sound" }, { "word": "音楽", "hiragana": "おんがく", "romaji": "ongaku", "english": "music" } ] },
     { "kanji": "帰", "meaning": ["to return home"], "onyomi": ["キ"], "kunyomi": ["かえ"], "strokes": 10, "examples": [ { "word": "帰る", "hiragana": "かえる", "romaji": "kaeru", "english": "to return home" }, { "word": "帰国", "hiragana": "きこく", "romaji": "kikoku", "english": "returning to one's country" } ] },
     { "kanji": "古", "meaning": ["old"], "onyomi": ["コ"], "kunyomi": ["ふる"], "strokes": 5, "examples": [ { "word": "古い", "hiragana": "ふるい", "romaji": "furui", "english": "old" }, { "word": "中古", "hiragana": "ちゅうこ", "romaji": "chuuko", "english": "second-hand; used" } ] },
-    { "kanji": "買", "meaning": ["to buy"], "onyomi": ["バイ"], "kunyomi": ["か"], "strokes": 12, "examples": [ { "word": "買う", "hiragana": "かう", "romaji": "kau", "english": "to buy" }, { "word": "買い物", "hiragana": "かいもの", "romaji": "kaimono", "english": "shopping" } ] },
     { "kanji": "悪", "meaning": ["bad", "evil"], "onyomi": ["アク", "オ"], "kunyomi": ["わる"], "strokes": 11, "examples": [ { "word": "悪い", "hiragana": "わるい", "romaji": "warui", "english": "bad" }, { "word": "悪口", "hiragana": "わるぐち", "romaji": "waruguchi", "english": "insult; bad-mouthing" } ] },
     { "kanji": "図", "meaning": ["diagram", "drawing", "plan"], "onyomi": ["ズ", "ト"], "kunyomi": ["はか"], "strokes": 7, "examples": [ { "word": "地図", "hiragana": "ちず", "romaji": "chizu", "english": "map" }, { "word": "図書館", "hiragana": "としょかん", "romaji": "toshokan", "english": "library" } ] },
     { "kanji": "週", "meaning": ["week"], "onyomi": ["シュウ"], "kunyomi": [], "strokes": 11, "examples": [ { "word": "今週", "hiragana": "こんしゅう", "romaji": "konshuu", "english": "this week" }, { "word": "週末", "hiragana": "しゅうまつ", "romaji": "shuumatsu", "english": "weekend" } ] },

@@ -2,7 +2,7 @@
   "level": "N1",
   "type": "grammar",
   "description": "N1 grammar points covering the advanced scope. Each entry has the pattern, a romaji reading, meaning, formation structure, a category, a short explanation, and example sentences with kanji, hiragana, romaji, and English.",
-  "count": 44,
+  "count": 42,
   "grammar": [
     {
       "pattern": "〜をよそに",
@@ -170,17 +170,6 @@
       ]
     },
     {
-      "pattern": "〜まみれ",
-      "romaji": "~ mamire",
-      "meaning": "covered with (a substance)",
-      "structure": "Noun + まみれ",
-      "category": "state",
-      "explanation": "Covered all over with something dirty or messy.",
-      "examples": [
-        { "kanji": "作業の後、彼は汗まみれだった。", "hiragana": "さぎょうのあと、かれはあせまみれだった。", "romaji": "Sagyou no ato, kare wa ase mamire datta.", "english": "After the work, he was covered in sweat." }
-      ]
-    },
-    {
       "pattern": "〜ずくめ",
       "romaji": "~ zukume",
       "meaning": "entirely; nothing but",
@@ -332,17 +321,6 @@
       "explanation": "Indicates the material or basis used to create something.",
       "examples": [
         { "kanji": "この映画は実話をもとに作られた。", "hiragana": "このえいがはじつわをもとにつくられた。", "romaji": "Kono eiga wa jitsuwa o moto ni tsukurareta.", "english": "This film was made based on a true story." }
-      ]
-    },
-    {
-      "pattern": "〜をきっかけに",
-      "romaji": "~ o kikkake ni",
-      "meaning": "triggered by; using ... as an opportunity",
-      "structure": "Noun + をきっかけに",
-      "category": "trigger",
-      "explanation": "An event becomes the occasion or trigger for a change.",
-      "examples": [
-        { "kanji": "入院をきっかけに、生活を見直した。", "hiragana": "にゅういんをきっかけに、せいかつをみなおした。", "romaji": "Nyuuin o kikkake ni, seikatsu o minaoshita.", "english": "Being hospitalized prompted me to review my lifestyle." }
       ]
     },
     {

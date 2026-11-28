@@ -1,10 +1,10 @@
 {
   "level": "N2",
   "description": "N2 vocabulary in a single file. Each entry has a tier (basic, intermediate, advanced) so difficulty grouping is preserved. Fields: kanji, hiragana, romaji, english, type, tier. Words with no standard kanji form have kanji set to null.",
-  "count": 521,
+  "count": 516,
   "tiers": {
-    "basic": 81,
-    "intermediate": 285,
+    "basic": 79,
+    "intermediate": 282,
     "advanced": 155
   },
   "vocabulary": [
@@ -46,10 +46,8 @@
     { "kanji": "犠牲", "hiragana": "ぎせい", "romaji": "gisei", "english": "sacrifice; victim", "type": "noun", "tier": "advanced" },
     { "kanji": "規則", "hiragana": "きそく", "romaji": "kisoku", "english": "rule; regulation", "type": "noun", "tier": "intermediate" },
     { "kanji": "基準", "hiragana": "きじゅん", "romaji": "kijun", "english": "standard; criterion", "type": "noun", "tier": "intermediate" },
-    { "kanji": "貴重", "hiragana": "きちょう", "romaji": "kichou", "english": "precious; valuable", "type": "na-adjective", "tier": "intermediate" },
     { "kanji": "記録", "hiragana": "きろく", "romaji": "kiroku", "english": "record; documentation", "type": "noun", "tier": "basic" },
     { "kanji": "禁止", "hiragana": "きんし", "romaji": "kinshi", "english": "prohibition", "type": "noun", "tier": "intermediate" },
-    { "kanji": "偶然", "hiragana": "ぐうぜん", "romaji": "guuzen", "english": "coincidence; by chance", "type": "noun", "tier": "intermediate" },
     { "kanji": "崩す", "hiragana": "くずす", "romaji": "kuzusu", "english": "to break down; to demolish", "type": "verb", "tier": "advanced" },
     { "kanji": "工夫", "hiragana": "くふう", "romaji": "kufuu", "english": "ingenuity; devising a way", "type": "noun", "tier": "intermediate" },
     { "kanji": "区別", "hiragana": "くべつ", "romaji": "kubetsu", "english": "distinction; differentiation", "type": "noun", "tier": "intermediate" },
@@ -76,7 +74,6 @@
     { "kanji": "指摘", "hiragana": "してき", "romaji": "shiteki", "english": "pointing out; indication", "type": "noun", "tier": "advanced" },
     { "kanji": "支配", "hiragana": "しはい", "romaji": "shihai", "english": "control; domination", "type": "noun", "tier": "advanced" },
     { "kanji": "始末", "hiragana": "しまつ", "romaji": "shimatsu", "english": "management; disposal", "type": "noun", "tier": "advanced" },
-    { "kanji": "地味", "hiragana": "じみ", "romaji": "jimi", "english": "plain; sober", "type": "na-adjective", "tier": "intermediate" },
     { "kanji": "締める", "hiragana": "しめる", "romaji": "shimeru", "english": "to tighten; to fasten", "type": "verb", "tier": "intermediate" },
     { "kanji": "若干", "hiragana": "じゃっかん", "romaji": "jakkan", "english": "some; a few", "type": "adverb", "tier": "advanced" },
     { "kanji": "収穫", "hiragana": "しゅうかく", "romaji": "shuukaku", "english": "harvest", "type": "noun", "tier": "intermediate" },
@@ -326,7 +323,6 @@
     { "kanji": "実現", "hiragana": "じつげん", "romaji": "jitsugen", "english": "realization; coming true", "type": "noun", "tier": "intermediate" },
     { "kanji": "実際", "hiragana": "じっさい", "romaji": "jissai", "english": "reality; actually", "type": "noun", "tier": "basic" },
     { "kanji": "実績", "hiragana": "じっせき", "romaji": "jisseki", "english": "track record; results", "type": "noun", "tier": "advanced" },
-    { "kanji": "質問", "hiragana": "しつもん", "romaji": "shitsumon", "english": "question", "type": "noun", "tier": "basic" },
     { "kanji": "地元", "hiragana": "じもと", "romaji": "jimoto", "english": "local area; one's hometown", "type": "noun", "tier": "basic" },
     { "kanji": "就職", "hiragana": "しゅうしょく", "romaji": "shuushoku", "english": "finding employment", "type": "noun", "tier": "basic" },
     { "kanji": "集中", "hiragana": "しゅうちゅう", "romaji": "shuuchuu", "english": "concentration; focus", "type": "noun", "tier": "basic" },
@@ -489,7 +485,6 @@
     { "kanji": "敏感", "hiragana": "びんかん", "romaji": "binkan", "english": "sensitive", "type": "na-adjective", "tier": "intermediate" },
     { "kanji": "不可欠", "hiragana": "ふかけつ", "romaji": "fukaketsu", "english": "indispensable", "type": "na-adjective", "tier": "advanced" },
     { "kanji": "無責任", "hiragana": "むせきにん", "romaji": "musekinin", "english": "irresponsible", "type": "na-adjective", "tier": "intermediate" },
-    { "kanji": "有名", "hiragana": "ゆうめい", "romaji": "yuumei", "english": "famous", "type": "na-adjective", "tier": "basic" },
     { "kanji": "容易", "hiragana": "ようい", "romaji": "youi", "english": "easy; simple", "type": "na-adjective", "tier": "advanced" },
     { "kanji": "論理的", "hiragana": "ろんりてき", "romaji": "ronriteki", "english": "logical", "type": "na-adjective", "tier": "intermediate" },
     { "kanji": "幼稚", "hiragana": "ようち", "romaji": "youchi", "english": "childish; immature", "type": "na-adjective", "tier": "advanced" },

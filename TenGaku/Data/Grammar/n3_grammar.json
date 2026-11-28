@@ -2,19 +2,8 @@
   "level": "N3",
   "type": "grammar",
   "description": "N3 grammar points covering the standard intermediate scope. Each entry has the pattern, a romaji reading, meaning, formation structure, a category, a short explanation, and example sentences with kanji, hiragana, romaji, and English.",
-  "count": 49,
+  "count": 44,
   "grammar": [
-    {
-      "pattern": "〜ようになる",
-      "romaji": "~ you ni naru",
-      "meaning": "to come to; to reach the point where",
-      "structure": "Verb (dictionary/potential) + ようになる",
-      "category": "change of state",
-      "explanation": "Expresses a gradual change in habit or ability over time.",
-      "examples": [
-        { "kanji": "毎朝走るようになりました。", "hiragana": "まいあさはしるようになりました。", "romaji": "Maiasa hashiru you ni narimashita.", "english": "I've started running every morning." }
-      ]
-    },
     {
       "pattern": "〜ば〜ほど",
       "romaji": "~ ba ~ hodo",
@@ -71,17 +60,6 @@
       ]
     },
     {
-      "pattern": "〜ために",
-      "romaji": "~ tame ni",
-      "meaning": "because of; due to (reason)",
-      "structure": "Verb / い-adj (plain) + ために; Noun + のために",
-      "category": "cause and effect",
-      "explanation": "States an objective reason or cause. Also expresses purpose with volitional verbs.",
-      "examples": [
-        { "kanji": "事故のために電車が遅れています。", "hiragana": "じこのためにでんしゃがおくれています。", "romaji": "Jiko no tame ni densha ga okurete imasu.", "english": "The train is delayed because of an accident." }
-      ]
-    },
-    {
       "pattern": "〜わけだ",
       "romaji": "~ wake da",
       "meaning": "no wonder; that's why; it means that",
@@ -126,17 +104,6 @@
       ]
     },
     {
-      "pattern": "〜かもしれない",
-      "romaji": "~ kamoshirenai",
-      "meaning": "might; may; perhaps",
-      "structure": "Verb / い-adj / Noun (plain) + かもしれない",
-      "category": "certainty",
-      "explanation": "Expresses a low degree of certainty — something is possible.",
-      "examples": [
-        { "kanji": "彼はもう帰ったかもしれません。", "hiragana": "かれはもうかえったかもしれません。", "romaji": "Kare wa mou kaetta kamoshiremasen.", "english": "He might have already gone home." }
-      ]
-    },
-    {
       "pattern": "〜みたいだ",
       "romaji": "~ mitai da",
       "meaning": "seems like; looks like; is like",
@@ -167,17 +134,6 @@
       "explanation": "Used with senses to say a smell, sound, taste, or feeling is present.",
       "examples": [
         { "kanji": "台所からいいにおいがします。", "hiragana": "だいどころからいいにおいがします。", "romaji": "Daidokoro kara ii nioi ga shimasu.", "english": "A nice smell is coming from the kitchen." }
-      ]
-    },
-    {
-      "pattern": "〜し",
-      "romaji": "~ shi",
-      "meaning": "and (listing reasons); what's more",
-      "structure": "Verb / い-adj / な-adj / Noun (plain) + し",
-      "category": "listing",
-      "explanation": "Lists multiple reasons or facts, implying there may be more.",
-      "examples": [
-        { "kanji": "この部屋は広いし、明るいし、いいですね。", "hiragana": "このへやはひろいし、あかるいし、いいですね。", "romaji": "Kono heya wa hiroi shi, akarui shi, ii desu ne.", "english": "This room is spacious and bright — it's nice." }
       ]
     },
     {
@@ -321,17 +277,6 @@
       "explanation": "A more formal way to mark a topic than について.",
       "examples": [
         { "kanji": "この問題に関して意見を述べた。", "hiragana": "このもんだいにかんしていけんをのべた。", "romaji": "Kono mondai ni kanshite iken o nobeta.", "english": "I stated my opinion concerning this issue." }
-      ]
-    },
-    {
-      "pattern": "〜のに",
-      "romaji": "~ noni",
-      "meaning": "even though; despite",
-      "structure": "Verb / い-adj (plain) + のに; な-adj/Noun + なのに",
-      "category": "concession",
-      "explanation": "Expresses a result contrary to expectation, often with surprise or dissatisfaction.",
-      "examples": [
-        { "kanji": "約束したのに、彼は来なかった。", "hiragana": "やくそくしたのに、かれはこなかった。", "romaji": "Yakusoku shita noni, kare wa konakatta.", "english": "Even though he promised, he didn't come." }
       ]
     },
     {

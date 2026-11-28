@@ -1,10 +1,10 @@
 {
   "level": "N1",
   "description": "N1 vocabulary in a single file. Each entry has a tier (basic, intermediate, advanced) so difficulty grouping is preserved. Fields: kanji, hiragana, romaji, english, type, tier. Words with no standard kanji form have kanji set to null.",
-  "count": 431,
+  "count": 430,
   "tiers": {
     "basic": 9,
-    "intermediate": 198,
+    "intermediate": 197,
     "advanced": 224
   },
   "vocabulary": [
@@ -47,7 +47,6 @@
     { "kanji": "損ねる", "hiragana": "そこねる", "romaji": "sokoneru", "english": "to harm; to spoil", "type": "verb", "tier": "intermediate" },
     { "kanji": "翻る", "hiragana": "ひるがえる", "romaji": "hirugaeru", "english": "to flip over; to wave", "type": "verb", "tier": "advanced" },
     { "kanji": "賜る", "hiragana": "たまわる", "romaji": "tamawaru", "english": "to be granted (humble)", "type": "verb", "tier": "advanced" },
-    { "kanji": "妨げる", "hiragana": "さまたげる", "romaji": "samatageru", "english": "to hinder; to obstruct", "type": "verb", "tier": "intermediate" },
     { "kanji": "意図", "hiragana": "いと", "romaji": "ito", "english": "intention", "type": "noun", "tier": "intermediate" },
     { "kanji": "委託", "hiragana": "いたく", "romaji": "itaku", "english": "consignment; entrustment", "type": "noun", "tier": "advanced" },
     { "kanji": "一括", "hiragana": "いっかつ", "romaji": "ikkatsu", "english": "lump sum; batch", "type": "noun", "tier": "advanced" },

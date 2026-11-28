@@ -2,7 +2,7 @@
   "level": "N3",
   "type": "kanji",
   "description": "N3 kanji set covering common intermediate characters. Each entry has the character, English meaning(s), on'yomi (katakana) and kun'yomi (hiragana) readings, stroke count, and example words with hiragana, romaji, and English. Kanji with no commonly taught reading in a category have an empty array there.",
-  "count": 100,
+  "count": 99,
   "kanji": [
     { "kanji": "政", "meaning": ["government", "politics"], "onyomi": ["セイ", "ショウ"], "kunyomi": ["まつりごと"], "strokes": 9, "examples": [ { "word": "政治", "hiragana": "せいじ", "romaji": "seiji", "english": "politics" }, { "word": "政府", "hiragana": "せいふ", "romaji": "seifu", "english": "government" } ] },
     { "kanji": "議", "meaning": ["deliberation", "discussion"], "onyomi": ["ギ"], "kunyomi": [], "strokes": 20, "examples": [ { "word": "会議", "hiragana": "かいぎ", "romaji": "kaigi", "english": "meeting; conference" }, { "word": "議論", "hiragana": "ぎろん", "romaji": "giron", "english": "argument; discussion" } ] },
@@ -53,7 +53,6 @@
     { "kanji": "券", "meaning": ["ticket", "certificate"], "onyomi": ["ケン"], "kunyomi": [], "strokes": 8, "examples": [ { "word": "券", "hiragana": "けん", "romaji": "ken", "english": "ticket" }, { "word": "入場券", "hiragana": "にゅうじょうけん", "romaji": "nyuujouken", "english": "admission ticket" } ] },
     { "kanji": "額", "meaning": ["amount", "forehead", "framed picture"], "onyomi": ["ガク"], "kunyomi": ["ひたい"], "strokes": 18, "examples": [ { "word": "金額", "hiragana": "きんがく", "romaji": "kingaku", "english": "amount of money" }, { "word": "額", "hiragana": "ひたい", "romaji": "hitai", "english": "forehead" } ] },
     { "kanji": "単", "meaning": ["single", "simple"], "onyomi": ["タン"], "kunyomi": [], "strokes": 9, "examples": [ { "word": "単語", "hiragana": "たんご", "romaji": "tango", "english": "word; vocabulary" }, { "word": "簡単", "hiragana": "かんたん", "romaji": "kantan", "english": "simple; easy" } ] },
-    { "kanji": "語", "meaning": ["language", "word", "to talk"], "onyomi": ["ゴ"], "kunyomi": ["かた"], "strokes": 14, "examples": [ { "word": "日本語", "hiragana": "にほんご", "romaji": "nihongo", "english": "Japanese language" }, { "word": "単語", "hiragana": "たんご", "romaji": "tango", "english": "word; vocabulary" } ] },
     { "kanji": "説", "meaning": ["theory", "explanation"], "onyomi": ["セツ", "ゼイ"], "kunyomi": ["と"], "strokes": 14, "examples": [ { "word": "説明", "hiragana": "せつめい", "romaji": "setsumei", "english": "explanation" }, { "word": "小説", "hiragana": "しょうせつ", "romaji": "shousetsu", "english": "novel" } ] },
     { "kanji": "論", "meaning": ["argument", "theory"], "onyomi": ["ロン"], "kunyomi": [], "strokes": 15, "examples": [ { "word": "議論", "hiragana": "ぎろん", "romaji": "giron", "english": "argument; discussion" }, { "word": "論文", "hiragana": "ろんぶん", "romaji": "ronbun", "english": "thesis; paper" } ] },
     { "kanji": "例", "meaning": ["example", "custom"], "onyomi": ["レイ"], "kunyomi": ["たと"], "strokes": 8, "examples": [ { "word": "例", "hiragana": "れい", "romaji": "rei", "english": "example" }, { "word": "例えば", "hiragana": "たとえば", "romaji": "tatoeba", "english": "for example" } ] },
