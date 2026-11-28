@@ -1,0 +1,558 @@
+{
+  "level": "N2",
+  "type": "grammar",
+  "description": "N2 grammar points covering the standard upper-intermediate scope. Each entry has the pattern, a romaji reading, meaning, formation structure, a category, a short explanation, and example sentences with kanji, hiragana, romaji, and English.",
+  "count": 50,
+  "grammar": [
+    {
+      "pattern": "〜において",
+      "romaji": "~ ni oite",
+      "meaning": "in; at; regarding (formal)",
+      "structure": "Noun + において / における",
+      "category": "place and context",
+      "explanation": "A formal way to mark the place, time, or field in which something occurs.",
+      "examples": [
+        { "kanji": "会議は大阪において開催された。", "hiragana": "かいぎはおおさかにおいてかいさいされた。", "romaji": "Kaigi wa Oosaka ni oite kaisai sareta.", "english": "The conference was held in Osaka." }
+      ]
+    },
+    {
+      "pattern": "〜に基づいて",
+      "romaji": "~ ni motozuite",
+      "meaning": "based on; on the basis of",
+      "structure": "Noun + に基づいて",
+      "category": "basis",
+      "explanation": "Indicates that something is done using a particular basis or foundation.",
+      "examples": [
+        { "kanji": "事実に基づいて話してください。", "hiragana": "じじつにもとづいてはなしてください。", "romaji": "Jijitsu ni motozuite hanashite kudasai.", "english": "Please speak based on the facts." }
+      ]
+    },
+    {
+      "pattern": "〜に応じて",
+      "romaji": "~ ni oujite",
+      "meaning": "in accordance with; depending on",
+      "structure": "Noun + に応じて",
+      "category": "correspondence",
+      "explanation": "Something changes flexibly to match a condition or situation.",
+      "examples": [
+        { "kanji": "収入に応じて税金が決まる。", "hiragana": "しゅうにゅうにおうじてぜいきんがきまる。", "romaji": "Shuunyuu ni oujite zeikin ga kimaru.", "english": "Taxes are decided according to income." }
+      ]
+    },
+    {
+      "pattern": "〜に対して",
+      "romaji": "~ ni taishite",
+      "meaning": "toward; in contrast to",
+      "structure": "Noun + に対して",
+      "category": "target and contrast",
+      "explanation": "Marks the target of an action or attitude, or a contrast between two things.",
+      "examples": [
+        { "kanji": "質問に対して丁寧に答えた。", "hiragana": "しつもんにたいしていねいにこたえた。", "romaji": "Shitsumon ni taishite teinei ni kotaeta.", "english": "I answered the question politely." }
+      ]
+    },
+    {
+      "pattern": "〜に関して",
+      "romaji": "~ ni kanshite",
+      "meaning": "concerning; with regard to",
+      "structure": "Noun + に関して",
+      "category": "topic",
+      "explanation": "A formal way to mark the topic of discussion or thought.",
+      "examples": [
+        { "kanji": "この事件に関して調査中です。", "hiragana": "このじけんにかんしてちょうさちゅうです。", "romaji": "Kono jiken ni kanshite chousa-chuu desu.", "english": "We are investigating regarding this incident." }
+      ]
+    },
+    {
+      "pattern": "〜にとって",
+      "romaji": "~ ni totte",
+      "meaning": "for; to (from the standpoint of)",
+      "structure": "Noun + にとって",
+      "category": "standpoint",
+      "explanation": "Presents a matter from someone's point of view or standpoint.",
+      "examples": [
+        { "kanji": "私にとって家族が一番大切です。", "hiragana": "わたしにとってかぞくがいちばんたいせつです。", "romaji": "Watashi ni totte kazoku ga ichiban taisetsu desu.", "english": "For me, family is the most important thing." }
+      ]
+    },
+    {
+      "pattern": "〜に加えて",
+      "romaji": "~ ni kuwaete",
+      "meaning": "in addition to",
+      "structure": "Noun + に加えて",
+      "category": "addition",
+      "explanation": "Adds a further item on top of an existing one.",
+      "examples": [
+        { "kanji": "風に加えて雨も強くなってきた。", "hiragana": "かぜにくわえてあめもつよくなってきた。", "romaji": "Kaze ni kuwaete ame mo tsuyoku natte kita.", "english": "In addition to the wind, the rain has grown stronger." }
+      ]
+    },
+    {
+      "pattern": "〜反面",
+      "romaji": "~ hanmen",
+      "meaning": "on the other hand; while",
+      "structure": "Verb / い-adj (plain) + 反面; な-adj + な反面",
+      "category": "contrast",
+      "explanation": "Presents two contrasting aspects of the same thing.",
+      "examples": [
+        { "kanji": "この仕事は給料がいい反面、忙しい。", "hiragana": "このしごとはきゅうりょうがいいはんめん、いそがしい。", "romaji": "Kono shigoto wa kyuuryou ga ii hanmen, isogashii.", "english": "This job pays well, but on the other hand it's busy." }
+      ]
+    },
+    {
+      "pattern": "〜一方で",
+      "romaji": "~ ippou de",
+      "meaning": "on one hand; meanwhile",
+      "structure": "Verb / い-adj (plain) + 一方で",
+      "category": "contrast",
+      "explanation": "Contrasts two coexisting situations or trends.",
+      "examples": [
+        { "kanji": "都市の人口が増える一方で、田舎は減っている。", "hiragana": "としのじんこうがふえるいっぽうで、いなかはへっている。", "romaji": "Toshi no jinkou ga fueru ippou de, inaka wa hette iru.", "english": "While city populations grow, rural ones are shrinking." }
+      ]
+    },
+    {
+      "pattern": "〜にもかかわらず",
+      "romaji": "~ nimo kakawarazu",
+      "meaning": "in spite of; despite",
+      "structure": "Verb / い-adj / Noun (plain) + にもかかわらず",
+      "category": "concession",
+      "explanation": "Expresses that a result occurs contrary to what the condition would suggest.",
+      "examples": [
+        { "kanji": "努力したにもかかわらず、失敗した。", "hiragana": "どりょくしたにもかかわらず、しっぱいした。", "romaji": "Doryoku shita nimo kakawarazu, shippai shita.", "english": "Despite my efforts, I failed." }
+      ]
+    },
+    {
+      "pattern": "〜わりに",
+      "romaji": "~ wari ni",
+      "meaning": "considering; despite; for (comparatively)",
+      "structure": "Verb / い-adj (plain) + わりに; な-adj + なわりに; Noun + のわりに",
+      "category": "contrast",
+      "explanation": "Points out that a result is unexpected given the standard implied.",
+      "examples": [
+        { "kanji": "値段のわりに味がいい。", "hiragana": "ねだんのわりにあじがいい。", "romaji": "Nedan no wari ni aji ga ii.", "english": "It tastes good for the price." }
+      ]
+    },
+    {
+      "pattern": "〜くせに",
+      "romaji": "~ kuse ni",
+      "meaning": "even though (with criticism)",
+      "structure": "Verb / い-adj (plain) + くせに; な-adj/Noun + な/のくせに",
+      "category": "concession",
+      "explanation": "Like のに, but always carries blame or contempt toward the subject.",
+      "examples": [
+        { "kanji": "知っているくせに、教えてくれない。", "hiragana": "しっているくせに、おしえてくれない。", "romaji": "Shitte iru kuse ni, oshiete kurenai.", "english": "Even though he knows, he won't tell me." }
+      ]
+    },
+    {
+      "pattern": "〜次第",
+      "romaji": "~ shidai",
+      "meaning": "as soon as; depending on",
+      "structure": "Verb (masu-stem) + 次第; Noun + 次第",
+      "category": "condition",
+      "explanation": "With a verb stem, 'as soon as'; with a noun, 'depending on'.",
+      "examples": [
+        { "kanji": "準備ができ次第、出発します。", "hiragana": "じゅんびができしだい、しゅっぱつします。", "romaji": "Junbi ga deki shidai, shuppatsu shimasu.", "english": "We'll depart as soon as preparations are done." }
+      ]
+    },
+    {
+      "pattern": "〜わけにはいかない",
+      "romaji": "~ wake niwa ikanai",
+      "meaning": "cannot (for social/moral reasons)",
+      "structure": "Verb (dictionary) + わけにはいかない",
+      "category": "impossibility",
+      "explanation": "Expresses that one cannot do something due to circumstances or obligation.",
+      "examples": [
+        { "kanji": "大事な会議だから、休むわけにはいかない。", "hiragana": "だいじなかいぎだから、やすむわけにはいかない。", "romaji": "Daiji na kaigi dakara, yasumu wake niwa ikanai.", "english": "It's an important meeting, so I can't take the day off." }
+      ]
+    },
+    {
+      "pattern": "〜ざるを得ない",
+      "romaji": "~ zaru o enai",
+      "meaning": "cannot help but; have no choice but to",
+      "structure": "Verb (ない-stem) + ざるを得ない (する→せざるを得ない)",
+      "category": "inevitability",
+      "explanation": "Expresses that one is forced to do something against their will.",
+      "examples": [
+        { "kanji": "上司の命令だから、従わざるを得ない。", "hiragana": "じょうしのめいれいだから、したがわざるをえない。", "romaji": "Joushi no meirei dakara, shitagawazaru o enai.", "english": "It's the boss's order, so I have no choice but to obey." }
+      ]
+    },
+    {
+      "pattern": "〜ないことには",
+      "romaji": "~ nai koto niwa",
+      "meaning": "unless; without doing",
+      "structure": "Verb (ない-form) + ことには",
+      "category": "condition",
+      "explanation": "Nothing can proceed unless the condition is met.",
+      "examples": [
+        { "kanji": "やってみないことには、分からない。", "hiragana": "やってみないことには、わからない。", "romaji": "Yatte minai koto niwa, wakaranai.", "english": "Unless you try it, you won't know." }
+      ]
+    },
+    {
+      "pattern": "〜うえで",
+      "romaji": "~ ue de",
+      "meaning": "after; upon; in the process of",
+      "structure": "Verb (plain past) / Noun + の + 上で",
+      "category": "sequence",
+      "explanation": "Do the second action after completing the first, often deliberately.",
+      "examples": [
+        { "kanji": "よく考えた上で、決めます。", "hiragana": "よくかんがえたうえで、きめます。", "romaji": "Yoku kangaeta ue de, kimemasu.", "english": "I'll decide after thinking it over carefully." }
+      ]
+    },
+    {
+      "pattern": "〜上に",
+      "romaji": "~ ue ni",
+      "meaning": "on top of; in addition to",
+      "structure": "Verb / い-adj (plain) + 上に; な-adj + な上に",
+      "category": "addition",
+      "explanation": "Adds a further point, usually of the same positive or negative tone.",
+      "examples": [
+        { "kanji": "この店は安い上に、美味しい。", "hiragana": "このみせはやすいうえに、おいしい。", "romaji": "Kono mise wa yasui ue ni, oishii.", "english": "This shop is cheap, and tasty on top of that." }
+      ]
+    },
+    {
+      "pattern": "〜たびに",
+      "romaji": "~ tabi ni",
+      "meaning": "every time; whenever",
+      "structure": "Verb (dictionary) / Noun + の + たびに",
+      "category": "frequency",
+      "explanation": "Each time one thing happens, another regularly follows.",
+      "examples": [
+        { "kanji": "彼に会うたびに、元気をもらう。", "hiragana": "かれにあうたびに、げんきをもらう。", "romaji": "Kare ni au tabi ni, genki o morau.", "english": "Every time I meet him, I get energized." }
+      ]
+    },
+    {
+      "pattern": "〜かのように",
+      "romaji": "~ ka no you ni",
+      "meaning": "as if; as though",
+      "structure": "Verb / い-adj / Noun (plain) + かのように",
+      "category": "simile",
+      "explanation": "Describes something as if it were a (contrary-to-fact) situation.",
+      "examples": [
+        { "kanji": "彼は何も知らないかのように話した。", "hiragana": "かれはなにもしらないかのようにはなした。", "romaji": "Kare wa nani mo shiranai ka no you ni hanashita.", "english": "He spoke as if he knew nothing." }
+      ]
+    },
+    {
+      "pattern": "〜っぽい",
+      "romaji": "~ ppoi",
+      "meaning": "-ish; tends to; looks like",
+      "structure": "Noun / Verb (masu-stem) / い-adj (drop い) + っぽい",
+      "category": "tendency",
+      "explanation": "Adds a nuance of resembling or tending toward something.",
+      "examples": [
+        { "kanji": "彼は怒りっぽい性格だ。", "hiragana": "かれはおこりっぽいせいかくだ。", "romaji": "Kare wa okorippoi seikaku da.", "english": "He has a short-tempered personality." }
+      ]
+    },
+    {
+      "pattern": "〜げ",
+      "romaji": "~ ge",
+      "meaning": "seeming; looking (an emotion)",
+      "structure": "い-adj (drop い) / な-adj + げ",
+      "category": "appearance",
+      "explanation": "Adds a nuance of 'appearing to feel' something, based on the person's look.",
+      "examples": [
+        { "kanji": "子供が寂しげな顔をしていた。", "hiragana": "こどもがさびしげなかおをしていた。", "romaji": "Kodomo ga sabishige na kao o shite ita.", "english": "The child had a lonely-looking face." }
+      ]
+    },
+    {
+      "pattern": "〜だらけ",
+      "romaji": "~ darake",
+      "meaning": "covered in; full of (negative)",
+      "structure": "Noun + だらけ",
+      "category": "abundance",
+      "explanation": "Emphasizes that something is covered in or full of an unpleasant thing.",
+      "examples": [
+        { "kanji": "彼の作文は間違いだらけだ。", "hiragana": "かれのさくぶんはまちがいだらけだ。", "romaji": "Kare no sakubun wa machigai darake da.", "english": "His essay is full of mistakes." }
+      ]
+    },
+    {
+      "pattern": "〜まみれ",
+      "romaji": "~ mamire",
+      "meaning": "covered with (a substance)",
+      "structure": "Noun + まみれ",
+      "category": "abundance",
+      "explanation": "Indicates being covered with a dirty or sticky substance (mud, sweat, blood).",
+      "examples": [
+        { "kanji": "子供は泥まみれになって遊んだ。", "hiragana": "こどもはどろまみれになってあそんだ。", "romaji": "Kodomo wa doro mamire ni natte asonda.", "english": "The child played until covered in mud." }
+      ]
+    },
+    {
+      "pattern": "〜きり",
+      "romaji": "~ kiri",
+      "meaning": "only; since (with no change after)",
+      "structure": "Verb (plain past) + きり; Noun + きり",
+      "category": "limitation",
+      "explanation": "Marks the last time something happened, with no follow-up since.",
+      "examples": [
+        { "kanji": "彼とは去年会ったきりだ。", "hiragana": "かれとはきょねんあったきりだ。", "romaji": "Kare to wa kyonen atta kiri da.", "english": "I haven't seen him since we met last year." }
+      ]
+    },
+    {
+      "pattern": "〜てばかりいる",
+      "romaji": "~ te bakari iru",
+      "meaning": "to do nothing but",
+      "structure": "Verb (te-form) + ばかりいる",
+      "category": "limitation",
+      "explanation": "Criticizes someone for constantly doing only one thing.",
+      "examples": [
+        { "kanji": "弟は寝てばかりいる。", "hiragana": "おとうとはねてばかりいる。", "romaji": "Otouto wa nete bakari iru.", "english": "My little brother does nothing but sleep." }
+      ]
+    },
+    {
+      "pattern": "〜ものだ",
+      "romaji": "~ mono da",
+      "meaning": "used to; should; it's natural that",
+      "structure": "Verb / い-adj (plain) + ものだ",
+      "category": "generalization",
+      "explanation": "Expresses a general truth, strong feeling, or nostalgic recollection.",
+      "examples": [
+        { "kanji": "子供の頃、よく川で泳いだものだ。", "hiragana": "こどものころ、よくかわでおよいだものだ。", "romaji": "Kodomo no koro, yoku kawa de oyoida mono da.", "english": "When I was a child, I used to swim in the river a lot." }
+      ]
+    },
+    {
+      "pattern": "〜ものだから",
+      "romaji": "~ mono dakara",
+      "meaning": "because; the reason is (excuse)",
+      "structure": "Verb / い-adj (plain) + ものだから",
+      "category": "reason",
+      "explanation": "Gives a reason or excuse, often defensively.",
+      "examples": [
+        { "kanji": "道が混んでいたものだから、遅れました。", "hiragana": "みちがこんでいたものだから、おくれました。", "romaji": "Michi ga konde ita mono dakara, okuremashita.", "english": "Because the roads were crowded, I was late." }
+      ]
+    },
+    {
+      "pattern": "〜わけだ",
+      "romaji": "~ wake da",
+      "meaning": "no wonder; that means",
+      "structure": "Verb / い-adj (plain) + わけだ",
+      "category": "conclusion",
+      "explanation": "Draws a logical conclusion from the situation.",
+      "examples": [
+        { "kanji": "国に帰ったのか。だから会えないわけだ。", "hiragana": "くににかえったのか。だからあえないわけだ。", "romaji": "Kuni ni kaetta no ka. Dakara aenai wake da.", "english": "He went back home? No wonder I can't meet him." }
+      ]
+    },
+    {
+      "pattern": "〜どころか",
+      "romaji": "~ dokoroka",
+      "meaning": "far from; let alone; on the contrary",
+      "structure": "Verb / い-adj / Noun (plain) + どころか",
+      "category": "contrast",
+      "explanation": "Denies expectation strongly — the reality is the opposite or far beyond.",
+      "examples": [
+        { "kanji": "貯金するどころか、借金がある。", "hiragana": "ちょきんするどころか、しゃっきんがある。", "romaji": "Chokin suru dokoroka, shakkin ga aru.", "english": "Far from saving money, I have debt." }
+      ]
+    },
+    {
+      "pattern": "〜からには",
+      "romaji": "~ kara niwa",
+      "meaning": "now that; since (with resolve)",
+      "structure": "Verb / い-adj (plain) + からには",
+      "category": "reason",
+      "explanation": "Given that something is the case, a natural obligation or resolve follows.",
+      "examples": [
+        { "kanji": "約束したからには、必ず守る。", "hiragana": "やくそくしたからには、かならずまもる。", "romaji": "Yakusoku shita kara niwa, kanarazu mamoru.", "english": "Now that I've promised, I'll definitely keep it." }
+      ]
+    },
+    {
+      "pattern": "〜以上",
+      "romaji": "~ ijou",
+      "meaning": "now that; since; as long as",
+      "structure": "Verb / い-adj (plain) + 以上（は）",
+      "category": "reason",
+      "explanation": "Similar to からには — a fact leads to a logical or moral consequence.",
+      "examples": [
+        { "kanji": "引き受けた以上、最後までやります。", "hiragana": "ひきうけたいじょう、さいごまでやります。", "romaji": "Hikiuketa ijou, saigo made yarimasu.", "english": "Since I took it on, I'll see it through to the end." }
+      ]
+    },
+    {
+      "pattern": "〜おそれがある",
+      "romaji": "~ osore ga aru",
+      "meaning": "there is a risk/fear that",
+      "structure": "Verb (dictionary) / Noun + の + おそれがある",
+      "category": "risk",
+      "explanation": "Warns of a possible negative outcome; common in news and formal writing.",
+      "examples": [
+        { "kanji": "午後から雨が降るおそれがあります。", "hiragana": "ごごからあめがふるおそれがあります。", "romaji": "Gogo kara ame ga furu osore ga arimasu.", "english": "There is a risk of rain from the afternoon." }
+      ]
+    },
+    {
+      "pattern": "〜に違いない",
+      "romaji": "~ ni chigai nai",
+      "meaning": "must be; surely",
+      "structure": "Verb / い-adj / Noun (plain) + に違いない",
+      "category": "certainty",
+      "explanation": "Expresses strong conviction based on evidence.",
+      "examples": [
+        { "kanji": "この字は彼が書いたに違いない。", "hiragana": "このじはかれがかいたにちがいない。", "romaji": "Kono ji wa kare ga kaita ni chigai nai.", "english": "This handwriting must be his." }
+      ]
+    },
+    {
+      "pattern": "〜に決まっている",
+      "romaji": "~ ni kimatte iru",
+      "meaning": "surely; bound to be; of course",
+      "structure": "Verb / い-adj / Noun (plain) + に決まっている",
+      "category": "certainty",
+      "explanation": "Expresses the speaker's strong confidence that something is obviously so.",
+      "examples": [
+        { "kanji": "そんな話、うそに決まっている。", "hiragana": "そんなはなし、うそにきまっている。", "romaji": "Sonna hanashi, uso ni kimatte iru.", "english": "A story like that is surely a lie." }
+      ]
+    },
+    {
+      "pattern": "〜っこない",
+      "romaji": "~ kkonai",
+      "meaning": "there's no way; will never (casual)",
+      "structure": "Verb (masu-stem) + っこない",
+      "category": "certainty",
+      "explanation": "A casual, emphatic denial that something could happen.",
+      "examples": [
+        { "kanji": "そんなに早く終わりっこない。", "hiragana": "そんなにはやくおわりっこない。", "romaji": "Sonna ni hayaku owarikkonai.", "english": "There's no way it'll finish that quickly." }
+      ]
+    },
+    {
+      "pattern": "〜得る",
+      "romaji": "~ uru / eru",
+      "meaning": "can; possible to",
+      "structure": "Verb (masu-stem) + 得る",
+      "category": "possibility",
+      "explanation": "A formal expression of possibility; 'it is possible to ~'.",
+      "examples": [
+        { "kanji": "誰にでも起こり得ることだ。", "hiragana": "だれにでもおこりうることだ。", "romaji": "Dare ni demo okoriuru koto da.", "english": "It's something that can happen to anyone." }
+      ]
+    },
+    {
+      "pattern": "〜かねる",
+      "romaji": "~ kaneru",
+      "meaning": "cannot; find it hard to (polite)",
+      "structure": "Verb (masu-stem) + かねる",
+      "category": "impossibility",
+      "explanation": "A polite, formal way to say one is unable to do something.",
+      "examples": [
+        { "kanji": "その件についてはお答えしかねます。", "hiragana": "そのけんについてはおこたえしかねます。", "romaji": "Sono ken ni tsuite wa okotae shikanemasu.", "english": "I'm unable to answer regarding that matter." }
+      ]
+    },
+    {
+      "pattern": "〜かねない",
+      "romaji": "~ kanenai",
+      "meaning": "might well (do something bad)",
+      "structure": "Verb (masu-stem) + かねない",
+      "category": "risk",
+      "explanation": "Warns that a negative outcome is quite possible.",
+      "examples": [
+        { "kanji": "そんな運転では事故を起こしかねない。", "hiragana": "そんなうんてんではじこをおこしかねない。", "romaji": "Sonna unten dewa jiko o okoshikanenai.", "english": "With driving like that, you might well cause an accident." }
+      ]
+    },
+    {
+      "pattern": "〜ぬきで",
+      "romaji": "~ nuki de",
+      "meaning": "without; leaving out",
+      "structure": "Noun + ぬきで",
+      "category": "exclusion",
+      "explanation": "Do something while omitting or skipping something normally included.",
+      "examples": [
+        { "kanji": "冗談ぬきで、真面目に話そう。", "hiragana": "じょうだんぬきで、まじめにはなそう。", "romaji": "Joudan nuki de, majime ni hanasou.", "english": "Joking aside, let's talk seriously." }
+      ]
+    },
+    {
+      "pattern": "〜をきっかけに",
+      "romaji": "~ o kikkake ni",
+      "meaning": "triggered by; with ... as a start",
+      "structure": "Noun + をきっかけに",
+      "category": "trigger",
+      "explanation": "Marks an event that becomes the occasion or trigger for a change.",
+      "examples": [
+        { "kanji": "留学をきっかけに、料理を始めた。", "hiragana": "りゅうがくをきっかけに、りょうりをはじめた。", "romaji": "Ryuugaku o kikkake ni, ryouri o hajimeta.", "english": "Studying abroad was what got me into cooking." }
+      ]
+    },
+    {
+      "pattern": "〜をはじめ",
+      "romaji": "~ o hajime",
+      "meaning": "starting with; including (as a prime example)",
+      "structure": "Noun + をはじめ（として）",
+      "category": "example",
+      "explanation": "Gives a representative example, implying others follow.",
+      "examples": [
+        { "kanji": "東京をはじめ、多くの都市で開催される。", "hiragana": "とうきょうをはじめ、おおくのとしでかいさいされる。", "romaji": "Toukyou o hajime, ooku no toshi de kaisai sareru.", "english": "It will be held in many cities, starting with Tokyo." }
+      ]
+    },
+    {
+      "pattern": "〜をこめて",
+      "romaji": "~ o komete",
+      "meaning": "with (feeling); putting ... into",
+      "structure": "Noun + をこめて",
+      "category": "manner",
+      "explanation": "Do something while pouring a feeling or emotion into it.",
+      "examples": [
+        { "kanji": "心をこめて手紙を書いた。", "hiragana": "こころをこめててがみをかいた。", "romaji": "Kokoro o komete tegami o kaita.", "english": "I wrote the letter with all my heart." }
+      ]
+    },
+    {
+      "pattern": "〜通り",
+      "romaji": "~ toori",
+      "meaning": "just as; in the way that",
+      "structure": "Verb (plain) / Noun + の + 通り",
+      "category": "manner",
+      "explanation": "Something happens exactly as described or expected.",
+      "examples": [
+        { "kanji": "説明書の通りに組み立てた。", "hiragana": "せつめいしょのとおりにくみたてた。", "romaji": "Setsumeisho no toori ni kumitateta.", "english": "I assembled it just as the manual said." }
+      ]
+    },
+    {
+      "pattern": "〜ついでに",
+      "romaji": "~ tsuide ni",
+      "meaning": "while at it; on the occasion of",
+      "structure": "Verb (plain) / Noun + の + ついでに",
+      "category": "opportunity",
+      "explanation": "Do a second thing while taking the opportunity of the first.",
+      "examples": [
+        { "kanji": "買い物のついでに、郵便局に寄った。", "hiragana": "かいもののついでに、ゆうびんきょくによった。", "romaji": "Kaimono no tsuide ni, yuubinkyoku ni yotta.", "english": "While out shopping, I dropped by the post office." }
+      ]
+    },
+    {
+      "pattern": "〜最中に",
+      "romaji": "~ saichuu ni",
+      "meaning": "in the middle of; right when",
+      "structure": "Verb (ている) / Noun + の + 最中に",
+      "category": "time",
+      "explanation": "Something happens at the very height or middle of an ongoing action.",
+      "examples": [
+        { "kanji": "会議の最中に電話が鳴った。", "hiragana": "かいぎのさいちゅうにでんわがなった。", "romaji": "Kaigi no saichuu ni denwa ga natta.", "english": "The phone rang right in the middle of the meeting." }
+      ]
+    },
+    {
+      "pattern": "〜あまり",
+      "romaji": "~ amari",
+      "meaning": "so much that; out of (excess emotion)",
+      "structure": "Verb (dictionary/past) / Noun + の + あまり",
+      "category": "cause",
+      "explanation": "An excessive degree of something causes a particular result.",
+      "examples": [
+        { "kanji": "驚きのあまり、声が出なかった。", "hiragana": "おどろきのあまり、こえがでなかった。", "romaji": "Odoroki no amari, koe ga denakatta.", "english": "I was so surprised that I couldn't speak." }
+      ]
+    },
+    {
+      "pattern": "〜くらい / ぐらい",
+      "romaji": "~ kurai / gurai",
+      "meaning": "to the extent that; about",
+      "structure": "Verb / い-adj (plain) + くらい; Noun + くらい",
+      "category": "degree",
+      "explanation": "Indicates an extreme degree by giving a concrete example.",
+      "examples": [
+        { "kanji": "歩けないくらい疲れた。", "hiragana": "あるけないくらいつかれた。", "romaji": "Arukenai kurai tsukareta.", "english": "I was so tired I could barely walk." }
+      ]
+    },
+    {
+      "pattern": "〜ほど",
+      "romaji": "~ hodo",
+      "meaning": "to the extent that; the more",
+      "structure": "Verb / い-adj (plain) + ほど; Noun + ほど",
+      "category": "degree",
+      "explanation": "Shows the degree of something, often with a comparison.",
+      "examples": [
+        { "kanji": "泣きたいほど嬉しかった。", "hiragana": "なきたいほどうれしかった。", "romaji": "Nakitai hodo ureshikatta.", "english": "I was so happy I could have cried." }
+      ]
+    },
+    {
+      "pattern": "〜ば〜ほど",
+      "romaji": "~ ba ~ hodo",
+      "meaning": "the more ... the more ...",
+      "structure": "Verb (ば-form) + Verb (dictionary) + ほど",
+      "category": "correlation",
+      "explanation": "As one thing increases, the other increases proportionally.",
+      "examples": [
+        { "kanji": "考えれば考えるほど分からなくなる。", "hiragana": "かんがえればかんがえるほどわからなくなる。", "romaji": "Kangaereba kangaeru hodo wakaranaku naru.", "english": "The more I think, the less I understand." }
+      ]
+    }
+  ]
+}

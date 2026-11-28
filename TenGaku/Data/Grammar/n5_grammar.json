@@ -1,0 +1,933 @@
+{
+  "level": "N5",
+  "type": "grammar",
+  "description": "Complete N5 grammar points covering the standard textbook scope (Genki I / Minna no Nihongo 1-25). Each entry has the pattern, a romaji reading, meaning, formation structure, a category, a short explanation, and example sentences with kanji, hiragana, romaji, and English.",
+  "count": 84,
+  "grammar": [
+    {
+      "pattern": "〜は〜です",
+      "romaji": "~ wa ~ desu",
+      "meaning": "A is B (topic-comment statement)",
+      "structure": "Noun + は + Noun + です",
+      "category": "sentence pattern",
+      "explanation": "The basic Japanese sentence. は marks the topic and です is the polite copula 'is/am/are'.",
+      "examples": [
+        { "kanji": "私は学生です。", "hiragana": "わたしはがくせいです。", "romaji": "Watashi wa gakusei desu.", "english": "I am a student." }
+      ]
+    },
+    {
+      "pattern": "〜じゃありません",
+      "romaji": "~ ja arimasen",
+      "meaning": "is not (negative of です)",
+      "structure": "Noun + じゃ(では)ありません",
+      "category": "copula",
+      "explanation": "Polite negative of です. ではありません is more formal than じゃありません.",
+      "examples": [
+        { "kanji": "私は先生じゃありません。", "hiragana": "わたしはせんせいじゃありません。", "romaji": "Watashi wa sensei ja arimasen.", "english": "I am not a teacher." }
+      ]
+    },
+    {
+      "pattern": "〜でした / 〜じゃありませんでした",
+      "romaji": "~ deshita / ~ ja arimasen deshita",
+      "meaning": "was / was not (past of です)",
+      "structure": "Noun + でした / じゃありませんでした",
+      "category": "copula",
+      "explanation": "でした is the polite past of です; じゃありませんでした is its negative.",
+      "examples": [
+        { "kanji": "昨日は休みでした。", "hiragana": "きのうはやすみでした。", "romaji": "Kinou wa yasumi deshita.", "english": "Yesterday was a day off." }
+      ]
+    },
+    {
+      "pattern": "〜は〜が〜",
+      "romaji": "~ wa ~ ga ~",
+      "meaning": "As for A, B is ... (topic + subject)",
+      "structure": "Noun(topic) + は + Noun(subject) + が + predicate",
+      "category": "sentence pattern",
+      "explanation": "は sets the topic while が marks the specific subject within the comment.",
+      "examples": [
+        { "kanji": "象は鼻が長いです。", "hiragana": "ぞうははながながいです。", "romaji": "Zou wa hana ga nagai desu.", "english": "As for elephants, the nose is long." }
+      ]
+    },
+    {
+      "pattern": "〜も",
+      "romaji": "~ mo",
+      "meaning": "also / too",
+      "structure": "Noun + も",
+      "category": "particle",
+      "explanation": "も replaces は or を to mean 'also' or 'too'.",
+      "examples": [
+        { "kanji": "私も学生です。", "hiragana": "わたしもがくせいです。", "romaji": "Watashi mo gakusei desu.", "english": "I am also a student." }
+      ]
+    },
+    {
+      "pattern": "〜が (主語)",
+      "romaji": "~ ga (subject)",
+      "meaning": "marks the grammatical subject",
+      "structure": "Noun + が + predicate",
+      "category": "particle",
+      "explanation": "が marks the subject, often introducing new information or the subject of existence/description.",
+      "examples": [
+        { "kanji": "猫が好きです。", "hiragana": "ねこがすきです。", "romaji": "Neko ga suki desu.", "english": "I like cats." }
+      ]
+    },
+    {
+      "pattern": "〜を",
+      "romaji": "~ o",
+      "meaning": "marks the direct object",
+      "structure": "Noun + を + Verb",
+      "category": "particle",
+      "explanation": "を marks the direct object — the thing the action is done to.",
+      "examples": [
+        { "kanji": "本を読みます。", "hiragana": "ほんをよみます。", "romaji": "Hon o yomimasu.", "english": "I read a book." }
+      ]
+    },
+    {
+      "pattern": "〜に (時間)",
+      "romaji": "~ ni (time)",
+      "meaning": "at (a specific time)",
+      "structure": "Time + に + Verb",
+      "category": "particle",
+      "explanation": "に marks a specific point in time (clock times, dates, days). Not used with relative words like 今日/明日.",
+      "examples": [
+        { "kanji": "七時に起きます。", "hiragana": "しちじにおきます。", "romaji": "Shichi-ji ni okimasu.", "english": "I get up at seven o'clock." }
+      ]
+    },
+    {
+      "pattern": "〜に行きます (目的地)",
+      "romaji": "~ ni ikimasu (destination)",
+      "meaning": "go to (a destination)",
+      "structure": "Place + に + 行きます/来ます/帰ります",
+      "category": "particle",
+      "explanation": "に marks the destination of movement verbs.",
+      "examples": [
+        { "kanji": "学校に行きます。", "hiragana": "がっこうにいきます。", "romaji": "Gakkou ni ikimasu.", "english": "I go to school." }
+      ]
+    },
+    {
+      "pattern": "〜に (相手)",
+      "romaji": "~ ni (indirect object)",
+      "meaning": "to (someone)",
+      "structure": "Person + に + Verb",
+      "category": "particle",
+      "explanation": "に marks the person who receives an action (the indirect object).",
+      "examples": [
+        { "kanji": "友達に手紙を書きます。", "hiragana": "ともだちにてがみをかきます。", "romaji": "Tomodachi ni tegami o kakimasu.", "english": "I write a letter to my friend." }
+      ]
+    },
+    {
+      "pattern": "〜で (場所)",
+      "romaji": "~ de (place of action)",
+      "meaning": "at / in (where an action happens)",
+      "structure": "Place + で + Verb",
+      "category": "particle",
+      "explanation": "で marks the location where an action takes place.",
+      "examples": [
+        { "kanji": "図書館で勉強します。", "hiragana": "としょかんでべんきょうします。", "romaji": "Toshokan de benkyou shimasu.", "english": "I study at the library." }
+      ]
+    },
+    {
+      "pattern": "〜で (手段)",
+      "romaji": "~ de (means)",
+      "meaning": "by / with (means or tool)",
+      "structure": "Means + で + Verb",
+      "category": "particle",
+      "explanation": "で marks the tool, method, or transport used to do something.",
+      "examples": [
+        { "kanji": "電車で行きます。", "hiragana": "でんしゃでいきます。", "romaji": "Densha de ikimasu.", "english": "I go by train." }
+      ]
+    },
+    {
+      "pattern": "〜へ",
+      "romaji": "~ e",
+      "meaning": "to / toward (direction)",
+      "structure": "Place + へ + movement verb",
+      "category": "particle",
+      "explanation": "へ marks direction of movement. Written は/へ but pronounced 'e'. Often interchangeable with destination に.",
+      "examples": [
+        { "kanji": "日本へ行きます。", "hiragana": "にほんへいきます。", "romaji": "Nihon e ikimasu.", "english": "I go to Japan." }
+      ]
+    },
+    {
+      "pattern": "〜と (一緒に / 並列)",
+      "romaji": "~ to (with / and)",
+      "meaning": "with (someone); and (connecting nouns)",
+      "structure": "Noun + と + Noun / Person + と + Verb",
+      "category": "particle",
+      "explanation": "と connects nouns in a complete list ('and'), or marks the person you do something with ('with').",
+      "examples": [
+        { "kanji": "友達と映画を見ます。", "hiragana": "ともだちとえいがをみます。", "romaji": "Tomodachi to eiga o mimasu.", "english": "I watch a movie with a friend." },
+        { "kanji": "パンと卵を買います。", "hiragana": "パンとたまごをかいます。", "romaji": "Pan to tamago o kaimasu.", "english": "I buy bread and eggs." }
+      ]
+    },
+    {
+      "pattern": "〜の",
+      "romaji": "~ no",
+      "meaning": "possessive / connects two nouns",
+      "structure": "Noun + の + Noun",
+      "category": "particle",
+      "explanation": "の links two nouns to show possession or a modifying relationship.",
+      "examples": [
+        { "kanji": "私の車です。", "hiragana": "わたしのくるまです。", "romaji": "Watashi no kuruma desu.", "english": "It is my car." }
+      ]
+    },
+    {
+      "pattern": "〜か (疑問)",
+      "romaji": "~ ka (question)",
+      "meaning": "turns a statement into a question",
+      "structure": "Sentence + か",
+      "category": "particle",
+      "explanation": "Adding か at the end makes a polite question. No question mark is needed in formal writing.",
+      "examples": [
+        { "kanji": "学生ですか。", "hiragana": "がくせいですか。", "romaji": "Gakusei desu ka.", "english": "Are you a student?" }
+      ]
+    },
+    {
+      "pattern": "〜から〜まで",
+      "romaji": "~ kara ~ made",
+      "meaning": "from ... to / until",
+      "structure": "Point A + から + Point B + まで",
+      "category": "particle",
+      "explanation": "Marks a range of time or space: から = starting point, まで = end point.",
+      "examples": [
+        { "kanji": "九時から五時まで働きます。", "hiragana": "くじからごじまではたらきます。", "romaji": "Ku-ji kara go-ji made hatarakimasu.", "english": "I work from nine to five." }
+      ]
+    },
+    {
+      "pattern": "〜から (理由)",
+      "romaji": "~ kara (reason)",
+      "meaning": "because / since",
+      "structure": "Clause + から",
+      "category": "conjunction",
+      "explanation": "から states a reason. The reason comes first, the result after.",
+      "examples": [
+        { "kanji": "寒いから、窓を閉めます。", "hiragana": "さむいから、まどをしめます。", "romaji": "Samui kara, mado o shimemasu.", "english": "Because it's cold, I'll close the window." }
+      ]
+    },
+    {
+      "pattern": "〜まで",
+      "romaji": "~ made",
+      "meaning": "until / as far as",
+      "structure": "Time/Place + まで",
+      "category": "particle",
+      "explanation": "まで marks the limit or endpoint of time or distance.",
+      "examples": [
+        { "kanji": "駅まで歩きます。", "hiragana": "えきまであるきます。", "romaji": "Eki made arukimasu.", "english": "I walk as far as the station." }
+      ]
+    },
+    {
+      "pattern": "〜や〜",
+      "romaji": "~ ya ~",
+      "meaning": "and (an incomplete list)",
+      "structure": "Noun + や + Noun (+ など)",
+      "category": "particle",
+      "explanation": "や lists examples without being exhaustive ('things like A and B'), unlike と which is a complete list.",
+      "examples": [
+        { "kanji": "机の上に本やノートがあります。", "hiragana": "つくえのうえにほんやノートがあります。", "romaji": "Tsukue no ue ni hon ya nooto ga arimasu.", "english": "There are books, notebooks, and so on, on the desk." }
+      ]
+    },
+    {
+      "pattern": "〜より",
+      "romaji": "~ yori",
+      "meaning": "than (standard of comparison)",
+      "structure": "A + は + B + より + adjective",
+      "category": "comparison",
+      "explanation": "より marks the thing being compared against (the standard).",
+      "examples": [
+        { "kanji": "今日は昨日より暑いです。", "hiragana": "きょうはきのうよりあついです。", "romaji": "Kyou wa kinou yori atsui desu.", "english": "Today is hotter than yesterday." }
+      ]
+    },
+    {
+      "pattern": "〜ぐらい / 〜くらい",
+      "romaji": "~ gurai / ~ kurai",
+      "meaning": "about / approximately",
+      "structure": "Quantity + ぐらい/くらい",
+      "category": "particle",
+      "explanation": "Expresses an approximate amount or duration.",
+      "examples": [
+        { "kanji": "一時間ぐらい待ちました。", "hiragana": "いちじかんぐらいまちました。", "romaji": "Ichi-jikan gurai machimashita.", "english": "I waited about one hour." }
+      ]
+    },
+    {
+      "pattern": "〜だけ",
+      "romaji": "~ dake",
+      "meaning": "only / just",
+      "structure": "Noun + だけ",
+      "category": "particle",
+      "explanation": "だけ limits to a single amount or item ('only').",
+      "examples": [
+        { "kanji": "水だけ飲みます。", "hiragana": "みずだけのみます。", "romaji": "Mizu dake nomimasu.", "english": "I drink only water." }
+      ]
+    },
+    {
+      "pattern": "〜しか〜ない",
+      "romaji": "~ shika ~ nai",
+      "meaning": "only / nothing but (with negative)",
+      "structure": "Noun + しか + negative verb",
+      "category": "particle",
+      "explanation": "しか emphasizes 'only' and always pairs with a negative verb. Stronger and more limiting than だけ.",
+      "examples": [
+        { "kanji": "百円しかありません。", "hiragana": "ひゃくえんしかありません。", "romaji": "Hyaku-en shika arimasen.", "english": "I only have 100 yen." }
+      ]
+    },
+    {
+      "pattern": "〜ね",
+      "romaji": "~ ne",
+      "meaning": "right? / isn't it? (seeking agreement)",
+      "structure": "Sentence + ね",
+      "category": "particle",
+      "explanation": "Sentence-final ね seeks agreement or confirmation from the listener.",
+      "examples": [
+        { "kanji": "いい天気ですね。", "hiragana": "いいてんきですね。", "romaji": "Ii tenki desu ne.", "english": "Nice weather, isn't it?" }
+      ]
+    },
+    {
+      "pattern": "〜よ",
+      "romaji": "~ yo",
+      "meaning": "emphasis / informing new info",
+      "structure": "Sentence + よ",
+      "category": "particle",
+      "explanation": "Sentence-final よ tells the listener something new or emphasizes the speaker's point.",
+      "examples": [
+        { "kanji": "この店は安いですよ。", "hiragana": "このみせはやすいですよ。", "romaji": "Kono mise wa yasui desu yo.", "english": "This shop is cheap, you know." }
+      ]
+    },
+    {
+      "pattern": "〜ごろ",
+      "romaji": "~ goro",
+      "meaning": "around (a point in time)",
+      "structure": "Time + ごろ",
+      "category": "particle",
+      "explanation": "ごろ marks an approximate point in time (contrast with ぐらい for durations/amounts).",
+      "examples": [
+        { "kanji": "十時ごろ寝ます。", "hiragana": "じゅうじごろねます。", "romaji": "Juu-ji goro nemasu.", "english": "I go to bed around ten o'clock." }
+      ]
+    },
+    {
+      "pattern": "これ / それ / あれ / どれ",
+      "romaji": "kore / sore / are / dore",
+      "meaning": "this / that / that over there / which one",
+      "structure": "used as standalone nouns",
+      "category": "demonstrative",
+      "explanation": "The こそあど pronoun set for things: near speaker, near listener, far from both, and the question word.",
+      "examples": [
+        { "kanji": "これは何ですか。", "hiragana": "これはなんですか。", "romaji": "Kore wa nan desu ka.", "english": "What is this?" }
+      ]
+    },
+    {
+      "pattern": "この / その / あの / どの + 名詞",
+      "romaji": "kono / sono / ano / dono + noun",
+      "meaning": "this ~ / that ~ / that ~ over there / which ~",
+      "structure": "この/その/あの/どの + Noun",
+      "category": "demonstrative",
+      "explanation": "The adnominal こそあど set. Unlike これ/それ, these must be followed by a noun.",
+      "examples": [
+        { "kanji": "この本は面白いです。", "hiragana": "このほんはおもしろいです。", "romaji": "Kono hon wa omoshiroi desu.", "english": "This book is interesting." }
+      ]
+    },
+    {
+      "pattern": "ここ / そこ / あそこ / どこ",
+      "romaji": "koko / soko / asoko / doko",
+      "meaning": "here / there / over there / where",
+      "structure": "used as place nouns",
+      "category": "demonstrative",
+      "explanation": "The こそあど set for places.",
+      "examples": [
+        { "kanji": "トイレはどこですか。", "hiragana": "トイレはどこですか。", "romaji": "Toire wa doko desu ka.", "english": "Where is the toilet?" }
+      ]
+    },
+    {
+      "pattern": "い形容詞 + 名詞",
+      "romaji": "i-adjective + noun",
+      "meaning": "modifying a noun with an i-adjective",
+      "structure": "い-adjective + Noun",
+      "category": "i-adjective",
+      "explanation": "An i-adjective attaches directly in front of the noun it describes, with no change.",
+      "examples": [
+        { "kanji": "大きい家。", "hiragana": "おおきいいえ。", "romaji": "Ookii ie.", "english": "A big house." }
+      ]
+    },
+    {
+      "pattern": "〜くないです",
+      "romaji": "~ kunai desu",
+      "meaning": "is not ... (negative i-adjective)",
+      "structure": "い-adjective (drop い) + くないです",
+      "category": "i-adjective",
+      "explanation": "Drop the final い and add くないです. Note: いい becomes よくないです.",
+      "examples": [
+        { "kanji": "この部屋は広くないです。", "hiragana": "このへやはひろくないです。", "romaji": "Kono heya wa hirokunai desu.", "english": "This room is not spacious." }
+      ]
+    },
+    {
+      "pattern": "〜かったです",
+      "romaji": "~ katta desu",
+      "meaning": "was ... (past i-adjective)",
+      "structure": "い-adjective (drop い) + かったです",
+      "category": "i-adjective",
+      "explanation": "Drop い and add かったです for the past tense. いい becomes よかったです.",
+      "examples": [
+        { "kanji": "映画は面白かったです。", "hiragana": "えいがはおもしろかったです。", "romaji": "Eiga wa omoshirokatta desu.", "english": "The movie was interesting." }
+      ]
+    },
+    {
+      "pattern": "〜くなかったです",
+      "romaji": "~ kunakatta desu",
+      "meaning": "was not ... (past negative i-adjective)",
+      "structure": "い-adjective (drop い) + くなかったです",
+      "category": "i-adjective",
+      "explanation": "The past negative form of an i-adjective.",
+      "examples": [
+        { "kanji": "天気は良くなかったです。", "hiragana": "てんきはよくなかったです。", "romaji": "Tenki wa yokunakatta desu.", "english": "The weather was not good." }
+      ]
+    },
+    {
+      "pattern": "い形容詞 → 〜く (副詞)",
+      "romaji": "i-adjective → ~ku (adverb)",
+      "meaning": "turning an i-adjective into an adverb",
+      "structure": "い-adjective (drop い) + く",
+      "category": "i-adjective",
+      "explanation": "Drop い and add く to describe how an action is done.",
+      "examples": [
+        { "kanji": "早く起きます。", "hiragana": "はやくおきます。", "romaji": "Hayaku okimasu.", "english": "I get up early." }
+      ]
+    },
+    {
+      "pattern": "な形容詞 + な + 名詞",
+      "romaji": "na-adjective + na + noun",
+      "meaning": "modifying a noun with a na-adjective",
+      "structure": "な-adjective + な + Noun",
+      "category": "na-adjective",
+      "explanation": "A na-adjective needs な before the noun it modifies.",
+      "examples": [
+        { "kanji": "きれいな花です。", "hiragana": "きれいなはなです。", "romaji": "Kirei na hana desu.", "english": "It is a pretty flower." }
+      ]
+    },
+    {
+      "pattern": "な形容詞 + じゃありません",
+      "romaji": "na-adjective + ja arimasen",
+      "meaning": "is not ... (negative na-adjective)",
+      "structure": "な-adjective + じゃ(では)ありません",
+      "category": "na-adjective",
+      "explanation": "Na-adjectives negate like nouns, using じゃありません.",
+      "examples": [
+        { "kanji": "ここは静かじゃありません。", "hiragana": "ここはしずかじゃありません。", "romaji": "Koko wa shizuka ja arimasen.", "english": "It is not quiet here." }
+      ]
+    },
+    {
+      "pattern": "な形容詞 → 〜に (副詞)",
+      "romaji": "na-adjective → ~ni (adverb)",
+      "meaning": "turning a na-adjective into an adverb",
+      "structure": "な-adjective + に",
+      "category": "na-adjective",
+      "explanation": "Add に to a na-adjective to describe how an action is done.",
+      "examples": [
+        { "kanji": "きれいに書きます。", "hiragana": "きれいにかきます。", "romaji": "Kirei ni kakimasu.", "english": "I write neatly." }
+      ]
+    },
+    {
+      "pattern": "〜くて / 〜で (形容詞をつなぐ)",
+      "romaji": "~kute / ~de (linking adjectives)",
+      "meaning": "and (connecting adjectives)",
+      "structure": "い-adj (drop い) + くて / な-adj + で",
+      "category": "sentence pattern",
+      "explanation": "The te-form of adjectives links two descriptions together.",
+      "examples": [
+        { "kanji": "この部屋は広くて明るいです。", "hiragana": "このへやはひろくてあかるいです。", "romaji": "Kono heya wa hirokute akarui desu.", "english": "This room is spacious and bright." }
+      ]
+    },
+    {
+      "pattern": "〜ます / 〜ません",
+      "romaji": "~ masu / ~ masen",
+      "meaning": "polite present (affirmative / negative)",
+      "structure": "Verb-stem + ます / ません",
+      "category": "verb form",
+      "explanation": "The polite non-past form of verbs. ます = affirmative, ません = negative.",
+      "examples": [
+        { "kanji": "毎日日本語を勉強します。", "hiragana": "まいにちにほんごをべんきょうします。", "romaji": "Mainichi nihongo o benkyou shimasu.", "english": "I study Japanese every day." }
+      ]
+    },
+    {
+      "pattern": "〜ました / 〜ませんでした",
+      "romaji": "~ mashita / ~ masen deshita",
+      "meaning": "polite past (affirmative / negative)",
+      "structure": "Verb-stem + ました / ませんでした",
+      "category": "verb form",
+      "explanation": "The polite past form. ました = did, ませんでした = did not.",
+      "examples": [
+        { "kanji": "昨日、映画を見ました。", "hiragana": "きのう、えいがをみました。", "romaji": "Kinou, eiga o mimashita.", "english": "I watched a movie yesterday." }
+      ]
+    },
+    {
+      "pattern": "〜ませんか",
+      "romaji": "~ masen ka",
+      "meaning": "won't you ...? (invitation)",
+      "structure": "Verb-stem + ませんか",
+      "category": "expression",
+      "explanation": "A polite way to invite someone to do something together.",
+      "examples": [
+        { "kanji": "一緒に食べませんか。", "hiragana": "いっしょにたべませんか。", "romaji": "Issho ni tabemasen ka.", "english": "Won't you eat with me?" }
+      ]
+    },
+    {
+      "pattern": "〜ましょう",
+      "romaji": "~ mashou",
+      "meaning": "let's (do something)",
+      "structure": "Verb-stem + ましょう",
+      "category": "expression",
+      "explanation": "Suggests doing something together, or agrees to an invitation.",
+      "examples": [
+        { "kanji": "行きましょう。", "hiragana": "いきましょう。", "romaji": "Ikimashou.", "english": "Let's go." }
+      ]
+    },
+    {
+      "pattern": "〜ましょうか",
+      "romaji": "~ mashou ka",
+      "meaning": "shall I / shall we?",
+      "structure": "Verb-stem + ましょうか",
+      "category": "expression",
+      "explanation": "Offers help or proposes doing something, inviting the listener's response.",
+      "examples": [
+        { "kanji": "手伝いましょうか。", "hiragana": "てつだいましょうか。", "romaji": "Tetsudaimashou ka.", "english": "Shall I help you?" }
+      ]
+    },
+    {
+      "pattern": "て形 (作り方)",
+      "romaji": "te-form (formation)",
+      "meaning": "the connective 'te' form of verbs",
+      "structure": "varies by verb group (〜って/〜んで/〜いて/〜して etc.)",
+      "category": "verb form",
+      "explanation": "The te-form links clauses and is the base for many patterns (〜てください, 〜ています…). It carries no tense by itself.",
+      "examples": [
+        { "kanji": "朝起きて、顔を洗います。", "hiragana": "あさおきて、かおをあらいます。", "romaji": "Asa okite, kao o araimasu.", "english": "I get up in the morning and wash my face." }
+      ]
+    },
+    {
+      "pattern": "〜てください",
+      "romaji": "~ te kudasai",
+      "meaning": "please do (something)",
+      "structure": "Verb て-form + ください",
+      "category": "expression",
+      "explanation": "A polite request asking someone to do something.",
+      "examples": [
+        { "kanji": "ちょっと待ってください。", "hiragana": "ちょっとまってください。", "romaji": "Chotto matte kudasai.", "english": "Please wait a moment." }
+      ]
+    },
+    {
+      "pattern": "〜ています",
+      "romaji": "~ te imasu",
+      "meaning": "is doing / ongoing state",
+      "structure": "Verb て-form + います",
+      "category": "verb form",
+      "explanation": "Expresses a continuing action (present progressive) or an ongoing state/result.",
+      "examples": [
+        { "kanji": "今、本を読んでいます。", "hiragana": "いま、ほんをよんでいます。", "romaji": "Ima, hon o yonde imasu.", "english": "I am reading a book now." }
+      ]
+    },
+    {
+      "pattern": "〜てもいいです",
+      "romaji": "~ te mo ii desu",
+      "meaning": "may / it's okay to (permission)",
+      "structure": "Verb て-form + もいいです",
+      "category": "expression",
+      "explanation": "Grants or asks permission to do something.",
+      "examples": [
+        { "kanji": "ここに座ってもいいですか。", "hiragana": "ここにすわってもいいですか。", "romaji": "Koko ni suwatte mo ii desu ka.", "english": "May I sit here?" }
+      ]
+    },
+    {
+      "pattern": "〜てはいけません",
+      "romaji": "~ te wa ikemasen",
+      "meaning": "must not (prohibition)",
+      "structure": "Verb て-form + はいけません",
+      "category": "expression",
+      "explanation": "States that something is not allowed.",
+      "examples": [
+        { "kanji": "ここでたばこを吸ってはいけません。", "hiragana": "ここでたばこをすってはいけません。", "romaji": "Koko de tabako o sutte wa ikemasen.", "english": "You must not smoke here." }
+      ]
+    },
+    {
+      "pattern": "〜てから",
+      "romaji": "~ te kara",
+      "meaning": "after doing (and then)",
+      "structure": "Verb て-form + から",
+      "category": "verb form",
+      "explanation": "Indicates that one action happens after another is completed.",
+      "examples": [
+        { "kanji": "宿題をしてから、寝ます。", "hiragana": "しゅくだいをしてから、ねます。", "romaji": "Shukudai o shite kara, nemasu.", "english": "After doing my homework, I go to bed." }
+      ]
+    },
+    {
+      "pattern": "〜ないでください",
+      "romaji": "~ naide kudasai",
+      "meaning": "please don't (do something)",
+      "structure": "Verb ない-form + でください",
+      "category": "expression",
+      "explanation": "A polite negative request.",
+      "examples": [
+        { "kanji": "写真を撮らないでください。", "hiragana": "しゃしんをとらないでください。", "romaji": "Shashin o toranaide kudasai.", "english": "Please don't take photos." }
+      ]
+    },
+    {
+      "pattern": "ない形 (作り方)",
+      "romaji": "nai-form (formation)",
+      "meaning": "the plain negative form of verbs",
+      "structure": "varies by verb group (〜わない/〜かない/〜しない etc.)",
+      "category": "verb form",
+      "explanation": "The plain (casual) negative. Base for patterns like 〜ないでください and 〜なければなりません.",
+      "examples": [
+        { "kanji": "肉を食べない。", "hiragana": "にくをたべない。", "romaji": "Niku o tabenai.", "english": "I don't eat meat." }
+      ]
+    },
+    {
+      "pattern": "〜なければなりません",
+      "romaji": "~ nakereba narimasen",
+      "meaning": "must / have to",
+      "structure": "Verb ない-form (drop い) + ければなりません",
+      "category": "expression",
+      "explanation": "Expresses obligation. Also seen as 〜なくてはいけません.",
+      "examples": [
+        { "kanji": "薬を飲まなければなりません。", "hiragana": "くすりをのまなければなりません。", "romaji": "Kusuri o nomanakereba narimasen.", "english": "I have to take medicine." }
+      ]
+    },
+    {
+      "pattern": "た形 (普通形の過去)",
+      "romaji": "ta-form (plain past)",
+      "meaning": "the plain past form of verbs",
+      "structure": "varies by verb group (〜った/〜んだ/〜いた/〜した etc.)",
+      "category": "verb form",
+      "explanation": "The plain (casual) past tense. Formed like the te-form but ending in た/だ.",
+      "examples": [
+        { "kanji": "ご飯を食べた。", "hiragana": "ごはんをたべた。", "romaji": "Gohan o tabeta.", "english": "I ate a meal." }
+      ]
+    },
+    {
+      "pattern": "〜たり〜たりします",
+      "romaji": "~ tari ~ tari shimasu",
+      "meaning": "do things like A and B (representative actions)",
+      "structure": "Verb た-form + り 〜 Verb た-form + り + します",
+      "category": "verb form",
+      "explanation": "Lists example actions without implying order or completeness.",
+      "examples": [
+        { "kanji": "週末は本を読んだり、音楽を聞いたりします。", "hiragana": "しゅうまつはほんをよんだり、おんがくをきいたりします。", "romaji": "Shuumatsu wa hon o yondari, ongaku o kiitari shimasu.", "english": "On weekends I do things like read books and listen to music." }
+      ]
+    },
+    {
+      "pattern": "〜たことがあります",
+      "romaji": "~ ta koto ga arimasu",
+      "meaning": "have done (past experience)",
+      "structure": "Verb た-form + ことがあります",
+      "category": "expression",
+      "explanation": "Describes an experience of having done something at least once.",
+      "examples": [
+        { "kanji": "日本に行ったことがあります。", "hiragana": "にほんにいったことがあります。", "romaji": "Nihon ni itta koto ga arimasu.", "english": "I have been to Japan." }
+      ]
+    },
+    {
+      "pattern": "〜まえに",
+      "romaji": "~ mae ni",
+      "meaning": "before (doing something)",
+      "structure": "Verb (dictionary form) + まえに / Noun + の + まえに",
+      "category": "verb form",
+      "explanation": "Indicates that an action happens before another. Uses the dictionary form of the verb.",
+      "examples": [
+        { "kanji": "寝る前に歯を磨きます。", "hiragana": "ねるまえにはをみがきます。", "romaji": "Neru mae ni ha o migakimasu.", "english": "I brush my teeth before going to bed." }
+      ]
+    },
+    {
+      "pattern": "〜あとで",
+      "romaji": "~ ato de",
+      "meaning": "after (doing something)",
+      "structure": "Verb た-form + あとで / Noun + の + あとで",
+      "category": "verb form",
+      "explanation": "Indicates that an action happens after another. Uses the ta-form of the verb.",
+      "examples": [
+        { "kanji": "食事のあとで散歩します。", "hiragana": "しょくじのあとでさんぽします。", "romaji": "Shokuji no ato de sanpo shimasu.", "english": "I take a walk after a meal." }
+      ]
+    },
+    {
+      "pattern": "〜ことができます",
+      "romaji": "~ koto ga dekimasu",
+      "meaning": "can / be able to",
+      "structure": "Verb (dictionary form) + ことができます",
+      "category": "expression",
+      "explanation": "Expresses ability or possibility.",
+      "examples": [
+        { "kanji": "日本語を話すことができます。", "hiragana": "にほんごをはなすことができます。", "romaji": "Nihongo o hanasu koto ga dekimasu.", "english": "I can speak Japanese." }
+      ]
+    },
+    {
+      "pattern": "〜たいです",
+      "romaji": "~ tai desu",
+      "meaning": "want to (do something)",
+      "structure": "Verb-stem + たいです",
+      "category": "expression",
+      "explanation": "Expresses the speaker's desire to do something.",
+      "examples": [
+        { "kanji": "日本に行きたいです。", "hiragana": "にほんにいきたいです。", "romaji": "Nihon ni ikitai desu.", "english": "I want to go to Japan." }
+      ]
+    },
+    {
+      "pattern": "〜がほしいです",
+      "romaji": "~ ga hoshii desu",
+      "meaning": "want (a thing)",
+      "structure": "Noun + がほしいです",
+      "category": "expression",
+      "explanation": "Expresses desire for an object (a noun), as opposed to 〜たい for actions.",
+      "examples": [
+        { "kanji": "新しい車がほしいです。", "hiragana": "あたらしいくるまがほしいです。", "romaji": "Atarashii kuruma ga hoshii desu.", "english": "I want a new car." }
+      ]
+    },
+    {
+      "pattern": "〜があります / 〜がいます",
+      "romaji": "~ ga arimasu / ~ ga imasu",
+      "meaning": "there is / to exist",
+      "structure": "Noun + が + あります(things) / います(living)",
+      "category": "existence",
+      "explanation": "あります is for inanimate things, います for people and animals.",
+      "examples": [
+        { "kanji": "部屋に猫がいます。", "hiragana": "へやにねこがいます。", "romaji": "Heya ni neko ga imasu.", "english": "There is a cat in the room." }
+      ]
+    },
+    {
+      "pattern": "〜に〜があります",
+      "romaji": "~ ni ~ ga arimasu",
+      "meaning": "there is (something) at (a place)",
+      "structure": "Place + に + Noun + があります/います",
+      "category": "existence",
+      "explanation": "に marks the location of existence; が marks what exists there.",
+      "examples": [
+        { "kanji": "机の上に本があります。", "hiragana": "つくえのうえにほんがあります。", "romaji": "Tsukue no ue ni hon ga arimasu.", "english": "There is a book on the desk." }
+      ]
+    },
+    {
+      "pattern": "位置の言葉 (〜の上/下/中…)",
+      "romaji": "position words (~ no ue / shita / naka…)",
+      "meaning": "relative position (on, under, in, next to…)",
+      "structure": "Noun + の + 上/下/中/前/後ろ/隣/横 + に",
+      "category": "existence",
+      "explanation": "Position nouns combine with の and に to say where something is.",
+      "examples": [
+        { "kanji": "椅子の下に猫がいます。", "hiragana": "いすのしたにねこがいます。", "romaji": "Isu no shita ni neko ga imasu.", "english": "There is a cat under the chair." }
+      ]
+    },
+    {
+      "pattern": "疑問詞 (何・誰・どこ…)",
+      "romaji": "question words (nani / dare / doko…)",
+      "meaning": "what / who / where / when / why / how",
+      "structure": "Question word + か",
+      "category": "question",
+      "explanation": "N5 question words include 何, 誰, どこ, いつ, どうして, どう, いくら, いくつ.",
+      "examples": [
+        { "kanji": "これは何ですか。", "hiragana": "これはなんですか。", "romaji": "Kore wa nan desu ka.", "english": "What is this?" }
+      ]
+    },
+    {
+      "pattern": "疑問詞 + か",
+      "romaji": "question word + ka",
+      "meaning": "something / someone / somewhere",
+      "structure": "何 / 誰 / どこ + か",
+      "category": "question",
+      "explanation": "Adding か to a question word makes an indefinite ('some-') meaning.",
+      "examples": [
+        { "kanji": "何か食べましたか。", "hiragana": "なにかたべましたか。", "romaji": "Nani ka tabemashita ka.", "english": "Did you eat something?" }
+      ]
+    },
+    {
+      "pattern": "疑問詞 + も + 〜ない",
+      "romaji": "question word + mo + ~nai",
+      "meaning": "nothing / no one / nowhere",
+      "structure": "何 / 誰 / どこ + も + negative verb",
+      "category": "question",
+      "explanation": "A question word plus も and a negative verb means 'not any'.",
+      "examples": [
+        { "kanji": "何も食べませんでした。", "hiragana": "なにもたべませんでした。", "romaji": "Nani mo tabemasen deshita.", "english": "I didn't eat anything." }
+      ]
+    },
+    {
+      "pattern": "〜か、〜か",
+      "romaji": "~ ka, ~ ka",
+      "meaning": "A or B",
+      "structure": "Noun + か + Noun + か",
+      "category": "question",
+      "explanation": "Lists alternatives to choose from.",
+      "examples": [
+        { "kanji": "コーヒーかお茶を飲みます。", "hiragana": "コーヒーかおちゃをのみます。", "romaji": "Koohii ka ocha o nomimasu.", "english": "I'll drink coffee or tea." }
+      ]
+    },
+    {
+      "pattern": "どうして〜か / 〜からです",
+      "romaji": "doushite ~ ka / ~ kara desu",
+      "meaning": "why ...? / it's because ...",
+      "structure": "どうして + clause + か → Reason + からです",
+      "category": "question",
+      "explanation": "どうして asks for a reason; the reply commonly ends with 〜からです.",
+      "examples": [
+        { "kanji": "どうして遅れましたか。電車が止まったからです。", "hiragana": "どうしておくれましたか。でんしゃがとまったからです。", "romaji": "Doushite okuremashita ka. Densha ga tomatta kara desu.", "english": "Why were you late? It's because the train stopped." }
+      ]
+    },
+    {
+      "pattern": "〜のほうが〜より",
+      "romaji": "~ no hou ga ~ yori",
+      "meaning": "A is more ... than B",
+      "structure": "A + のほうが + B + より + adjective",
+      "category": "comparison",
+      "explanation": "Compares two things. のほうが marks the 'more' item, より the standard.",
+      "examples": [
+        { "kanji": "電車のほうがバスより速いです。", "hiragana": "でんしゃのほうがバスよりはやいです。", "romaji": "Densha no hou ga basu yori hayai desu.", "english": "The train is faster than the bus." }
+      ]
+    },
+    {
+      "pattern": "〜のなかで〜がいちばん",
+      "romaji": "~ no naka de ~ ga ichiban",
+      "meaning": "among ..., ... is the most",
+      "structure": "Group + の中で + Noun + がいちばん + adjective",
+      "category": "comparison",
+      "explanation": "Picks out the superlative within a group.",
+      "examples": [
+        { "kanji": "スポーツの中でサッカーがいちばん好きです。", "hiragana": "スポーツのなかでサッカーがいちばんすきです。", "romaji": "Supootsu no naka de sakkaa ga ichiban suki desu.", "english": "Among sports, I like soccer the most." }
+      ]
+    },
+    {
+      "pattern": "あまり〜ない",
+      "romaji": "amari ~ nai",
+      "meaning": "not very / not much",
+      "structure": "あまり + negative predicate",
+      "category": "comparison",
+      "explanation": "あまり with a negative softens to 'not very'.",
+      "examples": [
+        { "kanji": "あまり高くないです。", "hiragana": "あまりたかくないです。", "romaji": "Amari takakunai desu.", "english": "It's not very expensive." }
+      ]
+    },
+    {
+      "pattern": "とても〜",
+      "romaji": "totemo ~",
+      "meaning": "very",
+      "structure": "とても + adjective",
+      "category": "comparison",
+      "explanation": "Intensifies an adjective ('very'). Used with affirmative statements.",
+      "examples": [
+        { "kanji": "この料理はとてもおいしいです。", "hiragana": "このりょうりはとてもおいしいです。", "romaji": "Kono ryouri wa totemo oishii desu.", "english": "This dish is very delicious." }
+      ]
+    },
+    {
+      "pattern": "そして",
+      "romaji": "soshite",
+      "meaning": "and / and then (linking sentences)",
+      "structure": "Sentence. + そして + Sentence.",
+      "category": "conjunction",
+      "explanation": "Connects two sentences, adding the next point or event.",
+      "examples": [
+        { "kanji": "朝ご飯を食べました。そして、学校に行きました。", "hiragana": "あさごはんをたべました。そして、がっこうにいきました。", "romaji": "Asagohan o tabemashita. Soshite, gakkou ni ikimashita.", "english": "I ate breakfast. And then I went to school." }
+      ]
+    },
+    {
+      "pattern": "それから",
+      "romaji": "sorekara",
+      "meaning": "after that / and then",
+      "structure": "Sentence. + それから + Sentence.",
+      "category": "conjunction",
+      "explanation": "Links events in sequence, emphasizing 'after that'.",
+      "examples": [
+        { "kanji": "買い物をしました。それから、家に帰りました。", "hiragana": "かいものをしました。それから、いえにかえりました。", "romaji": "Kaimono o shimashita. Sorekara, ie ni kaerimashita.", "english": "I went shopping. After that, I went home." }
+      ]
+    },
+    {
+      "pattern": "でも",
+      "romaji": "demo",
+      "meaning": "but / however",
+      "structure": "Sentence. + でも + Sentence.",
+      "category": "conjunction",
+      "explanation": "Starts a sentence that contrasts with the previous one.",
+      "examples": [
+        { "kanji": "この店は高いです。でも、おいしいです。", "hiragana": "このみせはたかいです。でも、おいしいです。", "romaji": "Kono mise wa takai desu. Demo, oishii desu.", "english": "This shop is expensive. But it's delicious." }
+      ]
+    },
+    {
+      "pattern": "〜が、〜",
+      "romaji": "~ ga, ~",
+      "meaning": "but / although (mid-sentence)",
+      "structure": "Clause + が、+ Clause",
+      "category": "conjunction",
+      "explanation": "Connects two contrasting clauses within one sentence (more formal than でも).",
+      "examples": [
+        { "kanji": "日本語は難しいですが、面白いです。", "hiragana": "にほんごはむずかしいですが、おもしろいです。", "romaji": "Nihongo wa muzukashii desu ga, omoshiroi desu.", "english": "Japanese is difficult, but it's interesting." }
+      ]
+    },
+    {
+      "pattern": "だから",
+      "romaji": "dakara",
+      "meaning": "so / therefore",
+      "structure": "Sentence. + だから + Sentence.",
+      "category": "conjunction",
+      "explanation": "Introduces a result or conclusion based on the previous sentence.",
+      "examples": [
+        { "kanji": "今日は日曜日です。だから、学校は休みです。", "hiragana": "きょうはにちようびです。だから、がっこうはやすみです。", "romaji": "Kyou wa nichiyoubi desu. Dakara, gakkou wa yasumi desu.", "english": "Today is Sunday. So school is closed." }
+      ]
+    },
+    {
+      "pattern": "〜と思います",
+      "romaji": "~ to omoimasu",
+      "meaning": "I think that ...",
+      "structure": "Clause (plain form) + と思います",
+      "category": "expression",
+      "explanation": "States an opinion or guess. The clause before と is in plain form.",
+      "examples": [
+        { "kanji": "明日は雨が降ると思います。", "hiragana": "あしたはあめがふるとおもいます。", "romaji": "Ashita wa ame ga furu to omoimasu.", "english": "I think it will rain tomorrow." }
+      ]
+    },
+    {
+      "pattern": "〜と言いました",
+      "romaji": "~ to iimashita",
+      "meaning": "said that ... (quotation)",
+      "structure": "Quote (plain form) + と + 言いました",
+      "category": "expression",
+      "explanation": "と marks a quotation before verbs of saying like 言います.",
+      "examples": [
+        { "kanji": "田中さんは明日来ると言いました。", "hiragana": "たなかさんはあしたくるといいました。", "romaji": "Tanaka-san wa ashita kuru to iimashita.", "english": "Mr. Tanaka said he will come tomorrow." }
+      ]
+    },
+    {
+      "pattern": "まだ〜ていません",
+      "romaji": "mada ~ te imasen",
+      "meaning": "have not ... yet",
+      "structure": "まだ + Verb て-form + いません",
+      "category": "expression",
+      "explanation": "Indicates that an expected action has not happened yet.",
+      "examples": [
+        { "kanji": "まだ昼ご飯を食べていません。", "hiragana": "まだひるごはんをたべていません。", "romaji": "Mada hirugohan o tabete imasen.", "english": "I haven't eaten lunch yet." }
+      ]
+    },
+    {
+      "pattern": "もう〜ました",
+      "romaji": "mou ~ mashita",
+      "meaning": "have already ...",
+      "structure": "もう + Verb + ました",
+      "category": "expression",
+      "explanation": "もう plus past tense means an action is already completed.",
+      "examples": [
+        { "kanji": "もう宿題をしました。", "hiragana": "もうしゅくだいをしました。", "romaji": "Mou shukudai o shimashita.", "english": "I have already done my homework." }
+      ]
+    },
+    {
+      "pattern": "〜でしょう",
+      "romaji": "~ deshou",
+      "meaning": "probably / I suppose",
+      "structure": "Plain form / Noun + でしょう",
+      "category": "expression",
+      "explanation": "Expresses probability or a guess about something uncertain.",
+      "examples": [
+        { "kanji": "明日は晴れるでしょう。", "hiragana": "あしたははれるでしょう。", "romaji": "Ashita wa hareru deshou.", "english": "It will probably be sunny tomorrow." }
+      ]
+    },
+    {
+      "pattern": "〜という〜",
+      "romaji": "~ to iu ~",
+      "meaning": "a ... called / named ...",
+      "structure": "Name + という + Noun",
+      "category": "expression",
+      "explanation": "Introduces the name of something the listener may not know.",
+      "examples": [
+        { "kanji": "「すし」という食べ物が好きです。", "hiragana": "「すし」というたべものがすきです。", "romaji": "\"Sushi\" to iu tabemono ga suki desu.", "english": "I like a food called sushi." }
+      ]
+    }
+  ]
+}

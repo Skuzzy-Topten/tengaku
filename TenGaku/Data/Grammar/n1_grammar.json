@@ -1,0 +1,492 @@
+{
+  "level": "N1",
+  "type": "grammar",
+  "description": "N1 grammar points covering the advanced scope. Each entry has the pattern, a romaji reading, meaning, formation structure, a category, a short explanation, and example sentences with kanji, hiragana, romaji, and English.",
+  "count": 44,
+  "grammar": [
+    {
+      "pattern": "〜をよそに",
+      "romaji": "~ o yoso ni",
+      "meaning": "ignoring; in defiance of",
+      "structure": "Noun + をよそに",
+      "category": "disregard",
+      "explanation": "Acting without regard for something, often others' concern or opposition.",
+      "examples": [
+        { "kanji": "親の心配をよそに、彼は旅に出た。", "hiragana": "おやのしんぱいをよそに、かれはたびにでた。", "romaji": "Oya no shinpai o yoso ni, kare wa tabi ni deta.", "english": "Ignoring his parents' worry, he set off on a journey." }
+      ]
+    },
+    {
+      "pattern": "〜ならではの",
+      "romaji": "~ narade wa no",
+      "meaning": "unique to; only possible with",
+      "structure": "Noun + ならではの",
+      "category": "uniqueness",
+      "explanation": "Expresses that something is distinctive of and possible only for a particular thing.",
+      "examples": [
+        { "kanji": "これはプロならではの技術だ。", "hiragana": "これはプロならではのぎじゅつだ。", "romaji": "Kore wa puro narade wa no gijutsu da.", "english": "This is a skill only a professional could have." }
+      ]
+    },
+    {
+      "pattern": "〜をおいて",
+      "romaji": "~ o oite",
+      "meaning": "other than; apart from (the only one)",
+      "structure": "Noun + をおいて (…ない)",
+      "category": "exclusivity",
+      "explanation": "Emphasizes that there is no one or nothing else that qualifies.",
+      "examples": [
+        { "kanji": "この仕事は彼をおいて他にできる人はいない。", "hiragana": "このしごとはかれをおいてほかにできるひとはいない。", "romaji": "Kono shigoto wa kare o oite hoka ni dekiru hito wa inai.", "english": "No one but him can do this job." }
+      ]
+    },
+    {
+      "pattern": "〜たる",
+      "romaji": "~ taru",
+      "meaning": "in the position of; as befits",
+      "structure": "Noun + たる + Noun",
+      "category": "status",
+      "explanation": "A formal, literary way to state that one holds a certain status and should act accordingly.",
+      "examples": [
+        { "kanji": "教師たる者、模範を示すべきだ。", "hiragana": "きょうしたるもの、もはんをしめすべきだ。", "romaji": "Kyoushi taru mono, mohan o shimesu beki da.", "english": "One who is a teacher should set an example." }
+      ]
+    },
+    {
+      "pattern": "〜きらいがある",
+      "romaji": "~ kirai ga aru",
+      "meaning": "tends to; has a tendency to (negative)",
+      "structure": "Verb (dictionary) / Noun + の + きらいがある",
+      "category": "tendency",
+      "explanation": "Points out an undesirable tendency, in a formal tone.",
+      "examples": [
+        { "kanji": "彼は物事を悪く考えるきらいがある。", "hiragana": "かれはものごとをわるくかんがえるきらいがある。", "romaji": "Kare wa monogoto o waruku kangaeru kirai ga aru.", "english": "He tends to think of things negatively." }
+      ]
+    },
+    {
+      "pattern": "〜ずにはいられない",
+      "romaji": "~ zu niwa irarenai",
+      "meaning": "cannot help but; can't resist",
+      "structure": "Verb (ない-stem) + ずにはいられない",
+      "category": "compulsion",
+      "explanation": "Expresses an irresistible urge or an inability to stop oneself.",
+      "examples": [
+        { "kanji": "この映画は何度見ても泣かずにはいられない。", "hiragana": "このえいがはなんどみてもなかずにはいられない。", "romaji": "Kono eiga wa nando mitemo nakazu niwa irarenai.", "english": "No matter how many times I watch this film, I can't help crying." }
+      ]
+    },
+    {
+      "pattern": "〜を余儀なくされる",
+      "romaji": "~ o yoginaku sareru",
+      "meaning": "to be forced to; to have no choice but",
+      "structure": "Noun + を余儀なくされる",
+      "category": "compulsion",
+      "explanation": "Formal expression that circumstances leave no option but to do something.",
+      "examples": [
+        { "kanji": "台風で試合は中止を余儀なくされた。", "hiragana": "たいふうでしあいはちゅうしをよぎなくされた。", "romaji": "Taifuu de shiai wa chuushi o yoginaku sareta.", "english": "The typhoon forced the match to be cancelled." }
+      ]
+    },
+    {
+      "pattern": "〜に至る",
+      "romaji": "~ ni itaru",
+      "meaning": "to reach; to result in (a state)",
+      "structure": "Verb (dictionary) / Noun + に至る",
+      "category": "result",
+      "explanation": "Reaches an extreme point or a final state after a process.",
+      "examples": [
+        { "kanji": "長い議論の末、合意に至った。", "hiragana": "ながいぎろんのすえ、ごういにいたった。", "romaji": "Nagai giron no sue, goui ni itatta.", "english": "After a long discussion, they reached an agreement." }
+      ]
+    },
+    {
+      "pattern": "〜に至っては",
+      "romaji": "~ ni itatte wa",
+      "meaning": "when it comes to; as for (extreme case)",
+      "structure": "Noun + に至っては",
+      "category": "emphasis",
+      "explanation": "Singles out an extreme example among others.",
+      "examples": [
+        { "kanji": "弟に至っては、宿題すらやらない。", "hiragana": "おとうとにいたっては、しゅくだいすらやらない。", "romaji": "Otouto ni itatte wa, shukudai sura yaranai.", "english": "As for my little brother, he doesn't even do his homework." }
+      ]
+    },
+    {
+      "pattern": "〜ものを",
+      "romaji": "~ mono o",
+      "meaning": "if only; I wish (regret/reproach)",
+      "structure": "Verb / い-adj (plain) + ものを",
+      "category": "regret",
+      "explanation": "Expresses regret or reproach that things did not turn out as they should have.",
+      "examples": [
+        { "kanji": "早く言えばよかったものを。", "hiragana": "はやくいえばよかったものを。", "romaji": "Hayaku ieba yokatta mono o.", "english": "If only you had said so sooner." }
+      ]
+    },
+    {
+      "pattern": "〜ところを",
+      "romaji": "~ tokoro o",
+      "meaning": "although (it is a time when); despite",
+      "structure": "Verb / い-adj (plain) / Noun + の + ところを",
+      "category": "concession",
+      "explanation": "A polite set phrase acknowledging an inconvenient moment for the other party.",
+      "examples": [
+        { "kanji": "お忙しいところをすみません。", "hiragana": "おいそがしいところをすみません。", "romaji": "Oisogashii tokoro o sumimasen.", "english": "I'm sorry to bother you when you're busy." }
+      ]
+    },
+    {
+      "pattern": "〜が早いか",
+      "romaji": "~ ga hayai ka",
+      "meaning": "as soon as; the moment that",
+      "structure": "Verb (dictionary/past) + が早いか",
+      "category": "immediacy",
+      "explanation": "The second action happens the instant the first does.",
+      "examples": [
+        { "kanji": "ベルが鳴るが早いか、生徒は教室を飛び出した。", "hiragana": "ベルがなるがはやいか、せいとはきょうしつをとびだした。", "romaji": "Beru ga naru ga hayai ka, seito wa kyoushitsu o tobidashita.", "english": "The moment the bell rang, the students dashed out of the classroom." }
+      ]
+    },
+    {
+      "pattern": "〜や否や",
+      "romaji": "~ ya inaya",
+      "meaning": "as soon as; no sooner than",
+      "structure": "Verb (dictionary) + や否や",
+      "category": "immediacy",
+      "explanation": "A literary expression for one action immediately following another.",
+      "examples": [
+        { "kanji": "家に着くや否や、雨が降り出した。", "hiragana": "いえにつくやいなや、あめがふりだした。", "romaji": "Ie ni tsuku ya inaya, ame ga furidashita.", "english": "No sooner had I reached home than it started to rain." }
+      ]
+    },
+    {
+      "pattern": "〜なり",
+      "romaji": "~ nari",
+      "meaning": "as soon as; the moment (unexpected)",
+      "structure": "Verb (dictionary) + なり",
+      "category": "immediacy",
+      "explanation": "Right after one action, a surprising second action occurs by the same subject.",
+      "examples": [
+        { "kanji": "彼は部屋に入るなり、泣き出した。", "hiragana": "かれはへやにはいるなり、なきだした。", "romaji": "Kare wa heya ni hairu nari, nakidashita.", "english": "The moment he entered the room, he burst into tears." }
+      ]
+    },
+    {
+      "pattern": "〜そばから",
+      "romaji": "~ soba kara",
+      "meaning": "as soon as (repeatedly); no matter how often",
+      "structure": "Verb (dictionary/past) + そばから",
+      "category": "repetition",
+      "explanation": "A result repeatedly undoes an action right after it is done.",
+      "examples": [
+        { "kanji": "覚えるそばから忘れてしまう。", "hiragana": "おぼえるそばからわすれてしまう。", "romaji": "Oboeru soba kara wasurete shimau.", "english": "I forget things as soon as I learn them." }
+      ]
+    },
+    {
+      "pattern": "〜まみれ",
+      "romaji": "~ mamire",
+      "meaning": "covered with (a substance)",
+      "structure": "Noun + まみれ",
+      "category": "state",
+      "explanation": "Covered all over with something dirty or messy.",
+      "examples": [
+        { "kanji": "作業の後、彼は汗まみれだった。", "hiragana": "さぎょうのあと、かれはあせまみれだった。", "romaji": "Sagyou no ato, kare wa ase mamire datta.", "english": "After the work, he was covered in sweat." }
+      ]
+    },
+    {
+      "pattern": "〜ずくめ",
+      "romaji": "~ zukume",
+      "meaning": "entirely; nothing but",
+      "structure": "Noun + ずくめ",
+      "category": "state",
+      "explanation": "Everything is that one thing, with no exceptions.",
+      "examples": [
+        { "kanji": "今年はいいことずくめの一年だった。", "hiragana": "ことしはいいことずくめのいちねんだった。", "romaji": "Kotoshi wa ii koto zukume no ichinen datta.", "english": "This year was full of nothing but good things." }
+      ]
+    },
+    {
+      "pattern": "〜きわまりない",
+      "romaji": "~ kiwamari nai",
+      "meaning": "extremely; utterly",
+      "structure": "な-adj / Noun + きわまりない",
+      "category": "degree",
+      "explanation": "Expresses that a state has reached the utmost degree, in a formal tone.",
+      "examples": [
+        { "kanji": "彼の態度は失礼きわまりない。", "hiragana": "かれのたいどはしつれいきわまりない。", "romaji": "Kare no taido wa shitsurei kiwamari nai.", "english": "His attitude is extremely rude." }
+      ]
+    },
+    {
+      "pattern": "〜の極み",
+      "romaji": "~ no kiwami",
+      "meaning": "the height of; the extreme of",
+      "structure": "Noun + の極み",
+      "category": "degree",
+      "explanation": "Indicates the highest possible degree of a state or emotion.",
+      "examples": [
+        { "kanji": "こんなに歓迎していただき、光栄の極みです。", "hiragana": "こんなにかんげいしていただき、こうえいのきわみです。", "romaji": "Konna ni kangei shite itadaki, kouei no kiwami desu.", "english": "To be welcomed like this is the height of honor." }
+      ]
+    },
+    {
+      "pattern": "〜に堪えない",
+      "romaji": "~ ni taenai",
+      "meaning": "cannot bear to; unbearable",
+      "structure": "Verb (dictionary) / Noun + に堪えない",
+      "category": "emotion",
+      "explanation": "Expresses that something is emotionally unbearable, or too poor to be worth doing.",
+      "examples": [
+        { "kanji": "その光景は見るに堪えなかった。", "hiragana": "そのこうけいはみるにたえなかった。", "romaji": "Sono koukei wa miru ni taenakatta.", "english": "That scene was unbearable to watch." }
+      ]
+    },
+    {
+      "pattern": "〜てやまない",
+      "romaji": "~ te yamanai",
+      "meaning": "to (do) endlessly; to always (feel)",
+      "structure": "Verb (te-form) + やまない",
+      "category": "emotion",
+      "explanation": "Expresses a strong, enduring emotion, often in formal writing or speeches.",
+      "examples": [
+        { "kanji": "皆様のご成功を願ってやみません。", "hiragana": "みなさまのごせいこうをねがってやみません。", "romaji": "Minasama no go-seikou o negatte yamimasen.", "english": "I sincerely wish you all every success." }
+      ]
+    },
+    {
+      "pattern": "〜を禁じ得ない",
+      "romaji": "~ o kinjienai",
+      "meaning": "cannot suppress (an emotion)",
+      "structure": "Noun + を禁じ得ない",
+      "category": "emotion",
+      "explanation": "A formal expression for being unable to hold back a feeling.",
+      "examples": [
+        { "kanji": "その知らせに驚きを禁じ得なかった。", "hiragana": "そのしらせにおどろきをきんじえなかった。", "romaji": "Sono shirase ni odoroki o kinjienakatta.", "english": "I could not suppress my surprise at the news." }
+      ]
+    },
+    {
+      "pattern": "〜といえども",
+      "romaji": "~ to iedomo",
+      "meaning": "even though; although",
+      "structure": "Verb / い-adj / Noun (plain) + といえども",
+      "category": "concession",
+      "explanation": "A formal 'even', conceding a point strongly.",
+      "examples": [
+        { "kanji": "専門家といえども、間違えることはある。", "hiragana": "せんもんかといえども、まちがえることはある。", "romaji": "Senmonka to iedomo, machigaeru koto wa aru.", "english": "Even an expert can make mistakes." }
+      ]
+    },
+    {
+      "pattern": "〜ながらも",
+      "romaji": "~ nagara mo",
+      "meaning": "although; even while",
+      "structure": "Verb (masu-stem) / い-adj / な-adj / Noun + ながらも",
+      "category": "concession",
+      "explanation": "Expresses a contrast — doing or being one thing while another contradictory thing holds.",
+      "examples": [
+        { "kanji": "狭いながらも、快適な部屋だ。", "hiragana": "せまいながらも、かいてきなへやだ。", "romaji": "Semai nagara mo, kaiteki na heya da.", "english": "It's a small but comfortable room." }
+      ]
+    },
+    {
+      "pattern": "〜とはいえ",
+      "romaji": "~ to wa ie",
+      "meaning": "although; that said",
+      "structure": "Verb / い-adj / Noun (plain) + とはいえ",
+      "category": "concession",
+      "explanation": "Concedes a fact while noting the reality differs from what it implies.",
+      "examples": [
+        { "kanji": "春とはいえ、まだ寒い。", "hiragana": "はるとはいえ、まださむい。", "romaji": "Haru to wa ie, mada samui.", "english": "Although it's spring, it's still cold." }
+      ]
+    },
+    {
+      "pattern": "〜であれ",
+      "romaji": "~ de are",
+      "meaning": "even if; no matter (what/who)",
+      "structure": "Noun + であれ; question word + であれ",
+      "category": "concession",
+      "explanation": "Expresses that the result holds regardless of the case.",
+      "examples": [
+        { "kanji": "どんな理由であれ、暴力は許されない。", "hiragana": "どんなりゆうであれ、ぼうりょくはゆるされない。", "romaji": "Donna riyuu de are, bouryoku wa yurusarenai.", "english": "Whatever the reason, violence is not permitted." }
+      ]
+    },
+    {
+      "pattern": "〜であろうと",
+      "romaji": "~ de arou to",
+      "meaning": "no matter; whether it be",
+      "structure": "Noun + であろうと",
+      "category": "concession",
+      "explanation": "Emphasizes that the outcome is unaffected regardless of the noun.",
+      "examples": [
+        { "kanji": "相手が誰であろうと、私は意見を変えない。", "hiragana": "あいてがだれであろうと、わたしはいけんをかえない。", "romaji": "Aite ga dare de arou to, watashi wa iken o kaenai.", "english": "No matter who it is, I won't change my opinion." }
+      ]
+    },
+    {
+      "pattern": "〜にかかわらず",
+      "romaji": "~ ni kakawarazu",
+      "meaning": "regardless of; irrespective of",
+      "structure": "Noun / Verb (dictionary + ない) + にかかわらず",
+      "category": "irrelevance",
+      "explanation": "The result is unaffected by the variable mentioned.",
+      "examples": [
+        { "kanji": "経験の有無にかかわらず、応募できます。", "hiragana": "けいけんのうむにかかわらず、おうぼできます。", "romaji": "Keiken no umu ni kakawarazu, oubo dekimasu.", "english": "You can apply regardless of whether you have experience." }
+      ]
+    },
+    {
+      "pattern": "〜をもって",
+      "romaji": "~ o motte",
+      "meaning": "with; by means of; as of",
+      "structure": "Noun + をもって",
+      "category": "means",
+      "explanation": "A formal expression of a means, or the point at which something takes effect.",
+      "examples": [
+        { "kanji": "本日をもって閉店いたします。", "hiragana": "ほんじつをもってへいてんいたします。", "romaji": "Honjitsu o motte heiten itashimasu.", "english": "We will close for business as of today." }
+      ]
+    },
+    {
+      "pattern": "〜をもとに",
+      "romaji": "~ o moto ni",
+      "meaning": "based on; on the basis of",
+      "structure": "Noun + をもとに",
+      "category": "basis",
+      "explanation": "Indicates the material or basis used to create something.",
+      "examples": [
+        { "kanji": "この映画は実話をもとに作られた。", "hiragana": "このえいがはじつわをもとにつくられた。", "romaji": "Kono eiga wa jitsuwa o moto ni tsukurareta.", "english": "This film was made based on a true story." }
+      ]
+    },
+    {
+      "pattern": "〜をきっかけに",
+      "romaji": "~ o kikkake ni",
+      "meaning": "triggered by; using ... as an opportunity",
+      "structure": "Noun + をきっかけに",
+      "category": "trigger",
+      "explanation": "An event becomes the occasion or trigger for a change.",
+      "examples": [
+        { "kanji": "入院をきっかけに、生活を見直した。", "hiragana": "にゅういんをきっかけに、せいかつをみなおした。", "romaji": "Nyuuin o kikkake ni, seikatsu o minaoshita.", "english": "Being hospitalized prompted me to review my lifestyle." }
+      ]
+    },
+    {
+      "pattern": "〜を踏まえて",
+      "romaji": "~ o fumaete",
+      "meaning": "based on; taking ... into account",
+      "structure": "Noun + を踏まえて",
+      "category": "basis",
+      "explanation": "Do something while taking a fact or premise into consideration.",
+      "examples": [
+        { "kanji": "結果を踏まえて、計画を立て直す。", "hiragana": "けっかをふまえて、けいかくをたてなおす。", "romaji": "Kekka o fumaete, keikaku o tatenaosu.", "english": "Taking the results into account, we'll revise the plan." }
+      ]
+    },
+    {
+      "pattern": "〜ことなく",
+      "romaji": "~ koto naku",
+      "meaning": "without ever; without doing",
+      "structure": "Verb (dictionary) + ことなく",
+      "category": "manner",
+      "explanation": "A formal expression meaning something is done without a particular action occurring.",
+      "examples": [
+        { "kanji": "彼は休むことなく働き続けた。", "hiragana": "かれはやすむことなくはたらきつづけた。", "romaji": "Kare wa yasumu koto naku hataraki tsuzuketa.", "english": "He kept working without ever resting." }
+      ]
+    },
+    {
+      "pattern": "〜まじき",
+      "romaji": "~ majiki",
+      "meaning": "should not; unforgivable (for one's position)",
+      "structure": "Verb (dictionary) + まじき + Noun",
+      "category": "impropriety",
+      "explanation": "A formal, literary expression that an act is unbecoming of someone's role.",
+      "examples": [
+        { "kanji": "それは教師にあるまじき行為だ。", "hiragana": "それはきょうしにあるまじきこういだ。", "romaji": "Sore wa kyoushi ni aru majiki koui da.", "english": "That is conduct unbecoming of a teacher." }
+      ]
+    },
+    {
+      "pattern": "〜べく",
+      "romaji": "~ beku",
+      "meaning": "in order to; with the aim of",
+      "structure": "Verb (dictionary) + べく",
+      "category": "purpose",
+      "explanation": "A formal expression of purpose or intention.",
+      "examples": [
+        { "kanji": "真実を明らかにすべく、調査を始めた。", "hiragana": "しんじつをあきらかにすべく、ちょうさをはじめた。", "romaji": "Shinjitsu o akiraka ni subeku, chousa o hajimeta.", "english": "We began an investigation in order to reveal the truth." }
+      ]
+    },
+    {
+      "pattern": "〜べからず",
+      "romaji": "~ bekarazu",
+      "meaning": "must not; do not (prohibition)",
+      "structure": "Verb (dictionary) + べからず",
+      "category": "prohibition",
+      "explanation": "An old-fashioned, formal prohibition often seen on signs.",
+      "examples": [
+        { "kanji": "ここに入るべからず。", "hiragana": "ここにはいるべからず。", "romaji": "Koko ni hairu bekarazu.", "english": "Do not enter here." }
+      ]
+    },
+    {
+      "pattern": "〜んがために",
+      "romaji": "~ n ga tame ni",
+      "meaning": "in order to; for the sake of",
+      "structure": "Verb (ない-stem) + んがために (する→せんがために)",
+      "category": "purpose",
+      "explanation": "A literary expression of strong purpose.",
+      "examples": [
+        { "kanji": "夢を実現せんがために、努力を続けた。", "hiragana": "ゆめをじつげんせんがために、どりょくをつづけた。", "romaji": "Yume o jitsugen sen ga tame ni, doryoku o tsuzuketa.", "english": "I kept striving in order to realize my dream." }
+      ]
+    },
+    {
+      "pattern": "〜ゆえに",
+      "romaji": "~ yue ni",
+      "meaning": "because of; therefore",
+      "structure": "Verb / い-adj / Noun (plain) + ゆえに",
+      "category": "reason",
+      "explanation": "A formal, literary way to state a cause or reason.",
+      "examples": [
+        { "kanji": "経験が浅いゆえに、失敗も多い。", "hiragana": "けいけんがあさいゆえに、しっぱいもおおい。", "romaji": "Keiken ga asai yue ni, shippai mo ooi.", "english": "Because of little experience, there are many failures." }
+      ]
+    },
+    {
+      "pattern": "〜とあって",
+      "romaji": "~ to atte",
+      "meaning": "given that; because (of the special situation)",
+      "structure": "Verb / い-adj / Noun (plain) + とあって",
+      "category": "reason",
+      "explanation": "Given a special circumstance, a natural consequence follows.",
+      "examples": [
+        { "kanji": "連休とあって、どこも混んでいる。", "hiragana": "れんきゅうとあって、どこもこんでいる。", "romaji": "Renkyuu to atte, doko mo konde iru.", "english": "Since it's a long weekend, everywhere is crowded." }
+      ]
+    },
+    {
+      "pattern": "〜ばこそ",
+      "romaji": "~ ba koso",
+      "meaning": "precisely because",
+      "structure": "Verb (ば-form) / い-adj / な-adj + ばこそ",
+      "category": "emphasis",
+      "explanation": "Emphasizes the reason as the sole and genuine cause.",
+      "examples": [
+        { "kanji": "あなたのことを思えばこそ、厳しく言うのだ。", "hiragana": "あなたのことをおもえばこそ、きびしくいうのだ。", "romaji": "Anata no koto o omoeba koso, kibishiku iu no da.", "english": "It's precisely because I care about you that I speak strictly." }
+      ]
+    },
+    {
+      "pattern": "〜とばかりに",
+      "romaji": "~ to bakari ni",
+      "meaning": "as if to say; as though",
+      "structure": "Clause (plain) + とばかりに",
+      "category": "manner",
+      "explanation": "Describes behaving as if to express something, without actually saying it.",
+      "examples": [
+        { "kanji": "早く帰れとばかりに、彼はドアを開けた。", "hiragana": "はやくかえれとばかりに、かれはドアをあけた。", "romaji": "Hayaku kaere to bakari ni, kare wa doa o aketa.", "english": "He opened the door as if to say 'go home now'." }
+      ]
+    },
+    {
+      "pattern": "〜ともなると",
+      "romaji": "~ to mo naru to",
+      "meaning": "when it comes to; once you become",
+      "structure": "Noun / Verb (dictionary) + ともなると",
+      "category": "situation",
+      "explanation": "Given a certain high level or position, a special situation naturally arises.",
+      "examples": [
+        { "kanji": "社長ともなると、責任も大きい。", "hiragana": "しゃちょうともなると、せきにんもおおきい。", "romaji": "Shachou to mo naru to, sekinin mo ookii.", "english": "Once you become company president, the responsibility is great too." }
+      ]
+    },
+    {
+      "pattern": "〜にたえる",
+      "romaji": "~ ni taeru",
+      "meaning": "worth (doing); can withstand",
+      "structure": "Verb (dictionary) / Noun + にたえる",
+      "category": "worth",
+      "explanation": "Something is worthy of an action, or can endure it.",
+      "examples": [
+        { "kanji": "この作品は鑑賞にたえる。", "hiragana": "このさくひんはかんしょうにたえる。", "romaji": "Kono sakuhin wa kanshou ni taeru.", "english": "This work is worth appreciating." }
+      ]
+    },
+    {
+      "pattern": "〜いかんによって",
+      "romaji": "~ ikan ni yotte",
+      "meaning": "depending on",
+      "structure": "Noun + (の) + いかんによって",
+      "category": "condition",
+      "explanation": "The outcome depends entirely on the noun in question; formal.",
+      "examples": [
+        { "kanji": "結果のいかんによって、対応を変える。", "hiragana": "けっかのいかんによって、たいおうをかえる。", "romaji": "Kekka no ikan ni yotte, taiou o kaeru.", "english": "We'll change our response depending on the results." }
+      ]
+    }
+  ]
+}

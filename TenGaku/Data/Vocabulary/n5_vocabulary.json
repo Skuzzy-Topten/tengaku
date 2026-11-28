@@ -1,0 +1,4372 @@
+{
+  "level": "N5",
+  "description": "Complete N5 vocabulary in a single file. Each entry has a tier (basic, intermediate, advanced) so difficulty grouping is preserved. Fields: kanji, hiragana, romaji, english, type, tier. Words with no standard kanji form have kanji set to null.",
+  "count": 545,
+  "tiers": {
+    "basic": 186,
+    "intermediate": 240,
+    "advanced": 119
+  },
+  "vocabulary": [
+    {
+      "kanji": null,
+      "hiragana": "こんにちは",
+      "romaji": "konnichiwa",
+      "english": "hello / good afternoon",
+      "type": "expression",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "おはようございます",
+      "romaji": "ohayou gozaimasu",
+      "english": "good morning",
+      "type": "expression",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "こんばんは",
+      "romaji": "konbanwa",
+      "english": "good evening",
+      "type": "expression",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "さようなら",
+      "romaji": "sayounara",
+      "english": "goodbye",
+      "type": "expression",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "ありがとう",
+      "romaji": "arigatou",
+      "english": "thank you",
+      "type": "expression",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "すみません",
+      "romaji": "sumimasen",
+      "english": "excuse me / sorry",
+      "type": "expression",
+      "tier": "basic"
+    },
+    {
+      "kanji": "私",
+      "hiragana": "わたし",
+      "romaji": "watashi",
+      "english": "I / me",
+      "type": "pronoun",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "あなた",
+      "romaji": "anata",
+      "english": "you",
+      "type": "pronoun",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "これ",
+      "romaji": "kore",
+      "english": "this (thing)",
+      "type": "pronoun",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "それ",
+      "romaji": "sore",
+      "english": "that (thing)",
+      "type": "pronoun",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "あれ",
+      "romaji": "are",
+      "english": "that over there",
+      "type": "pronoun",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "ここ",
+      "romaji": "koko",
+      "english": "here",
+      "type": "pronoun",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "そこ",
+      "romaji": "soko",
+      "english": "there",
+      "type": "pronoun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "一",
+      "hiragana": "いち",
+      "romaji": "ichi",
+      "english": "one",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": "二",
+      "hiragana": "に",
+      "romaji": "ni",
+      "english": "two",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": "三",
+      "hiragana": "さん",
+      "romaji": "san",
+      "english": "three",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": "四",
+      "hiragana": "よん",
+      "romaji": "yon",
+      "english": "four",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": "五",
+      "hiragana": "ご",
+      "romaji": "go",
+      "english": "five",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": "六",
+      "hiragana": "ろく",
+      "romaji": "roku",
+      "english": "six",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": "七",
+      "hiragana": "なな",
+      "romaji": "nana",
+      "english": "seven",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": "八",
+      "hiragana": "はち",
+      "romaji": "hachi",
+      "english": "eight",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": "九",
+      "hiragana": "きゅう",
+      "romaji": "kyuu",
+      "english": "nine",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": "十",
+      "hiragana": "じゅう",
+      "romaji": "juu",
+      "english": "ten",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": "百",
+      "hiragana": "ひゃく",
+      "romaji": "hyaku",
+      "english": "hundred",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": "千",
+      "hiragana": "せん",
+      "romaji": "sen",
+      "english": "thousand",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": "人",
+      "hiragana": "ひと",
+      "romaji": "hito",
+      "english": "person",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "男",
+      "hiragana": "おとこ",
+      "romaji": "otoko",
+      "english": "man / male",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "女",
+      "hiragana": "おんな",
+      "romaji": "onna",
+      "english": "woman / female",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "子供",
+      "hiragana": "こども",
+      "romaji": "kodomo",
+      "english": "child",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "友達",
+      "hiragana": "ともだち",
+      "romaji": "tomodachi",
+      "english": "friend",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "先生",
+      "hiragana": "せんせい",
+      "romaji": "sensei",
+      "english": "teacher",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "学生",
+      "hiragana": "がくせい",
+      "romaji": "gakusei",
+      "english": "student",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "学校",
+      "hiragana": "がっこう",
+      "romaji": "gakkou",
+      "english": "school",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "家",
+      "hiragana": "いえ",
+      "romaji": "ie",
+      "english": "house / home",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "車",
+      "hiragana": "くるま",
+      "romaji": "kuruma",
+      "english": "car",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "水",
+      "hiragana": "みず",
+      "romaji": "mizu",
+      "english": "water",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "火",
+      "hiragana": "ひ",
+      "romaji": "hi",
+      "english": "fire",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "本",
+      "hiragana": "ほん",
+      "romaji": "hon",
+      "english": "book",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "卵",
+      "hiragana": "たまご",
+      "romaji": "tamago",
+      "english": "egg",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "食べ物",
+      "hiragana": "たべもの",
+      "romaji": "tabemono",
+      "english": "food",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "飲み物",
+      "hiragana": "のみもの",
+      "romaji": "nomimono",
+      "english": "drink / beverage",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "魚",
+      "hiragana": "さかな",
+      "romaji": "sakana",
+      "english": "fish",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "肉",
+      "hiragana": "にく",
+      "romaji": "niku",
+      "english": "meat",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "米",
+      "hiragana": "こめ",
+      "romaji": "kome",
+      "english": "rice (uncooked)",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "犬",
+      "hiragana": "いぬ",
+      "romaji": "inu",
+      "english": "dog",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "猫",
+      "hiragana": "ねこ",
+      "romaji": "neko",
+      "english": "cat",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "目",
+      "hiragana": "め",
+      "romaji": "me",
+      "english": "eye",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "耳",
+      "hiragana": "みみ",
+      "romaji": "mimi",
+      "english": "ear",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "口",
+      "hiragana": "くち",
+      "romaji": "kuchi",
+      "english": "mouth",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "手",
+      "hiragana": "て",
+      "romaji": "te",
+      "english": "hand",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "足",
+      "hiragana": "あし",
+      "romaji": "ashi",
+      "english": "foot / leg",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "日",
+      "hiragana": "ひ",
+      "romaji": "hi",
+      "english": "day / sun",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "月",
+      "hiragana": "つき",
+      "romaji": "tsuki",
+      "english": "moon / month",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "年",
+      "hiragana": "とし",
+      "romaji": "toshi",
+      "english": "year",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "時間",
+      "hiragana": "じかん",
+      "romaji": "jikan",
+      "english": "time / hour",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "今",
+      "hiragana": "いま",
+      "romaji": "ima",
+      "english": "now",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "今日",
+      "hiragana": "きょう",
+      "romaji": "kyou",
+      "english": "today",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "明日",
+      "hiragana": "あした",
+      "romaji": "ashita",
+      "english": "tomorrow",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "昨日",
+      "hiragana": "きのう",
+      "romaji": "kinou",
+      "english": "yesterday",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "食べる",
+      "hiragana": "たべる",
+      "romaji": "taberu",
+      "english": "to eat",
+      "type": "verb",
+      "tier": "basic"
+    },
+    {
+      "kanji": "飲む",
+      "hiragana": "のむ",
+      "romaji": "nomu",
+      "english": "to drink",
+      "type": "verb",
+      "tier": "basic"
+    },
+    {
+      "kanji": "見る",
+      "hiragana": "みる",
+      "romaji": "miru",
+      "english": "to see / to watch",
+      "type": "verb",
+      "tier": "basic"
+    },
+    {
+      "kanji": "聞く",
+      "hiragana": "きく",
+      "romaji": "kiku",
+      "english": "to listen / to ask",
+      "type": "verb",
+      "tier": "basic"
+    },
+    {
+      "kanji": "話す",
+      "hiragana": "はなす",
+      "romaji": "hanasu",
+      "english": "to speak / to talk",
+      "type": "verb",
+      "tier": "basic"
+    },
+    {
+      "kanji": "読む",
+      "hiragana": "よむ",
+      "romaji": "yomu",
+      "english": "to read",
+      "type": "verb",
+      "tier": "basic"
+    },
+    {
+      "kanji": "書く",
+      "hiragana": "かく",
+      "romaji": "kaku",
+      "english": "to write",
+      "type": "verb",
+      "tier": "basic"
+    },
+    {
+      "kanji": "行く",
+      "hiragana": "いく",
+      "romaji": "iku",
+      "english": "to go",
+      "type": "verb",
+      "tier": "basic"
+    },
+    {
+      "kanji": "来る",
+      "hiragana": "くる",
+      "romaji": "kuru",
+      "english": "to come",
+      "type": "verb",
+      "tier": "basic"
+    },
+    {
+      "kanji": "する",
+      "hiragana": "する",
+      "romaji": "suru",
+      "english": "to do",
+      "type": "verb",
+      "tier": "basic"
+    },
+    {
+      "kanji": "買う",
+      "hiragana": "かう",
+      "romaji": "kau",
+      "english": "to buy",
+      "type": "verb",
+      "tier": "basic"
+    },
+    {
+      "kanji": "帰る",
+      "hiragana": "かえる",
+      "romaji": "kaeru",
+      "english": "to return / to go home",
+      "type": "verb",
+      "tier": "basic"
+    },
+    {
+      "kanji": "大きい",
+      "hiragana": "おおきい",
+      "romaji": "ookii",
+      "english": "big",
+      "type": "i-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": "小さい",
+      "hiragana": "ちいさい",
+      "romaji": "chiisai",
+      "english": "small",
+      "type": "i-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": "新しい",
+      "hiragana": "あたらしい",
+      "romaji": "atarashii",
+      "english": "new",
+      "type": "i-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": "古い",
+      "hiragana": "ふるい",
+      "romaji": "furui",
+      "english": "old (things)",
+      "type": "i-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": "高い",
+      "hiragana": "たかい",
+      "romaji": "takai",
+      "english": "high / expensive",
+      "type": "i-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": "安い",
+      "hiragana": "やすい",
+      "romaji": "yasui",
+      "english": "cheap",
+      "type": "i-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": "良い",
+      "hiragana": "いい",
+      "romaji": "ii",
+      "english": "good",
+      "type": "i-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "きれい",
+      "romaji": "kirei",
+      "english": "pretty / clean",
+      "type": "na-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": "元気",
+      "hiragana": "げんき",
+      "romaji": "genki",
+      "english": "healthy / energetic",
+      "type": "na-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": "父",
+      "hiragana": "ちち",
+      "romaji": "chichi",
+      "english": "father (own)",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "母",
+      "hiragana": "はは",
+      "romaji": "haha",
+      "english": "mother (own)",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "兄",
+      "hiragana": "あに",
+      "romaji": "ani",
+      "english": "older brother",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "姉",
+      "hiragana": "あね",
+      "romaji": "ane",
+      "english": "older sister",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "弟",
+      "hiragana": "おとうと",
+      "romaji": "otouto",
+      "english": "younger brother",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "妹",
+      "hiragana": "いもうと",
+      "romaji": "imouto",
+      "english": "younger sister",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "家族",
+      "hiragana": "かぞく",
+      "romaji": "kazoku",
+      "english": "family",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "会社",
+      "hiragana": "かいしゃ",
+      "romaji": "kaisha",
+      "english": "company / office",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "店",
+      "hiragana": "みせ",
+      "romaji": "mise",
+      "english": "shop / store",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "駅",
+      "hiragana": "えき",
+      "romaji": "eki",
+      "english": "train station",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "病院",
+      "hiragana": "びょういん",
+      "romaji": "byouin",
+      "english": "hospital",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "銀行",
+      "hiragana": "ぎんこう",
+      "romaji": "ginkou",
+      "english": "bank",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "図書館",
+      "hiragana": "としょかん",
+      "romaji": "toshokan",
+      "english": "library",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "郵便局",
+      "hiragana": "ゆうびんきょく",
+      "romaji": "yuubinkyoku",
+      "english": "post office",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "町",
+      "hiragana": "まち",
+      "romaji": "machi",
+      "english": "town",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "国",
+      "hiragana": "くに",
+      "romaji": "kuni",
+      "english": "country",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "道",
+      "hiragana": "みち",
+      "romaji": "michi",
+      "english": "road / street",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "部屋",
+      "hiragana": "へや",
+      "romaji": "heya",
+      "english": "room",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "窓",
+      "hiragana": "まど",
+      "romaji": "mado",
+      "english": "window",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "机",
+      "hiragana": "つくえ",
+      "romaji": "tsukue",
+      "english": "desk",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "椅子",
+      "hiragana": "いす",
+      "romaji": "isu",
+      "english": "chair",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "電話",
+      "hiragana": "でんわ",
+      "romaji": "denwa",
+      "english": "telephone",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "手紙",
+      "hiragana": "てがみ",
+      "romaji": "tegami",
+      "english": "letter",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "新聞",
+      "hiragana": "しんぶん",
+      "romaji": "shinbun",
+      "english": "newspaper",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "映画",
+      "hiragana": "えいが",
+      "romaji": "eiga",
+      "english": "movie",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "音楽",
+      "hiragana": "おんがく",
+      "romaji": "ongaku",
+      "english": "music",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "写真",
+      "hiragana": "しゃしん",
+      "romaji": "shashin",
+      "english": "photograph",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "天気",
+      "hiragana": "てんき",
+      "romaji": "tenki",
+      "english": "weather",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "雨",
+      "hiragana": "あめ",
+      "romaji": "ame",
+      "english": "rain",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "雪",
+      "hiragana": "ゆき",
+      "romaji": "yuki",
+      "english": "snow",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "風",
+      "hiragana": "かぜ",
+      "romaji": "kaze",
+      "english": "wind",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "空",
+      "hiragana": "そら",
+      "romaji": "sora",
+      "english": "sky",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "山",
+      "hiragana": "やま",
+      "romaji": "yama",
+      "english": "mountain",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "川",
+      "hiragana": "かわ",
+      "romaji": "kawa",
+      "english": "river",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "海",
+      "hiragana": "うみ",
+      "romaji": "umi",
+      "english": "sea / ocean",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "木",
+      "hiragana": "き",
+      "romaji": "ki",
+      "english": "tree / wood",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "花",
+      "hiragana": "はな",
+      "romaji": "hana",
+      "english": "flower",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "朝",
+      "hiragana": "あさ",
+      "romaji": "asa",
+      "english": "morning",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "昼",
+      "hiragana": "ひる",
+      "romaji": "hiru",
+      "english": "noon / daytime",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "夜",
+      "hiragana": "よる",
+      "romaji": "yoru",
+      "english": "night",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "週間",
+      "hiragana": "しゅうかん",
+      "romaji": "shuukan",
+      "english": "week",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "毎日",
+      "hiragana": "まいにち",
+      "romaji": "mainichi",
+      "english": "every day",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "名前",
+      "hiragana": "なまえ",
+      "romaji": "namae",
+      "english": "name",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "言葉",
+      "hiragana": "ことば",
+      "romaji": "kotoba",
+      "english": "word / language",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "仕事",
+      "hiragana": "しごと",
+      "romaji": "shigoto",
+      "english": "work / job",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "起きる",
+      "hiragana": "おきる",
+      "romaji": "okiru",
+      "english": "to wake up / get up",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "寝る",
+      "hiragana": "ねる",
+      "romaji": "neru",
+      "english": "to sleep / go to bed",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "働く",
+      "hiragana": "はたらく",
+      "romaji": "hataraku",
+      "english": "to work",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "休む",
+      "hiragana": "やすむ",
+      "romaji": "yasumu",
+      "english": "to rest / take a break",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "会う",
+      "hiragana": "あう",
+      "romaji": "au",
+      "english": "to meet",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "待つ",
+      "hiragana": "まつ",
+      "romaji": "matsu",
+      "english": "to wait",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "使う",
+      "hiragana": "つかう",
+      "romaji": "tsukau",
+      "english": "to use",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "作る",
+      "hiragana": "つくる",
+      "romaji": "tsukuru",
+      "english": "to make",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "立つ",
+      "hiragana": "たつ",
+      "romaji": "tatsu",
+      "english": "to stand",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "座る",
+      "hiragana": "すわる",
+      "romaji": "suwaru",
+      "english": "to sit",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "歩く",
+      "hiragana": "あるく",
+      "romaji": "aruku",
+      "english": "to walk",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "走る",
+      "hiragana": "はしる",
+      "romaji": "hashiru",
+      "english": "to run",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "泳ぐ",
+      "hiragana": "およぐ",
+      "romaji": "oyogu",
+      "english": "to swim",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "入る",
+      "hiragana": "はいる",
+      "romaji": "hairu",
+      "english": "to enter",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "出る",
+      "hiragana": "でる",
+      "romaji": "deru",
+      "english": "to leave / go out",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "開ける",
+      "hiragana": "あける",
+      "romaji": "akeru",
+      "english": "to open",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "閉める",
+      "hiragana": "しめる",
+      "romaji": "shimeru",
+      "english": "to close",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "教える",
+      "hiragana": "おしえる",
+      "romaji": "oshieru",
+      "english": "to teach / tell",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "習う",
+      "hiragana": "ならう",
+      "romaji": "narau",
+      "english": "to learn",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "分かる",
+      "hiragana": "わかる",
+      "romaji": "wakaru",
+      "english": "to understand",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "知る",
+      "hiragana": "しる",
+      "romaji": "shiru",
+      "english": "to know",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "思う",
+      "hiragana": "おもう",
+      "romaji": "omou",
+      "english": "to think",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "暑い",
+      "hiragana": "あつい",
+      "romaji": "atsui",
+      "english": "hot (weather)",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "寒い",
+      "hiragana": "さむい",
+      "romaji": "samui",
+      "english": "cold (weather)",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "暖かい",
+      "hiragana": "あたたかい",
+      "romaji": "atatakai",
+      "english": "warm",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "涼しい",
+      "hiragana": "すずしい",
+      "romaji": "suzushii",
+      "english": "cool",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "楽しい",
+      "hiragana": "たのしい",
+      "romaji": "tanoshii",
+      "english": "fun / enjoyable",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "面白い",
+      "hiragana": "おもしろい",
+      "romaji": "omoshiroi",
+      "english": "interesting / funny",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "難しい",
+      "hiragana": "むずかしい",
+      "romaji": "muzukashii",
+      "english": "difficult",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "易しい",
+      "hiragana": "やさしい",
+      "romaji": "yasashii",
+      "english": "easy",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "忙しい",
+      "hiragana": "いそがしい",
+      "romaji": "isogashii",
+      "english": "busy",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "早い",
+      "hiragana": "はやい",
+      "romaji": "hayai",
+      "english": "early / fast",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "遅い",
+      "hiragana": "おそい",
+      "romaji": "osoi",
+      "english": "late / slow",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "有名",
+      "hiragana": "ゆうめい",
+      "romaji": "yuumei",
+      "english": "famous",
+      "type": "na-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "便利",
+      "hiragana": "べんり",
+      "romaji": "benri",
+      "english": "convenient",
+      "type": "na-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "静か",
+      "hiragana": "しずか",
+      "romaji": "shizuka",
+      "english": "quiet",
+      "type": "na-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "月曜日",
+      "hiragana": "げつようび",
+      "romaji": "getsuyoubi",
+      "english": "Monday",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "火曜日",
+      "hiragana": "かようび",
+      "romaji": "kayoubi",
+      "english": "Tuesday",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "水曜日",
+      "hiragana": "すいようび",
+      "romaji": "suiyoubi",
+      "english": "Wednesday",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "木曜日",
+      "hiragana": "もくようび",
+      "romaji": "mokuyoubi",
+      "english": "Thursday",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "金曜日",
+      "hiragana": "きんようび",
+      "romaji": "kinyoubi",
+      "english": "Friday",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "土曜日",
+      "hiragana": "どようび",
+      "romaji": "doyoubi",
+      "english": "Saturday",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "日曜日",
+      "hiragana": "にちようび",
+      "romaji": "nichiyoubi",
+      "english": "Sunday",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "春",
+      "hiragana": "はる",
+      "romaji": "haru",
+      "english": "spring",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "夏",
+      "hiragana": "なつ",
+      "romaji": "natsu",
+      "english": "summer",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "秋",
+      "hiragana": "あき",
+      "romaji": "aki",
+      "english": "autumn / fall",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "冬",
+      "hiragana": "ふゆ",
+      "romaji": "fuyu",
+      "english": "winter",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "午前",
+      "hiragana": "ごぜん",
+      "romaji": "gozen",
+      "english": "morning / a.m.",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "午後",
+      "hiragana": "ごご",
+      "romaji": "gogo",
+      "english": "afternoon / p.m.",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "半",
+      "hiragana": "はん",
+      "romaji": "han",
+      "english": "half (past the hour)",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "分",
+      "hiragana": "ふん",
+      "romaji": "fun",
+      "english": "minute",
+      "type": "counter",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "時",
+      "hiragana": "じ",
+      "romaji": "ji",
+      "english": "o'clock / hour",
+      "type": "counter",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "円",
+      "hiragana": "えん",
+      "romaji": "en",
+      "english": "yen",
+      "type": "counter",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "回",
+      "hiragana": "かい",
+      "romaji": "kai",
+      "english": "counter for times/occurrences",
+      "type": "counter",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "枚",
+      "hiragana": "まい",
+      "romaji": "mai",
+      "english": "counter for flat objects",
+      "type": "counter",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "個",
+      "hiragana": "こ",
+      "romaji": "ko",
+      "english": "counter for small objects",
+      "type": "counter",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "何",
+      "hiragana": "なに",
+      "romaji": "nani",
+      "english": "what",
+      "type": "question word",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "誰",
+      "hiragana": "だれ",
+      "romaji": "dare",
+      "english": "who",
+      "type": "question word",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "いつ",
+      "romaji": "itsu",
+      "english": "when",
+      "type": "question word",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "どこ",
+      "romaji": "doko",
+      "english": "where",
+      "type": "question word",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "どう",
+      "romaji": "dou",
+      "english": "how",
+      "type": "question word",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "どうして",
+      "romaji": "doushite",
+      "english": "why",
+      "type": "question word",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "どれ",
+      "romaji": "dore",
+      "english": "which one",
+      "type": "question word",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "いくら",
+      "romaji": "ikura",
+      "english": "how much (price)",
+      "type": "question word",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "いくつ",
+      "romaji": "ikutsu",
+      "english": "how many / how old",
+      "type": "question word",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "何時",
+      "hiragana": "なんじ",
+      "romaji": "nanji",
+      "english": "what time",
+      "type": "question word",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "たくさん",
+      "romaji": "takusan",
+      "english": "a lot / many",
+      "type": "adverb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "少し",
+      "hiragana": "すこし",
+      "romaji": "sukoshi",
+      "english": "a little",
+      "type": "adverb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "とても",
+      "romaji": "totemo",
+      "english": "very",
+      "type": "adverb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "あまり",
+      "romaji": "amari",
+      "english": "not much (with negative)",
+      "type": "adverb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "ときどき",
+      "romaji": "tokidoki",
+      "english": "sometimes",
+      "type": "adverb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "よく",
+      "romaji": "yoku",
+      "english": "often / well",
+      "type": "adverb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "いつも",
+      "romaji": "itsumo",
+      "english": "always",
+      "type": "adverb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "また",
+      "romaji": "mata",
+      "english": "again",
+      "type": "adverb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "もう",
+      "romaji": "mou",
+      "english": "already",
+      "type": "adverb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "まだ",
+      "romaji": "mada",
+      "english": "still / not yet",
+      "type": "adverb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "ちょっと",
+      "romaji": "chotto",
+      "english": "a little / a moment",
+      "type": "adverb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "すぐに",
+      "romaji": "sugu ni",
+      "english": "immediately / soon",
+      "type": "adverb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "一番",
+      "hiragana": "いちばん",
+      "romaji": "ichiban",
+      "english": "most / number one",
+      "type": "adverb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "はい",
+      "romaji": "hai",
+      "english": "yes",
+      "type": "expression",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "いいえ",
+      "romaji": "iie",
+      "english": "no",
+      "type": "expression",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "そして",
+      "romaji": "soshite",
+      "english": "and then",
+      "type": "conjunction",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "でも",
+      "romaji": "demo",
+      "english": "but / however",
+      "type": "conjunction",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "から",
+      "romaji": "kara",
+      "english": "because / from",
+      "type": "conjunction",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "英語",
+      "hiragana": "えいご",
+      "romaji": "eigo",
+      "english": "English language",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "日本語",
+      "hiragana": "にほんご",
+      "romaji": "nihongo",
+      "english": "Japanese language",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "日本",
+      "hiragana": "にほん",
+      "romaji": "nihon",
+      "english": "Japan",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "旅行",
+      "hiragana": "りょこう",
+      "romaji": "ryokou",
+      "english": "travel / trip",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "切符",
+      "hiragana": "きっぷ",
+      "romaji": "kippu",
+      "english": "ticket",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "電車",
+      "hiragana": "でんしゃ",
+      "romaji": "densha",
+      "english": "train",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "飛行機",
+      "hiragana": "ひこうき",
+      "romaji": "hikouki",
+      "english": "airplane",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "自転車",
+      "hiragana": "じてんしゃ",
+      "romaji": "jitensha",
+      "english": "bicycle",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "服",
+      "hiragana": "ふく",
+      "romaji": "fuku",
+      "english": "clothes",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "靴",
+      "hiragana": "くつ",
+      "romaji": "kutsu",
+      "english": "shoes",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "傘",
+      "hiragana": "かさ",
+      "romaji": "kasa",
+      "english": "umbrella",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "財布",
+      "hiragana": "さいふ",
+      "romaji": "saifu",
+      "english": "wallet",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "鍵",
+      "hiragana": "かぎ",
+      "romaji": "kagi",
+      "english": "key",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "問題",
+      "hiragana": "もんだい",
+      "romaji": "mondai",
+      "english": "problem / question",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "質問",
+      "hiragana": "しつもん",
+      "romaji": "shitsumon",
+      "english": "question (asked)",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "答え",
+      "hiragana": "こたえ",
+      "romaji": "kotae",
+      "english": "answer",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "意味",
+      "hiragana": "いみ",
+      "romaji": "imi",
+      "english": "meaning",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "貸す",
+      "hiragana": "かす",
+      "romaji": "kasu",
+      "english": "to lend",
+      "type": "verb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "借りる",
+      "hiragana": "かりる",
+      "romaji": "kariru",
+      "english": "to borrow",
+      "type": "verb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "返す",
+      "hiragana": "かえす",
+      "romaji": "kaesu",
+      "english": "to return (something)",
+      "type": "verb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "始まる",
+      "hiragana": "はじまる",
+      "romaji": "hajimaru",
+      "english": "to begin (intransitive)",
+      "type": "verb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "終わる",
+      "hiragana": "おわる",
+      "romaji": "owaru",
+      "english": "to end / finish",
+      "type": "verb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "覚える",
+      "hiragana": "おぼえる",
+      "romaji": "oboeru",
+      "english": "to memorize / remember",
+      "type": "verb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "忘れる",
+      "hiragana": "わすれる",
+      "romaji": "wasureru",
+      "english": "to forget",
+      "type": "verb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "遊ぶ",
+      "hiragana": "あそぶ",
+      "romaji": "asobu",
+      "english": "to play / have fun",
+      "type": "verb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "歌う",
+      "hiragana": "うたう",
+      "romaji": "utau",
+      "english": "to sing",
+      "type": "verb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "撮る",
+      "hiragana": "とる",
+      "romaji": "toru",
+      "english": "to take (a photo)",
+      "type": "verb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "洗う",
+      "hiragana": "あらう",
+      "romaji": "arau",
+      "english": "to wash",
+      "type": "verb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "明るい",
+      "hiragana": "あかるい",
+      "romaji": "akarui",
+      "english": "bright / cheerful",
+      "type": "i-adjective",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "暗い",
+      "hiragana": "くらい",
+      "romaji": "kurai",
+      "english": "dark",
+      "type": "i-adjective",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "重い",
+      "hiragana": "おもい",
+      "romaji": "omoi",
+      "english": "heavy",
+      "type": "i-adjective",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "軽い",
+      "hiragana": "かるい",
+      "romaji": "karui",
+      "english": "light (weight)",
+      "type": "i-adjective",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "一つ",
+      "hiragana": "ひとつ",
+      "romaji": "hitotsu",
+      "english": "one (thing)",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": "二つ",
+      "hiragana": "ふたつ",
+      "romaji": "futatsu",
+      "english": "two (things)",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": "三つ",
+      "hiragana": "みっつ",
+      "romaji": "mittsu",
+      "english": "three (things)",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": "四つ",
+      "hiragana": "よっつ",
+      "romaji": "yottsu",
+      "english": "four (things)",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": "五つ",
+      "hiragana": "いつつ",
+      "romaji": "itsutsu",
+      "english": "five (things)",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": "六つ",
+      "hiragana": "むっつ",
+      "romaji": "muttsu",
+      "english": "six (things)",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": "七つ",
+      "hiragana": "ななつ",
+      "romaji": "nanatsu",
+      "english": "seven (things)",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": "八つ",
+      "hiragana": "やっつ",
+      "romaji": "yattsu",
+      "english": "eight (things)",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": "九つ",
+      "hiragana": "ここのつ",
+      "romaji": "kokonotsu",
+      "english": "nine (things)",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": "十",
+      "hiragana": "とお",
+      "romaji": "too",
+      "english": "ten (things)",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "ゼロ",
+      "romaji": "zero",
+      "english": "zero",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": "一人",
+      "hiragana": "ひとり",
+      "romaji": "hitori",
+      "english": "one person / alone",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": "二人",
+      "hiragana": "ふたり",
+      "romaji": "futari",
+      "english": "two people",
+      "type": "number",
+      "tier": "basic"
+    },
+    {
+      "kanji": "色",
+      "hiragana": "いろ",
+      "romaji": "iro",
+      "english": "color",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "白い",
+      "hiragana": "しろい",
+      "romaji": "shiroi",
+      "english": "white",
+      "type": "i-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": "黒い",
+      "hiragana": "くろい",
+      "romaji": "kuroi",
+      "english": "black",
+      "type": "i-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": "赤い",
+      "hiragana": "あかい",
+      "romaji": "akai",
+      "english": "red",
+      "type": "i-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": "青い",
+      "hiragana": "あおい",
+      "romaji": "aoi",
+      "english": "blue",
+      "type": "i-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": "長い",
+      "hiragana": "ながい",
+      "romaji": "nagai",
+      "english": "long",
+      "type": "i-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": "短い",
+      "hiragana": "みじかい",
+      "romaji": "mijikai",
+      "english": "short",
+      "type": "i-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": "近い",
+      "hiragana": "ちかい",
+      "romaji": "chikai",
+      "english": "near / close",
+      "type": "i-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": "遠い",
+      "hiragana": "とおい",
+      "romaji": "tooi",
+      "english": "far",
+      "type": "i-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": "広い",
+      "hiragana": "ひろい",
+      "romaji": "hiroi",
+      "english": "wide / spacious",
+      "type": "i-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": "多い",
+      "hiragana": "おおい",
+      "romaji": "ooi",
+      "english": "many / a lot",
+      "type": "i-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": "少ない",
+      "hiragana": "すくない",
+      "romaji": "sukunai",
+      "english": "few / little",
+      "type": "i-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": "美味しい",
+      "hiragana": "おいしい",
+      "romaji": "oishii",
+      "english": "delicious",
+      "type": "i-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": "大丈夫",
+      "hiragana": "だいじょうぶ",
+      "romaji": "daijoubu",
+      "english": "all right / okay",
+      "type": "na-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": "好き",
+      "hiragana": "すき",
+      "romaji": "suki",
+      "english": "liked / favorite",
+      "type": "na-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": "嫌い",
+      "hiragana": "きらい",
+      "romaji": "kirai",
+      "english": "disliked / hated",
+      "type": "na-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": "同じ",
+      "hiragana": "おなじ",
+      "romaji": "onaji",
+      "english": "same",
+      "type": "na-adjective",
+      "tier": "basic"
+    },
+    {
+      "kanji": "持つ",
+      "hiragana": "もつ",
+      "romaji": "motsu",
+      "english": "to hold / to have",
+      "type": "verb",
+      "tier": "basic"
+    },
+    {
+      "kanji": "乗る",
+      "hiragana": "のる",
+      "romaji": "noru",
+      "english": "to ride / to board",
+      "type": "verb",
+      "tier": "basic"
+    },
+    {
+      "kanji": "住む",
+      "hiragana": "すむ",
+      "romaji": "sumu",
+      "english": "to live / to reside",
+      "type": "verb",
+      "tier": "basic"
+    },
+    {
+      "kanji": "着る",
+      "hiragana": "きる",
+      "romaji": "kiru",
+      "english": "to wear (upper body)",
+      "type": "verb",
+      "tier": "basic"
+    },
+    {
+      "kanji": "切る",
+      "hiragana": "きる",
+      "romaji": "kiru",
+      "english": "to cut",
+      "type": "verb",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "ある",
+      "romaji": "aru",
+      "english": "to be / to exist (things)",
+      "type": "verb",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "いる",
+      "romaji": "iru",
+      "english": "to be / to exist (living)",
+      "type": "verb",
+      "tier": "basic"
+    },
+    {
+      "kanji": "勉強",
+      "hiragana": "べんきょう",
+      "romaji": "benkyou",
+      "english": "study",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "買い物",
+      "hiragana": "かいもの",
+      "romaji": "kaimono",
+      "english": "shopping",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "お父さん",
+      "hiragana": "おとうさん",
+      "romaji": "otousan",
+      "english": "father (someone's)",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "お母さん",
+      "hiragana": "おかあさん",
+      "romaji": "okaasan",
+      "english": "mother (someone's)",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "お兄さん",
+      "hiragana": "おにいさん",
+      "romaji": "oniisan",
+      "english": "older brother (someone's)",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "お姉さん",
+      "hiragana": "おねえさん",
+      "romaji": "oneesan",
+      "english": "older sister (someone's)",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "ご飯",
+      "hiragana": "ごはん",
+      "romaji": "gohan",
+      "english": "cooked rice / meal",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "パン",
+      "romaji": "pan",
+      "english": "bread",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "野菜",
+      "hiragana": "やさい",
+      "romaji": "yasai",
+      "english": "vegetable",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "果物",
+      "hiragana": "くだもの",
+      "romaji": "kudamono",
+      "english": "fruit",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "りんご",
+      "romaji": "ringo",
+      "english": "apple",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "お茶",
+      "hiragana": "おちゃ",
+      "romaji": "ocha",
+      "english": "tea",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "コーヒー",
+      "romaji": "koohii",
+      "english": "coffee",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "朝ご飯",
+      "hiragana": "あさごはん",
+      "romaji": "asagohan",
+      "english": "breakfast",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "昼ご飯",
+      "hiragana": "ひるごはん",
+      "romaji": "hirugohan",
+      "english": "lunch",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "晩ご飯",
+      "hiragana": "ばんごはん",
+      "romaji": "bangohan",
+      "english": "dinner",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "トイレ",
+      "romaji": "toire",
+      "english": "toilet",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "公園",
+      "hiragana": "こうえん",
+      "romaji": "kouen",
+      "english": "park",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "デパート",
+      "romaji": "depaato",
+      "english": "department store",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "スーパー",
+      "romaji": "suupaa",
+      "english": "supermarket",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "ホテル",
+      "romaji": "hoteru",
+      "english": "hotel",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "レストラン",
+      "romaji": "resutoran",
+      "english": "restaurant",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "大学",
+      "hiragana": "だいがく",
+      "romaji": "daigaku",
+      "english": "university",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "上",
+      "hiragana": "うえ",
+      "romaji": "ue",
+      "english": "up / above / on",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "下",
+      "hiragana": "した",
+      "romaji": "shita",
+      "english": "down / below / under",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "前",
+      "hiragana": "まえ",
+      "romaji": "mae",
+      "english": "front / before",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "後ろ",
+      "hiragana": "うしろ",
+      "romaji": "ushiro",
+      "english": "behind / back",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "右",
+      "hiragana": "みぎ",
+      "romaji": "migi",
+      "english": "right",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "左",
+      "hiragana": "ひだり",
+      "romaji": "hidari",
+      "english": "left",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "中",
+      "hiragana": "なか",
+      "romaji": "naka",
+      "english": "inside / middle",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "外",
+      "hiragana": "そと",
+      "romaji": "soto",
+      "english": "outside",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "テレビ",
+      "romaji": "terebi",
+      "english": "television",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "カメラ",
+      "romaji": "kamera",
+      "english": "camera",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "時計",
+      "hiragana": "とけい",
+      "romaji": "tokei",
+      "english": "clock / watch",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "鞄",
+      "hiragana": "かばん",
+      "romaji": "kaban",
+      "english": "bag",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "紙",
+      "hiragana": "かみ",
+      "romaji": "kami",
+      "english": "paper",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "鉛筆",
+      "hiragana": "えんぴつ",
+      "romaji": "enpitsu",
+      "english": "pencil",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "ペン",
+      "romaji": "pen",
+      "english": "pen",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "ノート",
+      "romaji": "nooto",
+      "english": "notebook",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "シャツ",
+      "romaji": "shatsu",
+      "english": "shirt",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "お金",
+      "hiragana": "おかね",
+      "romaji": "okane",
+      "english": "money",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "電気",
+      "hiragana": "でんき",
+      "romaji": "denki",
+      "english": "electricity / light",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "ドア",
+      "romaji": "doa",
+      "english": "door",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "ベッド",
+      "romaji": "beddo",
+      "english": "bed",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "テーブル",
+      "romaji": "teeburu",
+      "english": "table",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "歯",
+      "hiragana": "は",
+      "romaji": "ha",
+      "english": "tooth",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "顔",
+      "hiragana": "かお",
+      "romaji": "kao",
+      "english": "face",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "頭",
+      "hiragana": "あたま",
+      "romaji": "atama",
+      "english": "head",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "髪",
+      "hiragana": "かみ",
+      "romaji": "kami",
+      "english": "hair",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "体",
+      "hiragana": "からだ",
+      "romaji": "karada",
+      "english": "body",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "鳥",
+      "hiragana": "とり",
+      "romaji": "tori",
+      "english": "bird",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "歌",
+      "hiragana": "うた",
+      "romaji": "uta",
+      "english": "song",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "絵",
+      "hiragana": "え",
+      "romaji": "e",
+      "english": "picture / drawing",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "この",
+      "hiragana": "この",
+      "romaji": "kono",
+      "english": "this ~",
+      "type": "pronoun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "その",
+      "hiragana": "その",
+      "romaji": "sono",
+      "english": "that ~",
+      "type": "pronoun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "あの",
+      "hiragana": "あの",
+      "romaji": "ano",
+      "english": "that ~ (over there)",
+      "type": "pronoun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "どの",
+      "hiragana": "どの",
+      "romaji": "dono",
+      "english": "which ~",
+      "type": "pronoun",
+      "tier": "basic"
+    },
+    {
+      "kanji": "一緒に",
+      "hiragana": "いっしょに",
+      "romaji": "issho ni",
+      "english": "together",
+      "type": "adverb",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "もっと",
+      "romaji": "motto",
+      "english": "more",
+      "type": "adverb",
+      "tier": "basic"
+    },
+    {
+      "kanji": "皆",
+      "hiragana": "みんな",
+      "romaji": "minna",
+      "english": "everyone / all",
+      "type": "pronoun",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "バス",
+      "romaji": "basu",
+      "english": "bus",
+      "type": "noun",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "いただきます",
+      "romaji": "itadakimasu",
+      "english": "said before eating a meal",
+      "type": "expression",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "ごちそうさま",
+      "romaji": "gochisousama",
+      "english": "said after eating a meal",
+      "type": "expression",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "おやすみなさい",
+      "romaji": "oyasuminasai",
+      "english": "good night",
+      "type": "expression",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "はじめまして",
+      "romaji": "hajimemashite",
+      "english": "nice to meet you",
+      "type": "expression",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "どういたしまして",
+      "romaji": "douitashimashite",
+      "english": "you're welcome",
+      "type": "expression",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "おねがいします",
+      "romaji": "onegaishimasu",
+      "english": "please (do me a favor)",
+      "type": "expression",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "ごめんなさい",
+      "romaji": "gomennasai",
+      "english": "I'm sorry",
+      "type": "expression",
+      "tier": "basic"
+    },
+    {
+      "kanji": null,
+      "hiragana": "どうぞ",
+      "romaji": "douzo",
+      "english": "please / go ahead",
+      "type": "expression",
+      "tier": "basic"
+    },
+    {
+      "kanji": "万",
+      "hiragana": "まん",
+      "romaji": "man",
+      "english": "ten thousand",
+      "type": "number",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "半分",
+      "hiragana": "はんぶん",
+      "romaji": "hanbun",
+      "english": "half",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "人",
+      "hiragana": "にん",
+      "romaji": "nin",
+      "english": "counter for people",
+      "type": "counter",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "歳",
+      "hiragana": "さい",
+      "romaji": "sai",
+      "english": "years old (age)",
+      "type": "counter",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "番",
+      "hiragana": "ばん",
+      "romaji": "ban",
+      "english": "number (in a series)",
+      "type": "counter",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "番号",
+      "hiragana": "ばんごう",
+      "romaji": "bangou",
+      "english": "number (ID)",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "階",
+      "hiragana": "かい",
+      "romaji": "kai",
+      "english": "counter for floors",
+      "type": "counter",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "一月",
+      "hiragana": "いちがつ",
+      "romaji": "ichigatsu",
+      "english": "January",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "二月",
+      "hiragana": "にがつ",
+      "romaji": "nigatsu",
+      "english": "February",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "三月",
+      "hiragana": "さんがつ",
+      "romaji": "sangatsu",
+      "english": "March",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "四月",
+      "hiragana": "しがつ",
+      "romaji": "shigatsu",
+      "english": "April",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "五月",
+      "hiragana": "ごがつ",
+      "romaji": "gogatsu",
+      "english": "May",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "六月",
+      "hiragana": "ろくがつ",
+      "romaji": "rokugatsu",
+      "english": "June",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "七月",
+      "hiragana": "しちがつ",
+      "romaji": "shichigatsu",
+      "english": "July",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "八月",
+      "hiragana": "はちがつ",
+      "romaji": "hachigatsu",
+      "english": "August",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "九月",
+      "hiragana": "くがつ",
+      "romaji": "kugatsu",
+      "english": "September",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "十月",
+      "hiragana": "じゅうがつ",
+      "romaji": "juugatsu",
+      "english": "October",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "十一月",
+      "hiragana": "じゅういちがつ",
+      "romaji": "juuichigatsu",
+      "english": "November",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "十二月",
+      "hiragana": "じゅうにがつ",
+      "romaji": "juunigatsu",
+      "english": "December",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "今週",
+      "hiragana": "こんしゅう",
+      "romaji": "konshuu",
+      "english": "this week",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "先週",
+      "hiragana": "せんしゅう",
+      "romaji": "senshuu",
+      "english": "last week",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "来週",
+      "hiragana": "らいしゅう",
+      "romaji": "raishuu",
+      "english": "next week",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "今月",
+      "hiragana": "こんげつ",
+      "romaji": "kongetsu",
+      "english": "this month",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "先月",
+      "hiragana": "せんげつ",
+      "romaji": "sengetsu",
+      "english": "last month",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "来月",
+      "hiragana": "らいげつ",
+      "romaji": "raigetsu",
+      "english": "next month",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "今年",
+      "hiragana": "ことし",
+      "romaji": "kotoshi",
+      "english": "this year",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "去年",
+      "hiragana": "きょねん",
+      "romaji": "kyonen",
+      "english": "last year",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "来年",
+      "hiragana": "らいねん",
+      "romaji": "rainen",
+      "english": "next year",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "毎朝",
+      "hiragana": "まいあさ",
+      "romaji": "maiasa",
+      "english": "every morning",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "毎晩",
+      "hiragana": "まいばん",
+      "romaji": "maiban",
+      "english": "every night",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "毎週",
+      "hiragana": "まいしゅう",
+      "romaji": "maishuu",
+      "english": "every week",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "毎年",
+      "hiragana": "まいとし",
+      "romaji": "maitoshi",
+      "english": "every year",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "週末",
+      "hiragana": "しゅうまつ",
+      "romaji": "shuumatsu",
+      "english": "weekend",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "夕方",
+      "hiragana": "ゆうがた",
+      "romaji": "yuugata",
+      "english": "evening",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "晩",
+      "hiragana": "ばん",
+      "romaji": "ban",
+      "english": "evening / night",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "黄色い",
+      "hiragana": "きいろい",
+      "romaji": "kiiroi",
+      "english": "yellow",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "茶色",
+      "hiragana": "ちゃいろ",
+      "romaji": "chairo",
+      "english": "brown",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "緑",
+      "hiragana": "みどり",
+      "romaji": "midori",
+      "english": "green",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "太い",
+      "hiragana": "ふとい",
+      "romaji": "futoi",
+      "english": "thick / fat",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "細い",
+      "hiragana": "ほそい",
+      "romaji": "hosoi",
+      "english": "thin / slender",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "強い",
+      "hiragana": "つよい",
+      "romaji": "tsuyoi",
+      "english": "strong",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "弱い",
+      "hiragana": "よわい",
+      "romaji": "yowai",
+      "english": "weak",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "甘い",
+      "hiragana": "あまい",
+      "romaji": "amai",
+      "english": "sweet",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "辛い",
+      "hiragana": "からい",
+      "romaji": "karai",
+      "english": "spicy / hot",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "汚い",
+      "hiragana": "きたない",
+      "romaji": "kitanai",
+      "english": "dirty",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "危ない",
+      "hiragana": "あぶない",
+      "romaji": "abunai",
+      "english": "dangerous",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "狭い",
+      "hiragana": "せまい",
+      "romaji": "semai",
+      "english": "narrow / cramped",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "若い",
+      "hiragana": "わかい",
+      "romaji": "wakai",
+      "english": "young",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "痛い",
+      "hiragana": "いたい",
+      "romaji": "itai",
+      "english": "painful / sore",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": null,
+      "hiragana": "まずい",
+      "romaji": "mazui",
+      "english": "bad-tasting",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "可愛い",
+      "hiragana": "かわいい",
+      "romaji": "kawaii",
+      "english": "cute",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "欲しい",
+      "hiragana": "ほしい",
+      "romaji": "hoshii",
+      "english": "wanted / desirable",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": null,
+      "hiragana": "うるさい",
+      "romaji": "urusai",
+      "english": "noisy / annoying",
+      "type": "i-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "大切",
+      "hiragana": "たいせつ",
+      "romaji": "taisetsu",
+      "english": "important",
+      "type": "na-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "大変",
+      "hiragana": "たいへん",
+      "romaji": "taihen",
+      "english": "tough / awful",
+      "type": "na-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "上手",
+      "hiragana": "じょうず",
+      "romaji": "jouzu",
+      "english": "skilled / good at",
+      "type": "na-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "下手",
+      "hiragana": "へた",
+      "romaji": "heta",
+      "english": "unskilled / bad at",
+      "type": "na-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "色々",
+      "hiragana": "いろいろ",
+      "romaji": "iroiro",
+      "english": "various",
+      "type": "na-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "親切",
+      "hiragana": "しんせつ",
+      "romaji": "shinsetsu",
+      "english": "kind",
+      "type": "na-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "暇",
+      "hiragana": "ひま",
+      "romaji": "hima",
+      "english": "free (time)",
+      "type": "na-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "簡単",
+      "hiragana": "かんたん",
+      "romaji": "kantan",
+      "english": "easy / simple",
+      "type": "na-adjective",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "取る",
+      "hiragana": "とる",
+      "romaji": "toru",
+      "english": "to take / to pick up",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "送る",
+      "hiragana": "おくる",
+      "romaji": "okuru",
+      "english": "to send",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "消す",
+      "hiragana": "けす",
+      "romaji": "kesu",
+      "english": "to turn off / to erase",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "付ける",
+      "hiragana": "つける",
+      "romaji": "tsukeru",
+      "english": "to turn on / to attach",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "呼ぶ",
+      "hiragana": "よぶ",
+      "romaji": "yobu",
+      "english": "to call",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "死ぬ",
+      "hiragana": "しぬ",
+      "romaji": "shinu",
+      "english": "to die",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "登る",
+      "hiragana": "のぼる",
+      "romaji": "noboru",
+      "english": "to climb",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "降りる",
+      "hiragana": "おりる",
+      "romaji": "oriru",
+      "english": "to get off / to descend",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "曲がる",
+      "hiragana": "まがる",
+      "romaji": "magaru",
+      "english": "to turn (a corner)",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "生まれる",
+      "hiragana": "うまれる",
+      "romaji": "umareru",
+      "english": "to be born",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "押す",
+      "hiragana": "おす",
+      "romaji": "osu",
+      "english": "to push / to press",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "引く",
+      "hiragana": "ひく",
+      "romaji": "hiku",
+      "english": "to pull",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "始める",
+      "hiragana": "はじめる",
+      "romaji": "hajimeru",
+      "english": "to start (transitive)",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "入れる",
+      "hiragana": "いれる",
+      "romaji": "ireru",
+      "english": "to put in / to insert",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "出す",
+      "hiragana": "だす",
+      "romaji": "dasu",
+      "english": "to take out / to submit",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "脱ぐ",
+      "hiragana": "ぬぐ",
+      "romaji": "nugu",
+      "english": "to take off (clothes)",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "履く",
+      "hiragana": "はく",
+      "romaji": "haku",
+      "english": "to wear (below waist)",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "掛ける",
+      "hiragana": "かける",
+      "romaji": "kakeru",
+      "english": "to hang / to make a call",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "泣く",
+      "hiragana": "なく",
+      "romaji": "naku",
+      "english": "to cry",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "笑う",
+      "hiragana": "わらう",
+      "romaji": "warau",
+      "english": "to laugh / to smile",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "疲れる",
+      "hiragana": "つかれる",
+      "romaji": "tsukareru",
+      "english": "to get tired",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "要る",
+      "hiragana": "いる",
+      "romaji": "iru",
+      "english": "to need",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "磨く",
+      "hiragana": "みがく",
+      "romaji": "migaku",
+      "english": "to brush / to polish",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "探す",
+      "hiragana": "さがす",
+      "romaji": "sagasu",
+      "english": "to look for",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "止まる",
+      "hiragana": "とまる",
+      "romaji": "tomaru",
+      "english": "to stop",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "手伝う",
+      "hiragana": "てつだう",
+      "romaji": "tetsudau",
+      "english": "to help",
+      "type": "verb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "練習",
+      "hiragana": "れんしゅう",
+      "romaji": "renshuu",
+      "english": "practice",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "掃除",
+      "hiragana": "そうじ",
+      "romaji": "souji",
+      "english": "cleaning",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "洗濯",
+      "hiragana": "せんたく",
+      "romaji": "sentaku",
+      "english": "laundry",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "料理",
+      "hiragana": "りょうり",
+      "romaji": "ryouri",
+      "english": "cooking / dish",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "散歩",
+      "hiragana": "さんぽ",
+      "romaji": "sanpo",
+      "english": "walk / stroll",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "結婚",
+      "hiragana": "けっこん",
+      "romaji": "kekkon",
+      "english": "marriage",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "宿題",
+      "hiragana": "しゅくだい",
+      "romaji": "shukudai",
+      "english": "homework",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "授業",
+      "hiragana": "じゅぎょう",
+      "romaji": "jugyou",
+      "english": "class / lesson",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "試験",
+      "hiragana": "しけん",
+      "romaji": "shiken",
+      "english": "exam",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "両親",
+      "hiragana": "りょうしん",
+      "romaji": "ryoushin",
+      "english": "parents",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "奥さん",
+      "hiragana": "おくさん",
+      "romaji": "okusan",
+      "english": "wife (someone's)",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": null,
+      "hiragana": "みかん",
+      "romaji": "mikan",
+      "english": "mandarin orange",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "牛乳",
+      "hiragana": "ぎゅうにゅう",
+      "romaji": "gyuunyuu",
+      "english": "milk",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "お酒",
+      "hiragana": "おさけ",
+      "romaji": "osake",
+      "english": "alcohol / sake",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "塩",
+      "hiragana": "しお",
+      "romaji": "shio",
+      "english": "salt",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "砂糖",
+      "hiragana": "さとう",
+      "romaji": "satou",
+      "english": "sugar",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "お菓子",
+      "hiragana": "おかし",
+      "romaji": "okashi",
+      "english": "sweets / snacks",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "台所",
+      "hiragana": "だいどころ",
+      "romaji": "daidokoro",
+      "english": "kitchen",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "お風呂",
+      "hiragana": "おふろ",
+      "romaji": "ofuro",
+      "english": "bath",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "庭",
+      "hiragana": "にわ",
+      "romaji": "niwa",
+      "english": "garden / yard",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "喫茶店",
+      "hiragana": "きっさてん",
+      "romaji": "kissaten",
+      "english": "coffee shop",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "食堂",
+      "hiragana": "しょくどう",
+      "romaji": "shokudou",
+      "english": "dining hall / cafeteria",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "空港",
+      "hiragana": "くうこう",
+      "romaji": "kuukou",
+      "english": "airport",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "教室",
+      "hiragana": "きょうしつ",
+      "romaji": "kyoushitsu",
+      "english": "classroom",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "建物",
+      "hiragana": "たてもの",
+      "romaji": "tatemono",
+      "english": "building",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "隣",
+      "hiragana": "となり",
+      "romaji": "tonari",
+      "english": "next to / neighbor",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "近く",
+      "hiragana": "ちかく",
+      "romaji": "chikaku",
+      "english": "nearby / vicinity",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "東",
+      "hiragana": "ひがし",
+      "romaji": "higashi",
+      "english": "east",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "西",
+      "hiragana": "にし",
+      "romaji": "nishi",
+      "english": "west",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "南",
+      "hiragana": "みなみ",
+      "romaji": "minami",
+      "english": "south",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "北",
+      "hiragana": "きた",
+      "romaji": "kita",
+      "english": "north",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "横",
+      "hiragana": "よこ",
+      "romaji": "yoko",
+      "english": "side / beside",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": null,
+      "hiragana": "ラジオ",
+      "romaji": "rajio",
+      "english": "radio",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "眼鏡",
+      "hiragana": "めがね",
+      "romaji": "megane",
+      "english": "glasses",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "箱",
+      "hiragana": "はこ",
+      "romaji": "hako",
+      "english": "box",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "辞書",
+      "hiragana": "じしょ",
+      "romaji": "jisho",
+      "english": "dictionary",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "雑誌",
+      "hiragana": "ざっし",
+      "romaji": "zasshi",
+      "english": "magazine",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "地図",
+      "hiragana": "ちず",
+      "romaji": "chizu",
+      "english": "map",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "帽子",
+      "hiragana": "ぼうし",
+      "romaji": "boushi",
+      "english": "hat / cap",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "上着",
+      "hiragana": "うわぎ",
+      "romaji": "uwagi",
+      "english": "jacket / coat",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": null,
+      "hiragana": "ズボン",
+      "romaji": "zubon",
+      "english": "trousers",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "靴下",
+      "hiragana": "くつした",
+      "romaji": "kutsushita",
+      "english": "socks",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "切手",
+      "hiragana": "きって",
+      "romaji": "kitte",
+      "english": "postage stamp",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "荷物",
+      "hiragana": "にもつ",
+      "romaji": "nimotsu",
+      "english": "luggage / baggage",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": null,
+      "hiragana": "タオル",
+      "romaji": "taoru",
+      "english": "towel",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "首",
+      "hiragana": "くび",
+      "romaji": "kubi",
+      "english": "neck",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "お腹",
+      "hiragana": "おなか",
+      "romaji": "onaka",
+      "english": "stomach / belly",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "声",
+      "hiragana": "こえ",
+      "romaji": "koe",
+      "english": "voice",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "星",
+      "hiragana": "ほし",
+      "romaji": "hoshi",
+      "english": "star",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "動物",
+      "hiragana": "どうぶつ",
+      "romaji": "doubutsu",
+      "english": "animal",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "話",
+      "hiragana": "はなし",
+      "romaji": "hanashi",
+      "english": "talk / story",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "字",
+      "hiragana": "じ",
+      "romaji": "ji",
+      "english": "letter / character",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "病気",
+      "hiragana": "びょうき",
+      "romaji": "byouki",
+      "english": "illness",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "薬",
+      "hiragana": "くすり",
+      "romaji": "kusuri",
+      "english": "medicine",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "どんな",
+      "hiragana": "どんな",
+      "romaji": "donna",
+      "english": "what kind of ~",
+      "type": "pronoun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "全部",
+      "hiragana": "ぜんぶ",
+      "romaji": "zenbu",
+      "english": "all / everything",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "自分",
+      "hiragana": "じぶん",
+      "romaji": "jibun",
+      "english": "oneself",
+      "type": "pronoun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "本当に",
+      "hiragana": "ほんとうに",
+      "romaji": "hontou ni",
+      "english": "really / truly",
+      "type": "adverb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "多分",
+      "hiragana": "たぶん",
+      "romaji": "tabun",
+      "english": "probably / maybe",
+      "type": "adverb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "初めて",
+      "hiragana": "はじめて",
+      "romaji": "hajimete",
+      "english": "for the first time",
+      "type": "adverb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "真っ直ぐ",
+      "hiragana": "まっすぐ",
+      "romaji": "massugu",
+      "english": "straight",
+      "type": "adverb",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": null,
+      "hiragana": "それから",
+      "romaji": "sorekara",
+      "english": "and then / after that",
+      "type": "conjunction",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": null,
+      "hiragana": "だから",
+      "romaji": "dakara",
+      "english": "so / therefore",
+      "type": "conjunction",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": null,
+      "hiragana": "では",
+      "romaji": "dewa",
+      "english": "well then",
+      "type": "conjunction",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": null,
+      "hiragana": "いってきます",
+      "romaji": "ittekimasu",
+      "english": "I'm off / see you (leaving home)",
+      "type": "expression",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": null,
+      "hiragana": "いってらっしゃい",
+      "romaji": "itterasshai",
+      "english": "take care / see you (to someone leaving)",
+      "type": "expression",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": null,
+      "hiragana": "ただいま",
+      "romaji": "tadaima",
+      "english": "I'm home",
+      "type": "expression",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": null,
+      "hiragana": "おかえりなさい",
+      "romaji": "okaerinasai",
+      "english": "welcome home",
+      "type": "expression",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": null,
+      "hiragana": "もしもし",
+      "romaji": "moshimoshi",
+      "english": "hello (on the phone)",
+      "type": "expression",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": null,
+      "hiragana": "どうも",
+      "romaji": "doumo",
+      "english": "thanks / hello",
+      "type": "expression",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": null,
+      "hiragana": "タクシー",
+      "romaji": "takushii",
+      "english": "taxi",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "晴れ",
+      "hiragana": "はれ",
+      "romaji": "hare",
+      "english": "clear weather",
+      "type": "noun",
+      "tier": "intermediate"
+    },
+    {
+      "kanji": "本",
+      "hiragana": "ほん",
+      "romaji": "hon",
+      "english": "counter for long objects",
+      "type": "counter",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "台",
+      "hiragana": "だい",
+      "romaji": "dai",
+      "english": "counter for machines/vehicles",
+      "type": "counter",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "冊",
+      "hiragana": "さつ",
+      "romaji": "satsu",
+      "english": "counter for books",
+      "type": "counter",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "匹",
+      "hiragana": "ひき",
+      "romaji": "hiki",
+      "english": "counter for small animals",
+      "type": "counter",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "度",
+      "hiragana": "ど",
+      "romaji": "do",
+      "english": "degrees / times",
+      "type": "counter",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "一日",
+      "hiragana": "ついたち",
+      "romaji": "tsuitachi",
+      "english": "1st of the month",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "二日",
+      "hiragana": "ふつか",
+      "romaji": "futsuka",
+      "english": "2nd / two days",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "三日",
+      "hiragana": "みっか",
+      "romaji": "mikka",
+      "english": "3rd / three days",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "四日",
+      "hiragana": "よっか",
+      "romaji": "yokka",
+      "english": "4th / four days",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "五日",
+      "hiragana": "いつか",
+      "romaji": "itsuka",
+      "english": "5th / five days",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "六日",
+      "hiragana": "むいか",
+      "romaji": "muika",
+      "english": "6th / six days",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "七日",
+      "hiragana": "なのか",
+      "romaji": "nanoka",
+      "english": "7th / seven days",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "八日",
+      "hiragana": "ようか",
+      "romaji": "youka",
+      "english": "8th / eight days",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "九日",
+      "hiragana": "ここのか",
+      "romaji": "kokonoka",
+      "english": "9th / nine days",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "十日",
+      "hiragana": "とおか",
+      "romaji": "tooka",
+      "english": "10th / ten days",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "二十日",
+      "hiragana": "はつか",
+      "romaji": "hatsuka",
+      "english": "20th / twenty days",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "一昨日",
+      "hiragana": "おととい",
+      "romaji": "ototoi",
+      "english": "day before yesterday",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "明後日",
+      "hiragana": "あさって",
+      "romaji": "asatte",
+      "english": "day after tomorrow",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "さっき",
+      "romaji": "sakki",
+      "english": "a little while ago",
+      "type": "adverb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": null,
+      "hiragana": "これから",
+      "romaji": "korekara",
+      "english": "from now on",
+      "type": "adverb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "丸い",
+      "hiragana": "まるい",
+      "romaji": "marui",
+      "english": "round",
+      "type": "i-adjective",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "開く",
+      "hiragana": "あく",
+      "romaji": "aku",
+      "english": "to open (intransitive)",
+      "type": "verb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "閉まる",
+      "hiragana": "しまる",
+      "romaji": "shimaru",
+      "english": "to close (intransitive)",
+      "type": "verb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "困る",
+      "hiragana": "こまる",
+      "romaji": "komaru",
+      "english": "to be troubled",
+      "type": "verb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "並ぶ",
+      "hiragana": "ならぶ",
+      "romaji": "narabu",
+      "english": "to line up",
+      "type": "verb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "渡る",
+      "hiragana": "わたる",
+      "romaji": "wataru",
+      "english": "to cross",
+      "type": "verb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "続く",
+      "hiragana": "つづく",
+      "romaji": "tsuzuku",
+      "english": "to continue",
+      "type": "verb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "動く",
+      "hiragana": "うごく",
+      "romaji": "ugoku",
+      "english": "to move",
+      "type": "verb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "選ぶ",
+      "hiragana": "えらぶ",
+      "romaji": "erabu",
+      "english": "to choose",
+      "type": "verb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "決める",
+      "hiragana": "きめる",
+      "romaji": "kimeru",
+      "english": "to decide",
+      "type": "verb",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "ご主人",
+      "hiragana": "ごしゅじん",
+      "romaji": "goshujin",
+      "english": "husband (someone's)",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "玄関",
+      "hiragana": "げんかん",
+      "romaji": "genkan",
+      "english": "entrance / foyer",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "間",
+      "hiragana": "あいだ",
+      "romaji": "aida",
+      "english": "between / interval",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "冷蔵庫",
+      "hiragana": "れいぞうこ",
+      "romaji": "reizouko",
+      "english": "refrigerator",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "石鹸",
+      "hiragana": "せっけん",
+      "romaji": "sekken",
+      "english": "soap",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "石",
+      "hiragana": "いし",
+      "romaji": "ishi",
+      "english": "stone",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "池",
+      "hiragana": "いけ",
+      "romaji": "ike",
+      "english": "pond",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "大勢",
+      "hiragana": "おおぜい",
+      "romaji": "oozei",
+      "english": "large crowd (of people)",
+      "type": "noun",
+      "tier": "advanced"
+    },
+    {
+      "kanji": "曇り",
+      "hiragana": "くもり",
+      "romaji": "kumori",
+      "english": "cloudy weather",
+      "type": "noun",
+      "tier": "advanced"
+    }
+  ]
+}

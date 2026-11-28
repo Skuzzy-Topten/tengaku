@@ -1,0 +1,430 @@
+import Foundation
+
+struct QuizQuestion: Identifiable {
+    let id = UUID()
+    let learnedID: String
+    let prompt: String
+    let reading: String?
+    let answer: String
+    let options: [String]
+    let speakText: String?
+    let promptIsJapanese: Bool
+    /// Listening questions hide the prompt until answered and play audio instead.
+    var isListening = false
+    /// Writing questions ask the user to draw this kanji instead of picking an option.
+    var writeKanji: String? = nil
+    /// False for practice that sits outside goals and reviews, like kana drills.
+    var tracksProgress = true
+}
+
+enum QuizBuilder {
+    /// What a question asks: the English meaning, the Japanese word, the meaning
+    /// of a spoken word, or the grammar piece missing from an example sentence.
+    enum Direction {
+        case toEnglish
+        case toJapanese
+        case listening
+        case fillBlank
+        case writing
+
+        nonisolated static var random: Direction { Bool.random() ? .toEnglish : .toJapanese }
+        nonisolated static var randomVocab: Direction { [.toEnglish, .toJapanese, .listening].randomElement()! }
+        nonisolated static var randomGrammar: Direction { [.toEnglish, .toJapanese, .fillBlank].randomElement()! }
+        nonisolated static var randomKanji: Direction { [.toEnglish, .toJapanese, .writing].randomElement()! }
+    }
+
+    /// Builds a mixed-direction multiple-choice quiz from vocabulary items.
+    nonisolated static func makeVocabularyQuiz(from items: [VocabularyItem], count: Int = 10) -> [QuizQuestion] {
+        let pool = deduped(items, by: \.english)
+        guard pool.count >= 4 else { return [] }
+
+        return pool.shuffled().prefix(count).map { vocabQuestion($0, pool: pool, direction: .randomVocab) }
+    }
+
+    /// Builds a mixed-direction multiple-choice quiz from kanji items.
+    nonisolated static func makeKanjiQuiz(from items: [KanjiItem], count: Int = 10) -> [QuizQuestion] {
+        let pool = deduped(items) { kanjiMeaning($0) }
+        guard pool.count >= 4 else { return [] }
+
+        return pool.shuffled().prefix(count).map { kanjiQuestion($0, pool: pool, direction: .randomKanji) }
+    }
+
+    /// Builds a mixed-direction multiple-choice quiz from grammar points.
+    nonisolated static func makeGrammarQuiz(from items: [GrammarItem], count: Int = 10) -> [QuizQuestion] {
+        let pool = deduped(items, by: \.meaning)
+        guard pool.count >= 4 else { return [] }
+
+        return pool.shuffled().prefix(count).map { grammarQuestion($0, pool: pool, direction: .randomGrammar) }
+    }
+
+    /// Builds a kana drill: read the kana and pick its romaji, or the reverse.
+    /// Kana that share a reading (じ/ぢ, ず/づ) are deduped so answers stay unique.
+    nonisolated static func makeKanaQuiz(from items: [KanaCharacter], count: Int = 15) -> [QuizQuestion] {
+        let pool = deduped(items, by: \.romaji)
+        guard pool.count >= 4 else { return [] }
+
+        return pool.shuffled().prefix(count).map { item in
+            let others = pool.filter { $0.romaji != item.romaji }.shuffled().prefix(3)
+
+            if Bool.random() {
+                return QuizQuestion(
+                    learnedID: "kana-\(item.kana)",
+                    prompt: item.kana,
+                    reading: nil,
+                    answer: item.romaji,
+                    options: ([item.romaji] + others.map(\.romaji)).shuffled(),
+                    speakText: item.kana,
+                    promptIsJapanese: true,
+                    tracksProgress: false
+                )
+            } else {
+                return QuizQuestion(
+                    learnedID: "kana-\(item.kana)",
+                    prompt: item.romaji,
+                    reading: nil,
+                    answer: item.kana,
+                    options: ([item.kana] + others.map(\.kana)).shuffled(),
+                    speakText: nil,
+                    promptIsJapanese: false,
+                    tracksProgress: false
+                )
+            }
+        }
+    }
+
+    /// Builds a mixed-direction review quiz from items that are due,
+    /// drawing distractors from the full pools.
+    nonisolated static func makeReviewQuiz(
+        dueIDs: [String],
+        vocabulary: [VocabularyItem],
+        kanji: [KanjiItem],
+        grammar: [GrammarItem],
+        count: Int = 15
+    ) -> [QuizQuestion] {
+        let due = Set(dueIDs)
+        var questions: [QuizQuestion] = []
+
+        let vocabPool = deduped(vocabulary, by: \.english)
+        for item in vocabPool where due.contains("vocab-\(item.id)") {
+            questions.append(vocabQuestion(item, pool: vocabPool, direction: .randomVocab))
+        }
+
+        let kanjiPool = deduped(kanji) { kanjiMeaning($0) }
+        for item in kanjiPool where due.contains("kanji-\(item.id)") {
+            questions.append(kanjiQuestion(item, pool: kanjiPool, direction: .randomKanji))
+        }
+
+        let grammarPool = deduped(grammar, by: \.meaning)
+        for item in grammarPool where due.contains("grammar-\(item.id)") {
+            questions.append(grammarQuestion(item, pool: grammarPool, direction: .randomGrammar))
+        }
+
+        return Array(questions.shuffled().prefix(count))
+    }
+
+    /// Builds today's guided session: due reviews first, then new items from
+    /// the chosen level. `learnedIDs` excludes items already learned, and the
+    /// `new…` counts are how many of each to introduce. Distractors come from
+    /// the whole level so a session still works near the end of a level.
+    nonisolated static func makeDailySession(
+        dueIDs: [String],
+        learnedIDs: Set<String>,
+        vocabulary: [VocabularyItem],
+        kanji: [KanjiItem],
+        grammar: [GrammarItem],
+        allVocabulary: [VocabularyItem],
+        allKanji: [KanjiItem],
+        allGrammar: [GrammarItem],
+        newVocabulary: Int,
+        newKanji: Int,
+        newGrammar: Int
+    ) -> [QuizQuestion] {
+        let reviews = makeReviewQuiz(
+            dueIDs: dueIDs,
+            vocabulary: allVocabulary,
+            kanji: allKanji,
+            grammar: allGrammar
+        )
+
+        var fresh: [QuizQuestion] = []
+
+        let vocabPool = deduped(vocabulary, by: \.english)
+        if vocabPool.count >= 4 {
+            fresh += vocabPool
+                .filter { !learnedIDs.contains("vocab-\($0.id)") }
+                .prefix(newVocabulary)
+                .map { vocabQuestion($0, pool: vocabPool, direction: .randomVocab) }
+        }
+
+        let kanjiPool = deduped(kanji) { kanjiMeaning($0) }
+        if kanjiPool.count >= 4 {
+            fresh += kanjiPool
+                .filter { !learnedIDs.contains("kanji-\($0.id)") }
+                .prefix(newKanji)
+                .map { kanjiQuestion($0, pool: kanjiPool, direction: .randomKanji) }
+        }
+
+        let grammarPool = deduped(grammar, by: \.meaning)
+        if grammarPool.count >= 4 {
+            fresh += grammarPool
+                .filter { !learnedIDs.contains("grammar-\($0.id)") }
+                .prefix(newGrammar)
+                .map { grammarQuestion($0, pool: grammarPool, direction: .randomGrammar) }
+        }
+
+        return reviews + fresh.shuffled()
+    }
+
+    // MARK: - Question builders
+
+    /// Builds one vocabulary question in the given direction.
+    nonisolated private static func vocabQuestion(
+        _ item: VocabularyItem,
+        pool: [VocabularyItem],
+        direction: Direction
+    ) -> QuizQuestion {
+        let japanese = item.kanji ?? item.hiragana
+
+        switch direction {
+        case .listening:
+            let distractors = pool
+                .filter { $0.english != item.english }
+                .shuffled()
+                .prefix(3)
+                .map(\.english)
+            return QuizQuestion(
+                learnedID: "vocab-\(item.id)",
+                prompt: japanese,
+                reading: item.kanji != nil ? item.hiragana : nil,
+                answer: item.english,
+                options: ([item.english] + distractors).shuffled(),
+                speakText: item.hiragana,
+                promptIsJapanese: true,
+                isListening: true
+            )
+        case .toEnglish, .fillBlank, .writing:
+            let distractors = pool
+                .filter { $0.english != item.english }
+                .shuffled()
+                .prefix(3)
+                .map(\.english)
+            return QuizQuestion(
+                learnedID: "vocab-\(item.id)",
+                prompt: japanese,
+                reading: item.kanji != nil ? item.hiragana : nil,
+                answer: item.english,
+                options: ([item.english] + distractors).shuffled(),
+                speakText: item.hiragana,
+                promptIsJapanese: true
+            )
+        case .toJapanese:
+            let distractors = pool
+                .filter { ($0.kanji ?? $0.hiragana) != japanese }
+                .shuffled()
+                .prefix(3)
+                .map { $0.kanji ?? $0.hiragana }
+            return QuizQuestion(
+                learnedID: "vocab-\(item.id)",
+                prompt: item.english,
+                reading: nil,
+                answer: japanese,
+                options: ([japanese] + distractors).shuffled(),
+                speakText: nil,
+                promptIsJapanese: false
+            )
+        }
+    }
+
+    /// Builds one kanji question in the given direction.
+    nonisolated private static func kanjiQuestion(
+        _ item: KanjiItem,
+        pool: [KanjiItem],
+        direction: Direction
+    ) -> QuizQuestion {
+        let meaning = kanjiMeaning(item)
+        let reading = item.kunyomi.first ?? item.onyomi.first
+        let speak = item.examples.first?.hiragana ?? item.kanji
+
+        switch direction {
+        case .toEnglish, .listening, .fillBlank:
+            let distractors = pool
+                .filter { kanjiMeaning($0) != meaning }
+                .shuffled()
+                .prefix(3)
+                .map(kanjiMeaning)
+            return QuizQuestion(
+                learnedID: "kanji-\(item.id)",
+                prompt: item.kanji,
+                reading: reading,
+                answer: meaning,
+                options: ([meaning] + distractors).shuffled(),
+                speakText: speak,
+                promptIsJapanese: true
+            )
+        case .toJapanese, .writing:
+            let distractors = pool
+                .filter { $0.kanji != item.kanji }
+                .shuffled()
+                .prefix(3)
+                .map(\.kanji)
+            var isWriting = false
+            if case .writing = direction { isWriting = true }
+
+            var question = QuizQuestion(
+                learnedID: "kanji-\(item.id)",
+                prompt: meaning,
+                // A reading narrows down which kanji to write.
+                reading: isWriting ? reading : nil,
+                answer: item.kanji,
+                options: ([item.kanji] + distractors).shuffled(),
+                speakText: nil,
+                promptIsJapanese: false
+            )
+            // The options stay as a fallback for kanji without stroke data.
+            if isWriting {
+                question.writeKanji = item.kanji
+            }
+            return question
+        }
+    }
+
+    /// Builds one grammar question in the given direction.
+    nonisolated private static func grammarQuestion(
+        _ item: GrammarItem,
+        pool: [GrammarItem],
+        direction: Direction
+    ) -> QuizQuestion {
+        let speak = item.examples.first?.hiragana
+
+        if case .fillBlank = direction, let question = fillBlankQuestion(item, pool: pool) {
+            return question
+        }
+
+        switch direction {
+        case .toEnglish, .listening, .fillBlank, .writing:
+            let distractors = pool
+                .filter { $0.meaning != item.meaning }
+                .shuffled()
+                .prefix(3)
+                .map(\.meaning)
+            return QuizQuestion(
+                learnedID: "grammar-\(item.id)",
+                prompt: item.pattern,
+                reading: item.romaji,
+                answer: item.meaning,
+                options: ([item.meaning] + distractors).shuffled(),
+                speakText: speak,
+                promptIsJapanese: true
+            )
+        case .toJapanese:
+            let distractors = pool
+                .filter { $0.pattern != item.pattern }
+                .shuffled()
+                .prefix(3)
+                .map(\.pattern)
+            return QuizQuestion(
+                learnedID: "grammar-\(item.id)",
+                prompt: item.meaning,
+                reading: nil,
+                answer: item.pattern,
+                options: ([item.pattern] + distractors).shuffled(),
+                speakText: nil,
+                promptIsJapanese: false
+            )
+        }
+    }
+
+    // MARK: - Helpers
+
+    /// Blanks the grammar piece out of an example sentence, e.g. 〜ながら:
+    /// "音楽を聞きながら勉強します。" → "音楽を聞き＿＿勉強します。".
+    /// Conjugated forms also match: 〜ことがある blanks "ことがあります" in
+    /// "日本へ行ったことがあります。", with "ことがある" as the answer.
+    /// Returns nil when no example contains the pattern, so the caller falls
+    /// back to a meaning question.
+    nonisolated private static func fillBlankQuestion(_ item: GrammarItem, pool: [GrammarItem]) -> QuizQuestion? {
+        let pieces = patternPieces(item.pattern)
+        guard !pieces.isEmpty else { return nil }
+
+        var match: (sentence: String, answer: String, example: GrammarExample)?
+        search: for example in item.examples {
+            for piece in pieces {
+                if let blanked = blank(piece, in: example.kanji) {
+                    match = (blanked, piece, example)
+                    break search
+                }
+            }
+        }
+        guard let match else { return nil }
+
+        let ownPieces = Set(pieces)
+        let others = pool
+            .compactMap { patternPieces($0.pattern).first }
+            .filter { !ownPieces.contains($0) && !match.example.kanji.contains($0) }
+        let distractors = deduped(others) { $0 }.shuffled().prefix(3)
+        guard distractors.count == 3 else { return nil }
+
+        return QuizQuestion(
+            learnedID: "grammar-\(item.id)",
+            prompt: match.sentence,
+            reading: match.example.english,
+            answer: match.answer,
+            options: ([match.answer] + distractors).shuffled(),
+            speakText: nil,
+            promptIsJapanese: false
+        )
+    }
+
+    /// The literal pieces of a pattern, longest first. Notes in parentheses are
+    /// dropped and "/" alternatives are split, so "〜ぐらい / 〜くらい" gives
+    /// ["ぐらい", "くらい"] and "〜が (主語)" gives nothing. Single characters
+    /// are skipped since they match too much text.
+    nonisolated private static func patternPieces(_ pattern: String) -> [String] {
+        let withoutNotes = pattern.replacingOccurrences(
+            of: "[（(][^）)]*[）)]",
+            with: "",
+            options: .regularExpression
+        )
+        let pieces = withoutNotes
+            .components(separatedBy: CharacterSet(charactersIn: "〜~／/・ "))
+            .map { $0.trimmingCharacters(in: .whitespaces) }
+            .filter { $0.count >= 2 }
+        return deduped(pieces) { $0 }.sorted { $0.count > $1.count }
+    }
+
+    /// Replaces the first occurrence of a grammar piece with a blank. If the
+    /// exact piece isn't there, retries with its last one or two characters
+    /// dropped and swallows the conjugated hiragana ending that follows.
+    nonisolated private static func blank(_ piece: String, in sentence: String) -> String? {
+        if let range = sentence.range(of: piece) {
+            return sentence.replacingCharacters(in: range, with: "＿＿")
+        }
+
+        for drop in 1...2 {
+            let stem = String(piece.dropLast(drop))
+            guard stem.count >= 2, let range = sentence.range(of: stem) else { continue }
+
+            var end = range.upperBound
+            while end < sentence.endIndex, isHiragana(sentence[end]) {
+                end = sentence.index(after: end)
+            }
+            return sentence.replacingCharacters(in: range.lowerBound..<end, with: "＿＿")
+        }
+        return nil
+    }
+
+    nonisolated private static func isHiragana(_ character: Character) -> Bool {
+        guard let scalar = character.unicodeScalars.first else { return false }
+        return (0x3041...0x309F).contains(scalar.value)
+    }
+
+    nonisolated private static func kanjiMeaning(_ item: KanjiItem) -> String {
+        item.meaning.joined(separator: ", ")
+    }
+
+    /// Keeps only the first item for each distinct key so options stay unique.
+    nonisolated private static func deduped<T>(_ items: [T], by key: (T) -> String) -> [T] {
+        var seen = Set<String>()
+        return items.filter { seen.insert(key($0)).inserted }
+    }
+}

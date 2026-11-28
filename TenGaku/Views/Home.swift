@@ -1,0 +1,365 @@
+import SwiftUI
+
+struct HomeView: View {
+    @EnvironmentObject private var learned: LearnedStore
+    @EnvironmentObject private var bookmarks: BookmarkStore
+    @EnvironmentObject private var grammarBookmarks: GrammarBookmarkStore
+    @EnvironmentObject private var kanjiBookmarks: KanjiBookmarkStore
+    @EnvironmentObject private var reviews: ReviewStore
+
+    @AppStorage("goalPeriod") private var goalPeriod: VocabularyCalendarView.GoalPeriod = .daily
+    @AppStorage("goalVocabulary") private var goalVocabulary: Int = 10
+    @AppStorage("goalGrammar") private var goalGrammar: Int = 3
+    @AppStorage("goalKanji") private var goalKanji: Int = 5
+    @AppStorage("selectedLevel") private var vocabLevel: VocabularyView.Level = .n5
+
+    @State private var wordOfDay: VocabularyItem?
+
+    private let calendar = Calendar.current
+
+    private var goalInterval: DateInterval {
+        calendar.dateInterval(of: goalPeriod.component, for: Date())
+            ?? DateInterval(start: Date(), duration: 0)
+    }
+
+    private var vocabularyProgress: Int { learned.count(in: goalInterval, prefix: "vocab-") }
+    private var grammarProgress: Int { learned.count(in: goalInterval, prefix: "grammar-") }
+    private var kanjiProgress: Int { learned.count(in: goalInterval, prefix: "kanji-") }
+    private var todayDone: Bool { learned.count(on: Date()) > 0 }
+
+    var body: some View {
+        NavigationStack {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 16) {
+                    header
+                    streakCard
+                    studyButton
+                    if reviews.dueCount > 0 {
+                        reviewButton
+                    }
+                    goalCard
+
+                    NavigationLink {
+                        StatsView()
+                    } label: {
+                        VStack(spacing: 12) {
+                            HStack {
+                                Text("Progress")
+                                    .font(.subheadline.weight(.medium))
+                                    .foregroundColor(.primary)
+                                Spacer()
+                                Image(systemName: "chevron.right")
+                                    .font(.caption.weight(.semibold))
+                                    .foregroundColor(.secondary)
+                            }
+                            statsRow
+                        }
+                    }
+                    .buttonStyle(.plain)
+
+                    NavigationLink {
+                        KanaView()
+                    } label: {
+                        HStack(spacing: 12) {
+                            Text("あア")
+                                .font(.title3.weight(.semibold))
+                                .foregroundColor(.primary)
+                                .frame(width: 48, height: 48)
+                                .background(Color.primary.opacity(0.06), in: RoundedRectangle(cornerRadius: 6))
+
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text("Hiragana & Katakana")
+                                    .font(.subheadline.weight(.medium))
+                                    .foregroundColor(.primary)
+                                Text("Charts, audio, and drills")
+                                    .font(.caption)
+                                    .foregroundColor(.secondary)
+                            }
+
+                            Spacer()
+
+                            Image(systemName: "chevron.right")
+                                .font(.caption.weight(.semibold))
+                                .foregroundColor(.secondary)
+                        }
+                        .padding(12)
+                        .overlay(
+                            RoundedRectangle(cornerRadius: 6)
+                                .stroke(Color.primary.opacity(0.2), lineWidth: 1)
+                        )
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.plain)
+
+                    if let wordOfDay {
+                        Text("Word of the day")
+                            .font(.subheadline.weight(.medium))
+                            .foregroundColor(.primary)
+
+                        NavigationLink {
+                            VocabularyDetailView(item: wordOfDay, level: vocabLevel.rawValue)
+                        } label: {
+                            VocabularyCard(item: wordOfDay, level: vocabLevel.rawValue)
+                        }
+                        .buttonStyle(.plain)
+                    }
+                }
+                .padding()
+                .padding(.bottom, 90)
+            }
+            .scrollEdgeEffectHidden(true, for: .bottom)
+            .navigationTitle("TenGaku")
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) {
+                    NavigationLink {
+                        SearchView()
+                    } label: {
+                        Image(systemName: "magnifyingglass")
+                    }
+                    .accessibilityLabel("Search all levels")
+                }
+            }
+        }
+        .task(id: vocabLevel) {
+            loadWordOfDay()
+        }
+    }
+
+    private var header: some View {
+        Text(greeting)
+            .font(.title3.weight(.semibold))
+            .foregroundColor(.primary)
+            .frame(maxWidth: .infinity, alignment: .leading)
+    }
+
+    private var greeting: String {
+        let hour = calendar.component(.hour, from: Date())
+        switch hour {
+        case 5..<12: return "Good morning 👋"
+        case 12..<17: return "Good afternoon 👋"
+        case 17..<22: return "Good evening 👋"
+        default: return "Studying late 🌙"
+        }
+    }
+
+    private var studyButton: some View {
+        NavigationLink {
+            QuizView { makeSession() }
+        } label: {
+            HStack(spacing: 8) {
+                Image("icon-play")
+                    .renderingMode(.template)
+                    .resizable()
+                    .aspectRatio(contentMode: .fit)
+                    .frame(width: 14, height: 14)
+                Text(sessionTitle)
+            }
+            .font(.subheadline.weight(.semibold))
+            .foregroundStyle(Color(.systemBackground))
+            .frame(maxWidth: .infinity)
+            .padding(.vertical, 14)
+            .background(Color.primary, in: Capsule())
+        }
+        .buttonStyle(.plain)
+    }
+
+    // MARK: - Today's session
+
+    /// New items still needed to hit each goal this period, capped so a weekly
+    /// or monthly goal doesn't turn one session into dozens of questions.
+    private var newVocabulary: Int { min(max(goalVocabulary - vocabularyProgress, 0), 10) }
+    private var newGrammar: Int { min(max(goalGrammar - grammarProgress, 0), 3) }
+    private var newKanji: Int { min(max(goalKanji - kanjiProgress, 0), 5) }
+    private var newTotal: Int { newVocabulary + newGrammar + newKanji }
+
+    private var sessionTitle: String {
+        let due = min(reviews.dueCount, 15)
+        switch (due > 0, newTotal > 0) {
+        case (true, true): return "Today's session · \(due) review · \(newTotal) new"
+        case (true, false): return "Today's session · \(due) review"
+        case (false, true): return "Today's session · \(newTotal) new"
+        case (false, false): return "Goal met · Extra practice"
+        }
+    }
+
+    /// Due reviews plus new items at the selected level, sized to the remaining
+    /// goals. Once goals are met and nothing is due, falls back to extra practice.
+    private func makeSession() -> [QuizQuestion] {
+        let level = vocabLevel.rawValue
+        let vocabulary = VocabularyLoader.load(level: level)
+        let kanji = KanjiLoader.load(level: level)
+        let grammar = GrammarLoader.load(level: level)
+
+        let ids = vocabulary.map { "vocab-\($0.id)" }
+            + kanji.map { "kanji-\($0.id)" }
+            + grammar.map { "grammar-\($0.id)" }
+        let learnedIDs = Set(ids.filter { learned.isLearned($0) })
+
+        let extra = newTotal == 0 && reviews.dueCount == 0
+        let session = QuizBuilder.makeDailySession(
+            dueIDs: reviews.dueIDs,
+            learnedIDs: learnedIDs,
+            vocabulary: vocabulary,
+            kanji: kanji,
+            grammar: grammar,
+            allVocabulary: VocabularyLoader.loadAll(),
+            allKanji: KanjiLoader.loadAll(),
+            allGrammar: GrammarLoader.loadAll(),
+            newVocabulary: extra ? 5 : newVocabulary,
+            newKanji: extra ? 3 : newKanji,
+            newGrammar: extra ? 2 : newGrammar
+        )
+        // A finished level has nothing new left; keep practising it instead.
+        return session.isEmpty ? QuizBuilder.makeVocabularyQuiz(from: vocabulary) : session
+    }
+
+    private var reviewButton: some View {
+        NavigationLink {
+            QuizView {
+                QuizBuilder.makeReviewQuiz(
+                    dueIDs: reviews.dueIDs,
+                    vocabulary: VocabularyLoader.loadAll(),
+                    kanji: KanjiLoader.loadAll(),
+                    grammar: GrammarLoader.loadAll()
+                )
+            }
+        } label: {
+            HStack(spacing: 8) {
+                Image("icon-review")
+                    .renderingMode(.template)
+                    .resizable()
+                    .aspectRatio(contentMode: .fit)
+                    .frame(width: 16, height: 16)
+                Text("Review \(reviews.dueCount) due")
+            }
+            .font(.subheadline.weight(.semibold))
+            .foregroundColor(.primary)
+            .frame(maxWidth: .infinity)
+            .padding(.vertical, 14)
+            .overlay(
+                Capsule()
+                    .stroke(Color.primary.opacity(0.3), lineWidth: 1)
+            )
+        }
+        .buttonStyle(.plain)
+    }
+
+    private var streakCard: some View {
+        HStack {
+            HStack(spacing: 10) {
+                Image(systemName: "flame.fill")
+                    .font(.title2)
+                    .foregroundStyle(learned.currentStreak > 0 ? Color.orange : Color.secondary)
+
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("\(learned.currentStreak)")
+                        .font(.title.weight(.bold))
+                        .foregroundColor(.primary)
+
+                    Text("day streak")
+                        .font(.caption)
+                        .foregroundColor(.secondary)
+                }
+            }
+
+            Spacer()
+
+            HStack(spacing: 6) {
+                Image(systemName: todayDone ? "checkmark.circle.fill" : "circle")
+                    .foregroundStyle(todayDone ? Color.green : Color.secondary)
+
+                Text(todayDone ? "Done today" : "Study today")
+                    .font(.footnote)
+                    .foregroundColor(.secondary)
+            }
+        }
+        .padding()
+        .overlay(
+            RoundedRectangle(cornerRadius: 6)
+                .stroke(Color.primary.opacity(0.2), lineWidth: 1)
+        )
+    }
+
+    private var goalCard: some View {
+        VStack(spacing: 12) {
+            HStack {
+                Text("\(goalPeriod.rawValue) goal")
+                    .font(.subheadline.weight(.medium))
+                    .foregroundColor(.primary)
+
+                Spacer()
+            }
+
+            goalRow(title: "Vocabulary", progress: vocabularyProgress, target: goalVocabulary)
+            goalRow(title: "Grammar", progress: grammarProgress, target: goalGrammar)
+            goalRow(title: "Kanji", progress: kanjiProgress, target: goalKanji)
+        }
+        .padding()
+        .overlay(
+            RoundedRectangle(cornerRadius: 6)
+                .stroke(Color.primary.opacity(0.2), lineWidth: 1)
+        )
+    }
+
+    private func goalRow(title: String, progress: Int, target: Int) -> some View {
+        VStack(spacing: 6) {
+            HStack {
+                Text(title)
+                    .font(.footnote)
+                    .foregroundColor(.primary)
+
+                Spacer()
+
+                Text("\(progress) / \(max(target, 0))")
+                    .font(.caption)
+                    .foregroundColor(.secondary)
+            }
+
+            ProgressView(
+                value: Double(min(progress, max(target, 1))),
+                total: Double(max(target, 1))
+            )
+            .tint(.primary)
+        }
+    }
+
+    private var statsRow: some View {
+        HStack(spacing: 12) {
+            statTile(title: "Learned", value: learned.totalLearned)
+            statTile(title: "Saved", value: bookmarks.words.count + grammarBookmarks.points.count + kanjiBookmarks.characters.count)
+            statTile(title: "Due", value: reviews.dueCount)
+        }
+    }
+
+    private func statTile(title: String, value: Int) -> some View {
+        VStack(spacing: 4) {
+            Text("\(value)")
+                .font(.title2.weight(.bold))
+                .foregroundColor(.primary)
+
+            Text(title)
+                .font(.caption2)
+                .foregroundColor(.secondary)
+                .multilineTextAlignment(.center)
+        }
+        .frame(maxWidth: .infinity)
+        .padding(.vertical, 12)
+        .background(Color.primary.opacity(0.06), in: RoundedRectangle(cornerRadius: 6))
+    }
+
+    private func loadWordOfDay() {
+        let items = VocabularyLoader.load(level: vocabLevel.rawValue)
+        guard !items.isEmpty else { return }
+        let dayOfYear = calendar.ordinality(of: .day, in: .year, for: Date()) ?? 0
+        wordOfDay = items[dayOfYear % items.count]
+    }
+}
+
+#Preview {
+    HomeView()
+        .environmentObject(LearnedStore())
+        .environmentObject(BookmarkStore())
+        .environmentObject(GrammarBookmarkStore())
+        .environmentObject(KanjiBookmarkStore())
+        .environmentObject(ReviewStore())
+}
