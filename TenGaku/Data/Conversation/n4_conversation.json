@@ -1,0 +1,567 @@
+{
+    "level": "N4",
+    "type": "conversation",
+    "description": "Everyday N4 conversations",
+    "count": 5,
+    "conversations": [
+        {
+            "id": "n4-001",
+            "title": "Talking About Your Future Plans",
+            "title_japanese": "将来の予定について話す",
+            "situation": "Future Plans",
+            "lines": [
+                {
+                    "speaker": "田中",
+                    "kanji": "将来、何になりたいですか。",
+                    "hiragana": "しょうらい、なにになりたいですか。",
+                    "romaji": "Shōrai, nani ni naritai desu ka.",
+                    "english": "What do you want to become in the future?"
+                },
+                {
+                    "speaker": "マリア",
+                    "kanji": "日本語の先生になりたいと思っています。",
+                    "hiragana": "にほんごのせんせいになりたいとおもっています。",
+                    "romaji": "Nihongo no sensei ni naritai to omotte imasu.",
+                    "english": "I'm thinking about becoming a Japanese teacher."
+                },
+                {
+                    "speaker": "田中",
+                    "kanji": "どうして日本語の先生になりたいんですか。",
+                    "hiragana": "どうしてにほんごのせんせいになりたいんですか。",
+                    "romaji": "Dōshite nihongo no sensei ni naritai n desu ka.",
+                    "english": "Why do you want to become a Japanese teacher?"
+                },
+                {
+                    "speaker": "マリア",
+                    "kanji": "日本語を教えることが好きだからです。",
+                    "hiragana": "にほんごをおしえることがすきだからです。",
+                    "romaji": "Nihongo o oshieru koto ga suki dakara desu.",
+                    "english": "Because I like teaching Japanese."
+                },
+                {
+                    "speaker": "田中",
+                    "kanji": "それはいいですね。頑張ってください。",
+                    "hiragana": "それはいいですね。がんばってください。",
+                    "romaji": "Sore wa ii desu ne. Ganbatte kudasai.",
+                    "english": "That's great. Good luck!"
+                },
+                {
+                    "speaker": "マリア",
+                    "kanji": "ありがとうございます。もっと勉強するつもりです。",
+                    "hiragana": "ありがとうございます。もっとべんきょうするつもりです。",
+                    "romaji": "Arigatō gozaimasu. Motto benkyō suru tsumori desu.",
+                    "english": "Thank you. I plan to study harder."
+                }
+            ],
+            "notes": "～たいと思っています expresses a desire or intention. ～んです is used to ask for or explain a reason. ～つもりです expresses a plan or intention."
+        },
+        {
+            "id": "n4-002",
+            "title": "Making an Appointment at the Hospital",
+            "title_japanese": "病院の予約をする",
+            "situation": "Healthcare",
+            "lines": [
+                {
+                    "speaker": "受付",
+                    "kanji": "こんにちは。今日はどうされましたか。",
+                    "hiragana": "こんにちは。きょうはどうされましたか。",
+                    "romaji": "Konnichiwa. Kyō wa dō saremashita ka.",
+                    "english": "Hello. What seems to be the problem today?"
+                },
+                {
+                    "speaker": "客",
+                    "kanji": "昨日から頭が痛いんです。",
+                    "hiragana": "きのうからあたまがいたいんです。",
+                    "romaji": "Kinō kara atama ga itai n desu.",
+                    "english": "I've had a headache since yesterday."
+                },
+                {
+                    "speaker": "受付",
+                    "kanji": "熱もありますか。",
+                    "hiragana": "ねつもありますか。",
+                    "romaji": "Netsu mo arimasu ka.",
+                    "english": "Do you also have a fever?"
+                },
+                {
+                    "speaker": "客",
+                    "kanji": "はい、少し熱があるようです。",
+                    "hiragana": "はい、すこしねつがあるようです。",
+                    "romaji": "Hai, sukoshi netsu ga aru yō desu.",
+                    "english": "Yes, I seem to have a slight fever."
+                },
+                {
+                    "speaker": "受付",
+                    "kanji": "では、こちらに名前を書いてください。",
+                    "hiragana": "では、こちらになまえをかいてください。",
+                    "romaji": "Dewa, kochira ni namae o kaite kudasai.",
+                    "english": "Then, please write your name here."
+                },
+                {
+                    "speaker": "客",
+                    "kanji": "分かりました。どのくらい待ちますか。",
+                    "hiragana": "わかりました。どのくらいまちますか。",
+                    "romaji": "Wakarimashita. Dono kurai machimasu ka.",
+                    "english": "Understood. How long will I have to wait?"
+                },
+                {
+                    "speaker": "受付",
+                    "kanji": "三十分ぐらいだと思います。",
+                    "hiragana": "さんじゅっぷんぐらいだとおもいます。",
+                    "romaji": "Sanjup-pun gurai da to omoimasu.",
+                    "english": "I think it will be about thirty minutes."
+                }
+            ],
+            "notes": "～んです explains a situation or condition. ～ようです expresses an impression or something that seems to be true. ～ぐらい means approximately."
+        },
+        {
+            "id": "n4-003",
+            "title": "Returning a Product to a Store",
+            "title_japanese": "店で商品を返品する",
+            "situation": "Shopping",
+            "lines": [
+                {
+                    "speaker": "客",
+                    "kanji": "すみません、このシャツを返品したいんですが。",
+                    "hiragana": "すみません、このしゃつをへんぴんしたいんですが。",
+                    "romaji": "Sumimasen, kono shatsu o henpin shitai n desu ga.",
+                    "english": "Excuse me, I'd like to return this shirt."
+                },
+                {
+                    "speaker": "店員",
+                    "kanji": "どうしましたか。",
+                    "hiragana": "どうしましたか。",
+                    "romaji": "Dō shimashita ka.",
+                    "english": "What seems to be the problem?"
+                },
+                {
+                    "speaker": "客",
+                    "kanji": "サイズが大きすぎたんです。",
+                    "hiragana": "さいずがおおきすぎたんです。",
+                    "romaji": "Saizu ga ōkisugita n desu.",
+                    "english": "It's too big."
+                },
+                {
+                    "speaker": "店員",
+                    "kanji": "レシートを見せていただけますか。",
+                    "hiragana": "れしーとをみせていただけますか。",
+                    "romaji": "Reshīto o misete itadakemasu ka.",
+                    "english": "Could you show me the receipt?"
+                },
+                {
+                    "speaker": "客",
+                    "kanji": "はい、これです。",
+                    "hiragana": "はい、これです。",
+                    "romaji": "Hai, kore desu.",
+                    "english": "Yes, here it is."
+                },
+                {
+                    "speaker": "店員",
+                    "kanji": "分かりました。別のサイズに交換することもできますよ。",
+                    "hiragana": "わかりました。べつのさいずにこうかんすることもできますよ。",
+                    "romaji": "Wakarimashita. Betsu no saizu ni kōkan suru koto mo dekimasu yo.",
+                    "english": "Understood. We can also exchange it for another size."
+                },
+                {
+                    "speaker": "客",
+                    "kanji": "では、小さいサイズに交換してください。",
+                    "hiragana": "では、ちいさいさいずにこうかんしてください。",
+                    "romaji": "Dewa, chiisai saizu ni kōkan shite kudasai.",
+                    "english": "Then, please exchange it for a smaller size."
+                }
+            ],
+            "notes": "～すぎる means too much or excessively. ～ていただけますか is a polite request. ～こともできます expresses another possible option."
+        },
+        {
+            "id": "n4-004",
+            "title": "Talking About a Missed Train",
+            "title_japanese": "電車に乗り遅れた話",
+            "situation": "Travel",
+            "lines": [
+                {
+                    "speaker": "田中",
+                    "kanji": "どうして遅れたんですか。",
+                    "hiragana": "どうしておくれたんですか。",
+                    "romaji": "Dōshite okureta n desu ka.",
+                    "english": "Why were you late?"
+                },
+                {
+                    "speaker": "マリア",
+                    "kanji": "電車に乗り遅れてしまったんです。",
+                    "hiragana": "でんしゃにのりおくれてしまったんです。",
+                    "romaji": "Densha ni noriokurete shimatta n desu.",
+                    "english": "I ended up missing the train."
+                },
+                {
+                    "speaker": "田中",
+                    "kanji": "何時の電車に乗る予定でしたか。",
+                    "hiragana": "なんじのでんしゃにのるよていでしたか。",
+                    "romaji": "Nanji no densha ni noru yotei deshita ka.",
+                    "english": "What time's train were you planning to take?"
+                },
+                {
+                    "speaker": "マリア",
+                    "kanji": "九時の電車に乗る予定でした。",
+                    "hiragana": "くじのでんしゃにのるよていでした。",
+                    "romaji": "Kuji no densha ni noru yotei deshita.",
+                    "english": "I was planning to take the nine o'clock train."
+                },
+                {
+                    "speaker": "田中",
+                    "kanji": "次の電車は何時に来ますか。",
+                    "hiragana": "つぎのでんしゃはなんじにきますか。",
+                    "romaji": "Tsugi no densha wa nanji ni kimasu ka.",
+                    "english": "What time does the next train arrive?"
+                },
+                {
+                    "speaker": "マリア",
+                    "kanji": "九時半に来るそうです。",
+                    "hiragana": "くじはんにくるそうです。",
+                    "romaji": "Kuji han ni kuru sō desu.",
+                    "english": "I heard it arrives at half past nine."
+                },
+                {
+                    "speaker": "田中",
+                    "kanji": "それなら、まだ間に合いますね。",
+                    "hiragana": "それなら、まだまにあいますね。",
+                    "romaji": "Sore nara, mada maniaimasu ne.",
+                    "english": "In that case, you'll still make it."
+                }
+            ],
+            "notes": "～てしまう can express an unfortunate or unintended result. ～予定です means to be scheduled or planning to do something. ～そうです can report information heard from someone else."
+        },
+        {
+            "id": "n4-005",
+            "title": "Asking a Friend for Advice",
+            "title_japanese": "友達にアドバイスを聞く",
+            "situation": "Friendship",
+            "lines": [
+                {
+                    "speaker": "マリア",
+                    "kanji": "最近、よく眠れないんです。",
+                    "hiragana": "さいきん、よくねむれないんです。",
+                    "romaji": "Saikin, yoku nemurenai n desu.",
+                    "english": "Recently, I haven't been able to sleep well."
+                },
+                {
+                    "speaker": "田中",
+                    "kanji": "寝る前に何をしていますか。",
+                    "hiragana": "ねるまえになにをしていますか。",
+                    "romaji": "Neru mae ni nani o shite imasu ka.",
+                    "english": "What do you do before going to bed?"
+                },
+                {
+                    "speaker": "マリア",
+                    "kanji": "いつもスマートフォンを見ています。",
+                    "hiragana": "いつもすまーとふぉんをみています。",
+                    "romaji": "Itsumo sumātofon o mite imasu.",
+                    "english": "I always look at my smartphone."
+                },
+                {
+                    "speaker": "田中",
+                    "kanji": "寝る前はスマートフォンを使わないほうがいいですよ。",
+                    "hiragana": "ねるまえはすまーとふぉんをつかわないほうがいいですよ。",
+                    "romaji": "Neru mae wa sumātofon o tsukawanai hō ga ii desu yo.",
+                    "english": "You should avoid using your smartphone before bed."
+                },
+                {
+                    "speaker": "マリア",
+                    "kanji": "そうですか。他に何かいい方法がありますか。",
+                    "hiragana": "そうですか。ほかになにかいいほうほうがありますか。",
+                    "romaji": "Sō desu ka. Hoka ni nanika ii hōhō ga arimasu ka.",
+                    "english": "I see. Is there any other good method?"
+                },
+                {
+                    "speaker": "田中",
+                    "kanji": "寝る前に本を読んでみたらどうですか。",
+                    "hiragana": "ねるまえにほんをよんでみたらどうですか。",
+                    "romaji": "Neru mae ni hon o yonde mitara dō desu ka.",
+                    "english": "How about trying to read a book before bed?"
+                },
+                {
+                    "speaker": "マリア",
+                    "kanji": "いいですね。今日からやってみます。",
+                    "hiragana": "いいですね。きょうからやってみます。",
+                    "romaji": "Ii desu ne. Kyō kara yatte mimasu.",
+                    "english": "That's a good idea. I'll try it starting today."
+                }
+            ],
+            "notes": "～ほうがいいです gives advice. ～たらどうですか suggests an idea. ～てみる means to try doing something. 可能形 (potential form) such as 眠れない expresses inability to do something."
+        },
+        {
+            "id": "n4-006",
+            "title": "Talking About a Part-Time Job",
+            "title_japanese": "アルバイトについて話す",
+            "situation": "Work",
+            "lines": [
+                {
+                    "speaker": "田中",
+                    "kanji": "最近、アルバイトを始めたそうですね。",
+                    "hiragana": "さいきん、あるばいとをはじめたそうですね。",
+                    "romaji": "Saikin, arubaito o hajimeta sō desu ne.",
+                    "english": "I heard you recently started a part-time job."
+                },
+                {
+                    "speaker": "マリア",
+                    "kanji": "はい、先週からレストランで働いています。",
+                    "hiragana": "はい、せんしゅうかられすとらんではたらいています。",
+                    "romaji": "Hai, senshū kara resutoran de hataraite imasu.",
+                    "english": "Yes, I've been working at a restaurant since last week."
+                },
+                {
+                    "speaker": "田中",
+                    "kanji": "仕事は大変ですか。",
+                    "hiragana": "しごとはたいへんですか。",
+                    "romaji": "Shigoto wa taihen desu ka.",
+                    "english": "Is the job difficult?"
+                },
+                {
+                    "speaker": "マリア",
+                    "kanji": "少し大変ですが、店長が優しいので楽しいです。",
+                    "hiragana": "すこしたいへんですが、てんちょうがやさしいのでたのしいです。",
+                    "romaji": "Sukoshi taihen desu ga, tenchō ga yasashii node tanoshii desu.",
+                    "english": "It's a little difficult, but it's enjoyable because the manager is kind."
+                },
+                {
+                    "speaker": "田中",
+                    "kanji": "週に何日働いているんですか。",
+                    "hiragana": "しゅうになんにちはたらいているんですか。",
+                    "romaji": "Shū ni nan-nichi hataraite iru n desu ka.",
+                    "english": "How many days a week do you work?"
+                },
+                {
+                    "speaker": "マリア",
+                    "kanji": "週に三日働いています。",
+                    "hiragana": "しゅうにみっかはたらいています。",
+                    "romaji": "Shū ni mikka hataraite imasu.",
+                    "english": "I work three days a week."
+                },
+                {
+                    "speaker": "田中",
+                    "kanji": "学校と両方頑張ってくださいね。",
+                    "hiragana": "がっこうとりょうほうがんばってくださいね。",
+                    "romaji": "Gakkō to ryōhō ganbatte kudasai ne.",
+                    "english": "Good luck managing both work and school."
+                }
+            ],
+            "notes": "～そうです can report information heard from someone. ～ので gives a reason. ～ています describes an ongoing activity or situation. 両方 means both."
+        },
+        {
+            "id": "n4-007",
+            "title": "Apologizing for Being Late",
+            "title_japanese": "遅刻して謝る",
+            "situation": "Friendship",
+            "lines": [
+                {
+                    "speaker": "マリア",
+                    "kanji": "ごめんなさい。待たせてしまいましたね。",
+                    "hiragana": "ごめんなさい。ままたせてしまいましたね。",
+                    "romaji": "Gomennasai. Matasete shimaimashita ne.",
+                    "english": "I'm sorry. I kept you waiting."
+                },
+                {
+                    "speaker": "田中",
+                    "kanji": "大丈夫ですよ。何かあったんですか。",
+                    "hiragana": "だいじょうぶですよ。なにかあったんですか。",
+                    "romaji": "Daijōbu desu yo. Nanika atta n desu ka.",
+                    "english": "It's okay. Did something happen?"
+                },
+                {
+                    "speaker": "マリア",
+                    "kanji": "電車が遅れてしまったんです。",
+                    "hiragana": "でんしゃがおくれてしまったんです。",
+                    "romaji": "Densha ga okurete shimatta n desu.",
+                    "english": "The train was delayed."
+                },
+                {
+                    "speaker": "田中",
+                    "kanji": "それは大変でしたね。",
+                    "hiragana": "それはたいへんでしたね。",
+                    "romaji": "Sore wa taihen deshita ne.",
+                    "english": "That must have been difficult."
+                },
+                {
+                    "speaker": "マリア",
+                    "kanji": "次からもっと早く家を出るようにします。",
+                    "hiragana": "つぎからもっとはやくいえをでるようにします。",
+                    "romaji": "Tsugi kara motto hayaku ie o deru yō ni shimasu.",
+                    "english": "I'll try to leave home earlier next time."
+                },
+                {
+                    "speaker": "田中",
+                    "kanji": "そうですね。時間に余裕を持ったほうがいいですよ。",
+                    "hiragana": "そうですね。じかんによゆうをもったほうがいいですよ。",
+                    "romaji": "Sō desu ne. Jikan ni yoyū o motta hō ga ii desu yo.",
+                    "english": "That's right. It's better to allow yourself extra time."
+                }
+            ],
+            "notes": "～てしまう can express regret about something that happened. ～ようにします expresses making an effort to do something. ～たほうがいい gives advice."
+        },
+        {
+            "id": "n4-008",
+            "title": "Planning a Trip to Japan",
+            "title_japanese": "日本旅行を計画する",
+            "situation": "Travel",
+            "lines": [
+                {
+                    "speaker": "田中",
+                    "kanji": "来月、日本へ旅行するんですよね。",
+                    "hiragana": "らいげつ、にほんへりょこうするんですよね。",
+                    "romaji": "Raigetsu, Nihon e ryokō suru n desu yo ne.",
+                    "english": "You're traveling to Japan next month, right?"
+                },
+                {
+                    "speaker": "マリア",
+                    "kanji": "はい。京都と大阪へ行く予定です。",
+                    "hiragana": "はい。きょうととおおさかへいくよていです。",
+                    "romaji": "Hai. Kyōto to Ōsaka e iku yotei desu.",
+                    "english": "Yes. I'm planning to visit Kyoto and Osaka."
+                },
+                {
+                    "speaker": "田中",
+                    "kanji": "京都では何をしたいですか。",
+                    "hiragana": "きょうとではなにをしたいですか。",
+                    "romaji": "Kyōto de wa nani o shitai desu ka.",
+                    "english": "What do you want to do in Kyoto?"
+                },
+                {
+                    "speaker": "マリア",
+                    "kanji": "有名なお寺を見たり、日本料理を食べたりしたいです。",
+                    "hiragana": "ゆうめいなおてらをみたり、にほんりょうりをたべたりしたいです。",
+                    "romaji": "Yūmei na otera o mitari, Nihon ryōri o tabetari shitai desu.",
+                    "english": "I want to visit famous temples and eat Japanese food."
+                },
+                {
+                    "speaker": "田中",
+                    "kanji": "京都は観光するところがたくさんありますよ。",
+                    "hiragana": "きょうとはかんこうするところがたくさんありますよ。",
+                    "romaji": "Kyōto wa kankō suru tokoro ga takusan arimasu yo.",
+                    "english": "There are many places to visit in Kyoto."
+                },
+                {
+                    "speaker": "マリア",
+                    "kanji": "おすすめの場所を教えてもらえませんか。",
+                    "hiragana": "おすすめのばしょをおしえてもらえませんか。",
+                    "romaji": "Osusume no basho o oshiete moraemasen ka.",
+                    "english": "Could you tell me some recommended places?"
+                },
+                {
+                    "speaker": "田中",
+                    "kanji": "もちろんです。後で地図を送りますね。",
+                    "hiragana": "もちろんです。あとでちずをおくりますね。",
+                    "romaji": "Mochiron desu. Ato de chizu o okurimasu ne.",
+                    "english": "Of course. I'll send you a map later."
+                }
+            ],
+            "notes": "～予定です expresses a plan. ～たり～たりする lists example activities. ～てもらえませんか is a polite way to ask someone to do something."
+        },
+        {
+            "id": "n4-009",
+            "title": "Talking About Learning Japanese",
+            "title_japanese": "日本語の勉強について話す",
+            "situation": "Education",
+            "lines": [
+                {
+                    "speaker": "田中",
+                    "kanji": "日本語の勉強はどうですか。",
+                    "hiragana": "にほんごのべんきょうはどうですか。",
+                    "romaji": "Nihongo no benkyō wa dō desu ka.",
+                    "english": "How is your Japanese study going?"
+                },
+                {
+                    "speaker": "マリア",
+                    "kanji": "漢字を覚えるのが一番難しいです。",
+                    "hiragana": "かんじをおぼえるのがいちばんむずかしいです。",
+                    "romaji": "Kanji o oboeru no ga ichiban muzukashii desu.",
+                    "english": "Memorizing kanji is the most difficult part."
+                },
+                {
+                    "speaker": "田中",
+                    "kanji": "毎日少しずつ練習していますか。",
+                    "hiragana": "まいにちすこしずつれんしゅうしていますか。",
+                    "romaji": "Mainichi sukoshi zutsu renshū shite imasu ka.",
+                    "english": "Do you practice a little every day?"
+                },
+                {
+                    "speaker": "マリア",
+                    "kanji": "はい。でも、忙しくて勉強できない日もあります。",
+                    "hiragana": "はい。でも、いそがしくてべんきょうできないひもあります。",
+                    "romaji": "Hai. Demo, isogashikute benkyō dekinai hi mo arimasu.",
+                    "english": "Yes. But there are also days when I'm too busy to study."
+                },
+                {
+                    "speaker": "田中",
+                    "kanji": "間違えても気にしないでください。",
+                    "hiragana": "まちがえてもきにしないでください。",
+                    "romaji": "Machigaete mo ki ni shinaide kudasai.",
+                    "english": "Please don't worry even if you make mistakes."
+                },
+                {
+                    "speaker": "マリア",
+                    "kanji": "ありがとうございます。もっと日本語で話せるようになりたいです。",
+                    "hiragana": "ありがとうございます。もっとにほんごではなせるようになりたいです。",
+                    "romaji": "Arigatō gozaimasu. Motto Nihongo de hanaseru yō ni naritai desu.",
+                    "english": "Thank you. I want to become able to speak more Japanese."
+                }
+            ],
+            "notes": "～のが describes an action as a topic or subject. ～ずつ means little by little or at a time. ～ても means even if. ～ようになる expresses becoming able to do something."
+        },
+        {
+            "id": "n4-010",
+            "title": "Asking Someone to Help Move",
+            "title_japanese": "引っ越しを手伝ってもらう",
+            "situation": "Daily Life",
+            "lines": [
+                {
+                    "speaker": "マリア",
+                    "kanji": "来週、引っ越すことになったんです。",
+                    "hiragana": "らいしゅう、ひっこすことになったんです。",
+                    "romaji": "Raishū, hikkosu koto ni natta n desu.",
+                    "english": "I've decided to move next week."
+                },
+                {
+                    "speaker": "田中",
+                    "kanji": "そうなんですか。新しい家はどこですか。",
+                    "hiragana": "そうなんですか。あたらしいいえはどこですか。",
+                    "romaji": "Sō nan desu ka. Atarashii ie wa doko desu ka.",
+                    "english": "Really? Where is your new home?"
+                },
+                {
+                    "speaker": "マリア",
+                    "kanji": "駅から歩いて十分ぐらいのところです。",
+                    "hiragana": "えきからあるいてじゅっぷんぐらいのところです。",
+                    "romaji": "Eki kara aruite juppun gurai no tokoro desu.",
+                    "english": "It's about a ten-minute walk from the station."
+                },
+                {
+                    "speaker": "マリア",
+                    "kanji": "もし時間があったら、引っ越しを手伝ってくれませんか。",
+                    "hiragana": "もしじかんがあったら、ひっこしをてつだってくれませんか。",
+                    "romaji": "Moshi jikan ga attara, hikkoshi o tetsudatte kuremasen ka.",
+                    "english": "If you have time, could you help me move?"
+                },
+                {
+                    "speaker": "田中",
+                    "kanji": "いいですよ。何曜日に引っ越しますか。",
+                    "hiragana": "いいですよ。なんようびにひっこしますか。",
+                    "romaji": "Ii desu yo. Nan-yōbi ni hikkoshimasu ka.",
+                    "english": "Sure. What day are you moving?"
+                },
+                {
+                    "speaker": "マリア",
+                    "kanji": "土曜日に引っ越すつもりです。",
+                    "hiragana": "どようびにひっこすつもりです。",
+                    "romaji": "Doyōbi ni hikkosu tsumori desu.",
+                    "english": "I'm planning to move on Saturday."
+                },
+                {
+                    "speaker": "田中",
+                    "kanji": "分かりました。朝から手伝いに行きますね。",
+                    "hiragana": "わかりました。あさからてつだいにいきますね。",
+                    "romaji": "Wakarimashita. Asa kara tetsudai ni ikimasu ne.",
+                    "english": "All right. I'll come help you from the morning."
+                }
+            ],
+            "notes": "～ことになる expresses a decision or arrangement. ～たら expresses a condition. ～てくれませんか is used to politely ask someone for help. ～つもりです expresses intention."
+        }
+    ]
+}

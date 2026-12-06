@@ -59,6 +59,7 @@ struct VocabularyCard: View {
                     Button {
                         withAnimation(.snappy(duration: 0.25)) {
                             bookmarks.toggle(word)
+                            SoundEffects.play(isBookmarked ? .bookmark : .unbookmark)
                         }
                     } label: {
                         Image("icon-bookmark")
@@ -68,6 +69,7 @@ struct VocabularyCard: View {
                             .frame(width: 16, height: 16)
                             .foregroundStyle(isBookmarked ? Color.primary : Color.secondary)
                             .scaleEffect(isBookmarked ? 1.15 : 1.0)
+                            .popOnChange(isBookmarked)
                             .frame(width: 32, height: 32)
                             .overlay(
                                 Circle()
@@ -80,24 +82,10 @@ struct VocabularyCard: View {
                     Button {
                         withAnimation(.snappy(duration: 0.25)) {
                             learned.toggle(learnedID)
+                            SoundEffects.play(learned.isLearned(learnedID) ? .learned : .tap)
                         }
                     } label: {
-                        Image("icon-check")
-                            .renderingMode(.template)
-                            .resizable()
-                            .aspectRatio(contentMode: .fit)
-                            .frame(width: 16, height: 16)
-                            .foregroundStyle(isLearned ? Color(.systemBackground) : Color.secondary)
-                            .frame(width: 32, height: 32)
-                            .background(
-                                isLearned ? Color.primary : Color.clear,
-                                in: Circle()
-                            )
-                            .overlay(
-                                Circle()
-                                    .stroke(Color.primary.opacity(0.2), lineWidth: 1)
-                            )
-                            .contentShape(Circle())
+                        LearnedCheckIcon(isLearned: isLearned)
                     }
                     .buttonStyle(.plain)
                 }

@@ -1,0 +1,533 @@
+
+{
+  "level": "N3",
+  "type": "conversation",
+  "description": "Everyday N3 conversations",
+  "count": 10,
+  "conversations": [
+    {
+      "id": "n3-001",
+      "title": "Discussing a Career Change",
+      "title_japanese": "転職について相談する",
+      "situation": "Career",
+      "lines": [
+        {
+          "speaker": "田中",
+          "kanji": "最近、仕事のことで悩んでいるようですね。",
+          "hiragana": "さいきん、しごとのことでなやんでいるようですね。",
+          "romaji": "Saikin, shigoto no koto de nayande iru yō desu ne.",
+          "english": "You seem to have been worried about work lately."
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "実は、転職しようかどうか迷っているんです。",
+          "hiragana": "じつは、てんしょくしようかどうかまよっているんです。",
+          "romaji": "Jitsu wa, tenshoku shiyō ka dō ka mayotte iru n desu.",
+          "english": "Actually, I'm wondering whether I should change jobs."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "今の会社に何か不満があるんですか。",
+          "hiragana": "いまのかいしゃになにかふまんがあるんですか。",
+          "romaji": "Ima no kaisha ni nanika fuman ga aru n desu ka.",
+          "english": "Are you dissatisfied with anything at your current company?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "給料には問題ありませんが、自分の能力を十分に生かせていない気がします。",
+          "hiragana": "きゅうりょうにはもんだいありませんが、じぶんののうりょくをじゅうぶんにいかせていないきがします。",
+          "romaji": "Kyūryō ni wa mondai arimasen ga, jibun no nōryoku o jūbun ni ikasete inai ki ga shimasu.",
+          "english": "My salary isn't a problem, but I feel I'm not making full use of my abilities."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "それなら、まず自分が本当にやりたいことを考えてみたらどうですか。",
+          "hiragana": "それなら、まずじぶんがほんとうにやりたいことをかんがえてみたらどうですか。",
+          "romaji": "Sore nara, mazu jibun ga hontō ni yaritai koto o kangaete mitara dō desu ka.",
+          "english": "In that case, why don't you first think about what you really want to do?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "そうですね。焦らずに、いろいろな会社を調べてみることにします。",
+          "hiragana": "そうですね。あせらずに、いろいろなかいしゃをしらべてみることにします。",
+          "romaji": "Sō desu ne. Aserazu ni, iroiro na kaisha o shirabete miru koto ni shimasu.",
+          "english": "You're right. I'll take my time and look into different companies."
+        }
+      ],
+      "notes": "～ようです expresses an impression. ～かどうか indicates whether something is true or not. ～気がします expresses a feeling or impression. ～ことにします expresses a decision."
+    },
+    {
+      "id": "n3-002",
+      "title": "Complaining About Noisy Neighbors",
+      "title_japanese": "近所の騒音について話す",
+      "situation": "Daily Life",
+      "lines": [
+        {
+          "speaker": "マリア",
+          "kanji": "最近、隣の部屋の音がうるさくて困っているんです。",
+          "hiragana": "さいきん、となりのへやのおとがうるさくてこまっているんです。",
+          "romaji": "Saikin, tonari no heya no oto ga urusakute komatte iru n desu.",
+          "english": "Recently, I've been having trouble because the room next door is noisy."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "夜遅くまで音楽を聞いているんですか。",
+          "hiragana": "よるおそくまでおんがくをきいているんですか。",
+          "romaji": "Yoru osoku made ongaku o kiite iru n desu ka.",
+          "english": "Do they listen to music until late at night?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "音楽だけでなく、大きな声で話すこともあります。",
+          "hiragana": "おんがくだけでなく、おおきなこえではなすこともあります。",
+          "romaji": "Ongaku dake de naku, ōkina koe de hanasu koto mo arimasu.",
+          "english": "It's not just music; sometimes they also talk loudly."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "一度、直接お願いしてみたらどうですか。",
+          "hiragana": "いちど、ちょくせつおねがいしてみたらどうですか。",
+          "romaji": "Ichido, chokusetsu onegai shite mitara dō desu ka.",
+          "english": "Why don't you try asking them directly?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "でも、相手を怒らせてしまわないか心配です。",
+          "hiragana": "でも、あいてをおこらせてしまわないかしんぱいです。",
+          "romaji": "Demo, aite o okorasete shimawanai ka shinpai desu.",
+          "english": "But I'm worried I might make them angry."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "無理に話す必要はありません。管理会社に相談する方法もありますよ。",
+          "hiragana": "むりにはなすひつようはありません。かんりがいしゃにそうだんするほうほうもありますよ。",
+          "romaji": "Muri ni hanasu hitsuyō wa arimasen. Kanri gaisha ni sōdan suru hōhō mo arimasu yo.",
+          "english": "You don't have to force yourself to talk to them. You could also consult the management company."
+        }
+      ],
+      "notes": "～だけでなく～も means not only something but also something else. ～てみる means to try doing something. ～ないか心配 expresses worry about something possibly happening. ～必要はありません means there is no need to do something."
+    },
+    {
+      "id": "n3-003",
+      "title": "Preparing for a Job Interview",
+      "title_japanese": "面接の準備をする",
+      "situation": "Job Hunting",
+      "lines": [
+        {
+          "speaker": "田中",
+          "kanji": "来週、面接を受けるそうですね。",
+          "hiragana": "らいしゅう、めんせつをうけるそうですね。",
+          "romaji": "Raishū, mensetsu o ukeru sō desu ne.",
+          "english": "I heard you're having a job interview next week."
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "はい。希望していた会社なので、絶対に合格したいです。",
+          "hiragana": "はい。きぼうしていたかいしゃなので、ぜったいにごうかくしたいです。",
+          "romaji": "Hai. Kibō shite ita kaisha na node, zettai ni gōkaku shitai desu.",
+          "english": "Yes. It's the company I've wanted to work for, so I really want to pass."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "面接でよく聞かれる質問を準備しておいたほうがいいですよ。",
+          "hiragana": "めんせつでよくきかれるしつもんをじゅんびしておいたほうがいいですよ。",
+          "romaji": "Mensetsu de yoku kikareru shitsumon o junbi shite oita hō ga ii desu yo.",
+          "english": "You should prepare answers to commonly asked interview questions in advance."
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "自己紹介と志望理由は練習しましたが、まだ自信がありません。",
+          "hiragana": "じこしょうかいとしぼうりゆうはれんしゅうしましたが、まだじしんがありません。",
+          "romaji": "Jikoshōkai to shibō riyū wa renshū shimashita ga, mada jishin ga arimasen.",
+          "english": "I've practiced my self-introduction and reasons for applying, but I still lack confidence."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "本番の前に、友達に面接官の役をしてもらうといいと思います。",
+          "hiragana": "ほんばんのまえに、ともだちにめんせつかんのやくをしてもらうといいとおもいます。",
+          "romaji": "Honban no mae ni, tomodachi ni mensetsukan no yaku o shite morau to ii to omoimasu.",
+          "english": "I think it would be good to ask a friend to play the interviewer before the actual interview."
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "いい考えですね。さっそく練習に付き合ってもらいます。",
+          "hiragana": "いいかんがえですね。さっそくれんしゅうにつきあってもらいます。",
+          "romaji": "Ii kangae desu ne. Sassoku renshū ni tsukiatte moraimasu.",
+          "english": "That's a good idea. I'll ask someone to practice with me right away."
+        }
+      ],
+      "notes": "～そうです reports information heard from someone. ～ておく means to do something in advance. ～てもらう expresses receiving someone's help. ～といい expresses advice or a recommendation."
+    },
+    {
+      "id": "n3-004",
+      "title": "Discussing the Benefits of Online Learning",
+      "title_japanese": "オンライン学習のメリットについて話す",
+      "situation": "Education",
+      "lines": [
+        {
+          "speaker": "田中",
+          "kanji": "最近、オンラインで勉強する人が増えていますね。",
+          "hiragana": "さいきん、おんらいんでべんきょうするひとがふえていますね。",
+          "romaji": "Saikin, onrain de benkyō suru hito ga fuete imasu ne.",
+          "english": "Recently, the number of people studying online has been increasing."
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "私もオンライン授業を受けています。時間を自由に使えるので便利です。",
+          "hiragana": "わたしもおんらいんじゅぎょうをうけています。じかんをじゆうにつかえるのでべんりです。",
+          "romaji": "Watashi mo onrain jugyō o ukete imasu. Jikan o jiyū ni tsukaeru node benri desu.",
+          "english": "I also take online classes. They're convenient because I can manage my time freely."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "確かに便利ですが、集中するのが難しくありませんか。",
+          "hiragana": "たしかにべんりですが、しゅうちゅうするのがむずかしくありませんか。",
+          "romaji": "Tashika ni benri desu ga, shūchū suru no ga muzukashiku arimasen ka.",
+          "english": "They're certainly convenient, but isn't it difficult to concentrate?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "そうですね。家にいると、ついスマートフォンを見てしまいます。",
+          "hiragana": "そうですね。いえにいると、ついすまーとふぉんをみてしまいます。",
+          "romaji": "Sō desu ne. Ie ni iru to, tsui sumātofon o mite shimaimasu.",
+          "english": "That's true. When I'm at home, I end up looking at my smartphone without thinking."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "勉強する時間を決めておくと、集中しやすくなるかもしれません。",
+          "hiragana": "べんきょうするじかんをきめておくと、しゅうちゅうしやすくなるかもしれません。",
+          "romaji": "Benkyō suru jikan o kimete oku to, shūchū shiyasuku naru kamo shiremasen.",
+          "english": "If you decide your study hours in advance, it might become easier to concentrate."
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "そうしてみます。自分に合った勉強方法を見つけたいです。",
+          "hiragana": "そうしてみます。じぶんにあったべんきょうほうほうをみつけたいです。",
+          "romaji": "Sō shite mimasu. Jibun ni atta benkyō hōhō o mitsuketai desu.",
+          "english": "I'll try that. I want to find a study method that suits me."
+        }
+      ],
+      "notes": "～ので gives a reason. ～てしまう can express an unintended action. ～やすい means easy to do something. ～かもしれません expresses possibility."
+    },
+    {
+      "id": "n3-005",
+      "title": "Explaining a Cultural Difference",
+      "title_japanese": "文化の違いについて説明する",
+      "situation": "Culture",
+      "lines": [
+        {
+          "speaker": "田中",
+          "kanji": "外国で生活していて、文化の違いに驚いたことはありますか。",
+          "hiragana": "がいこくでせいかつしていて、ぶんかのちがいにおどろいたことはありますか。",
+          "romaji": "Gaikoku de seikatsu shite ite, bunka no chigai ni odoroita koto wa arimasu ka.",
+          "english": "Have you ever been surprised by cultural differences while living abroad?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "はい。私の国では、食事のときに大きな声で話しても問題ありません。",
+          "hiragana": "はい。わたしのくにでは、しょくじのときにおおきなこえではなしてももんだいありません。",
+          "romaji": "Hai. Watashi no kuni de wa, shokuji no toki ni ōkina koe de hanashite mo mondai arimasen.",
+          "english": "Yes. In my country, it's okay to speak loudly during meals."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "日本では、場所によって静かに食べることが大切だと考えられていますね。",
+          "hiragana": "にほんでは、ばしょによってしずかにたべることがたいせつだとかんがえられていますね。",
+          "romaji": "Nihon de wa, basho ni yotte shizuka ni taberu koto ga taisetsu da to kangaerarete imasu ne.",
+          "english": "In Japan, depending on the place, eating quietly is considered important."
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "そうですね。最初は少し不思議に感じましたが、今は慣れてきました。",
+          "hiragana": "そうですね。さいしょはすこしふしぎにかんじましたが、いまはなれてきました。",
+          "romaji": "Sō desu ne. Saisho wa sukoshi fushigi ni kanjimashita ga, ima wa narete kimashita.",
+          "english": "That's right. At first, I found it a little strange, but now I've gotten used to it."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "文化が違うと、当たり前だと思っていたことも変わりますね。",
+          "hiragana": "ぶんかがちがうと、あたりまえだとおもっていたこともかわりますね。",
+          "romaji": "Bunka ga chigau to, atarimae da to omotte ita koto mo kawarimasu ne.",
+          "english": "When cultures are different, even things we thought were normal can change."
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "だからこそ、いろいろな国の文化を知ることは面白いと思います。",
+          "hiragana": "だからこそ、いろいろなくにのぶんかをしることはおもしろいとおもいます。",
+          "romaji": "Dakara koso, iroiro na kuni no bunka o shiru koto wa omoshiroi to omoimasu.",
+          "english": "That's exactly why I think learning about the cultures of different countries is interesting."
+        }
+      ],
+      "notes": "～たことがある asks about past experiences. ～によって means depending on. ～と考えられています is a passive expression meaning something is considered. ～てくる can describe a change that has developed over time."
+    },
+    {
+      "id": "n3-006",
+      "title": "Dealing With a Travel Problem",
+      "title_japanese": "旅行中のトラブルに対応する",
+      "situation": "Travel",
+      "lines": [
+        {
+          "speaker": "マリア",
+          "kanji": "すみません。予約したホテルの部屋が見つからないんですが。",
+          "hiragana": "すみません。よやくしたほてるのへやがみつからないんですが。",
+          "romaji": "Sumimasen. Yoyaku shita hoteru no heya ga mitsukaranai n desu ga.",
+          "english": "Excuse me. I can't seem to find the room I reserved at the hotel."
+        },
+        {
+          "speaker": "受付",
+          "kanji": "お名前と予約番号を教えていただけますか。",
+          "hiragana": "おなまえとよやくばんごうをおしえていただけますか。",
+          "romaji": "Onamae to yoyaku bangō o oshiete itadakemasu ka.",
+          "english": "Could you tell me your name and reservation number?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "マリアです。こちらが予約の確認メールです。",
+          "hiragana": "まりあです。こちらがよやくのかくにんめーるです。",
+          "romaji": "Maria desu. Kochira ga yoyaku no kakunin mēru desu.",
+          "english": "I'm Maria. Here is my reservation confirmation email."
+        },
+        {
+          "speaker": "受付",
+          "kanji": "確認しますので、少々お待ちください。",
+          "hiragana": "かくにんしますので、しょうしょうおまちください。",
+          "romaji": "Kakunin shimasu node, shōshō omachi kudasai.",
+          "english": "I'll check, so please wait a moment."
+        },
+        {
+          "speaker": "受付",
+          "kanji": "申し訳ありません。こちらの手違いで、予約が登録されていませんでした。",
+          "hiragana": "もうしわけありません。こちらのてちがいで、よやくがとうろくされていませんでした。",
+          "romaji": "Mōshiwake arimasen. Kochira no techigai de, yoyaku ga tōroku sarete imasen deshita.",
+          "english": "We're very sorry. Due to an error on our side, your reservation had not been registered."
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "そうですか。今から部屋を用意していただくことは可能でしょうか。",
+          "hiragana": "そうですか。いまからへやをよういしていただくことはかのうでしょうか。",
+          "romaji": "Sō desu ka. Ima kara heya o yōi shite itadaku koto wa kanō deshō ka.",
+          "english": "I see. Would it be possible to prepare a room for me now?"
+        },
+        {
+          "speaker": "受付",
+          "kanji": "もちろんです。すぐに確認いたします。",
+          "hiragana": "もちろんです。すぐにかくにんいたします。",
+          "romaji": "Mochiron desu. Sugu ni kakunin itashimasu.",
+          "english": "Of course. I'll check right away."
+        }
+      ],
+      "notes": "～ていただけますか is a polite request. ～ので gives a reason. ～られる is used in passive expressions. ～ことは可能でしょうか is a formal way to ask whether something is possible."
+    },
+    {
+      "id": "n3-007",
+      "title": "Discussing Environmental Problems",
+      "title_japanese": "環境問題について話し合う",
+      "situation": "Environment",
+      "lines": [
+        {
+          "speaker": "田中",
+          "kanji": "最近、プラスチックごみの問題が深刻になっていますね。",
+          "hiragana": "さいきん、ぷらすちっくごみのもんだいがしんこくになっていますね。",
+          "romaji": "Saikin, purasuchikku gomi no mondai ga shinkoku ni natte imasu ne.",
+          "english": "Recently, the problem of plastic waste has become serious."
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "そうですね。毎日の生活の中で、できることから始めるべきだと思います。",
+          "hiragana": "そうですね。まいにちのせいかつのなかで、できることからはじめるべきだとおもいます。",
+          "romaji": "Sō desu ne. Mainichi no seikatsu no naka de, dekiru koto kara hajimeru beki da to omoimasu.",
+          "english": "I agree. I think we should start with what we can do in our daily lives."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "例えば、買い物をするときに袋を持って行くことができますね。",
+          "hiragana": "たとえば、かいものをするときにふくろをもっていくことができますね。",
+          "romaji": "Tatoeba, kaimono o suru toki ni fukuro o motte iku koto ga dekimasu ne.",
+          "english": "For example, we can bring our own bags when shopping."
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "はい。それに、必要のない物を買わないようにすることも大切です。",
+          "hiragana": "はい。それに、ひつようのないものをかわないようにすることもたいせつです。",
+          "romaji": "Hai. Soreni, hitsuyō no nai mono o kawanai yō ni suru koto mo taisetsu desu.",
+          "english": "Yes. Also, it's important to avoid buying things we don't need."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "一人の力では小さなことかもしれませんが、みんなで続ければ大きな変化につながるはずです。",
+          "hiragana": "ひとりのちからではちいさなことかもしれませんが、みんなでつづければおおきなへんかにつながるはずです。",
+          "romaji": "Hitori no chikara de wa chiisana koto kamo shiremasen ga, minna de tsuzukereba ōkina henka ni tsunagaru hazu desu.",
+          "english": "It may seem small when done by one person, but if everyone keeps doing it, it should lead to a big change."
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "私もできるだけ環境に優しい生活を心がけます。",
+          "hiragana": "わたしもできるだけかんきょうにやさしいせいかつをこころがけます。",
+          "romaji": "Watashi mo dekiru dake kankyō ni yasashii seikatsu o kokorogakemasu.",
+          "english": "I'll also try to live in an environmentally friendly way as much as possible."
+        }
+      ],
+      "notes": "～べきです expresses what someone should do. ～ようにする means to make an effort to do something. ～ば expresses a condition. ～はずです expresses expectation or certainty."
+    },
+    {
+      "id": "n3-008",
+      "title": "Giving Advice About a Relationship",
+      "title_japanese": "恋愛について相談する",
+      "situation": "Relationships",
+      "lines": [
+        {
+          "speaker": "マリア",
+          "kanji": "最近、彼氏とけんかしてしまったんです。",
+          "hiragana": "さいきん、かれしとけんかしてしまったんです。",
+          "romaji": "Saikin, kareshi to kenka shite shimatta n desu.",
+          "english": "Recently, I ended up having an argument with my boyfriend."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "何が原因だったんですか。",
+          "hiragana": "なにがげんいんだったんですか。",
+          "romaji": "Nani ga gen'in datta n desu ka.",
+          "english": "What was the reason?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "私の話を最後まで聞いてくれなかったので、悲しくなりました。",
+          "hiragana": "わたしのはなしをさいごまできいてくれなかったので、かなしくなりました。",
+          "romaji": "Watashi no hanashi o saigo made kiite kurenakatta node, kanashiku narimashita.",
+          "english": "I felt sad because he didn't listen to me until the end."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "相手も忙しくて、余裕がなかったのかもしれませんよ。",
+          "hiragana": "あいてもいそがしくて、よゆうがなかったのかもしれませんよ。",
+          "romaji": "Aite mo isogashikute, yoyū ga nakatta no kamo shiremasen yo.",
+          "english": "Maybe he was busy too and didn't have much time or energy."
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "そうかもしれません。でも、気持ちを分かってほしいんです。",
+          "hiragana": "そうかもしれません。でも、きもちをわかってほしいんです。",
+          "romaji": "Sō kamo shiremasen. Demo, kimochi o wakatte hoshii n desu.",
+          "english": "That might be true. But I want him to understand how I feel."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "落ち着いてから、もう一度話し合ってみてはどうですか。",
+          "hiragana": "おちついてから、もういちどはなしあってみてはどうですか。",
+          "romaji": "Ochitsuite kara, mō ichido hanashiatte mite wa dō desu ka.",
+          "english": "Why don't you talk it over again after you've both calmed down?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "そうします。お互いの気持ちを理解できるように頑張ります。",
+          "hiragana": "そうします。おたがいのきもちをりかいできるようにがんばります。",
+          "romaji": "Sō shimasu. Otagai no kimochi o rikai dekiru yō ni ganbarimasu.",
+          "english": "I'll do that. I'll try my best so we can understand each other's feelings."
+        }
+      ],
+      "notes": "～てしまう can express regret. ～かもしれません expresses possibility. ～てほしい expresses wanting someone to do something. ～てみてはどうですか suggests trying an action."
+    },
+    {
+      "id": "n3-009",
+      "title": "Explaining a Misunderstanding at Work",
+      "title_japanese": "仕事での誤解を説明する",
+      "situation": "Workplace",
+      "lines": [
+        {
+          "speaker": "田中",
+          "kanji": "昨日の会議で、少し誤解があったようですね。",
+          "hiragana": "きのうのかいぎで、すこしごかいがあったようですね。",
+          "romaji": "Kinō no kaigi de, sukoshi gokai ga atta yō desu ne.",
+          "english": "It seems there was a little misunderstanding in yesterday's meeting."
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "はい。私の説明が足りなかったせいで、違う意味に伝わってしまいました。",
+          "hiragana": "はい。わたしのせつめいがたりなかったせいで、ちがういみにつたわってしまいました。",
+          "romaji": "Hai. Watashi no setsumei ga tarinakatta sei de, chigau imi ni tsutawatte shimaimashita.",
+          "english": "Yes. Because my explanation wasn't sufficient, it ended up being understood differently."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "もう一度、関係者に説明したほうがいいと思います。",
+          "hiragana": "もういちど、かんけいしゃにせつめいしたほうがいいとおもいます。",
+          "romaji": "Mō ichido, kankeisha ni setsumei shita hō ga ii to omoimasu.",
+          "english": "I think you should explain it to the people involved once again."
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "そうですね。誤解を招かないように、資料も作り直します。",
+          "hiragana": "そうですね。ごかいをまねかないように、しりょうもつくりなおします。",
+          "romaji": "Sō desu ne. Gokai o manekanai yō ni, shiryō mo tsukurinaoshimasu.",
+          "english": "You're right. I'll also remake the documents so that they don't cause another misunderstanding."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "必要なら、私も確認を手伝いますよ。",
+          "hiragana": "ひつようなら、わたしもかくにんをてつだいますよ。",
+          "romaji": "Hitsuyō nara, watashi mo kakunin o tetsudaimasu yo.",
+          "english": "If necessary, I'll help check them too."
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "ありがとうございます。次からは、相手に伝わったかどうかも確認するようにします。",
+          "hiragana": "ありがとうございます。つぎからは、あいてにつたわったかどうかもかくにんするようにします。",
+          "romaji": "Arigatō gozaimasu. Tsugi kara wa, aite ni tsutawatta ka dō ka mo kakunin suru yō ni shimasu.",
+          "english": "Thank you. From now on, I'll make sure to check whether the other person has understood my message."
+        }
+      ],
+      "notes": "～せいで expresses a negative cause. ～ように expresses a purpose. ～直す means to do something again or redo it. ～かどうか means whether or not."
+    },
+    {
+      "id": "n3-010",
+      "title": "Talking About the Importance of Time Management",
+      "title_japanese": "時間管理の大切さについて話す",
+      "situation": "Personal Development",
+      "lines": [
+        {
+          "speaker": "田中",
+          "kanji": "最近、時間が足りないと感じることが多いんです。",
+          "hiragana": "さいきん、じかんがたりないとかんじることがおおいんです。",
+          "romaji": "Saikin, jikan ga tarinai to kanjiru koto ga ōi n desu.",
+          "english": "Recently, I often feel that I don't have enough time."
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "毎日、どんなことに時間を使っていますか。",
+          "hiragana": "まいにち、どんなことにじかんをつかっていますか。",
+          "romaji": "Mainichi, donna koto ni jikan o tsukatte imasu ka.",
+          "english": "What kinds of things do you spend your time on every day?"
+        },
+        {
+          "speaker": "田中",
+          "kanji": "仕事が終わった後も、スマートフォンを見ているうちに時間が過ぎてしまいます。",
+          "hiragana": "しごとがおわったあとも、すまーとふぉんをみているうちにじかんがすぎてしまいます。",
+          "romaji": "Shigoto ga owatta ato mo, sumātofon o mite iru uchi ni jikan ga sugite shimaimasu.",
+          "english": "Even after work, time passes while I'm looking at my smartphone."
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "それなら、一日の予定を前の日に決めておくといいですよ。",
+          "hiragana": "それなら、いちにちのよていをまえのひにきめておくといいですよ。",
+          "romaji": "Sore nara, ichinichi no yotei o mae no hi ni kimete oku to ii desu yo.",
+          "english": "In that case, it's a good idea to plan your day the day before."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "確かに、何をするか決めておけば、無駄な時間を減らせそうですね。",
+          "hiragana": "たしかに、なにをするかきめておけば、むだなじかんをへらせそうですね。",
+          "romaji": "Tashika ni, nani o suru ka kimete okeba, muda na jikan o herase-sō desu ne.",
+          "english": "That's true. If I decide what to do in advance, it seems I can reduce wasted time."
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "最初から完璧にする必要はありません。少しずつ習慣にしていけばいいと思います。",
+          "hiragana": "さいしょからかんぺきにするひつようはありません。すこしずつしゅうかんにしていけばいいとおもいます。",
+          "romaji": "Saisho kara kanpeki ni suru hitsuyō wa arimasen. Sukoshi zutsu shūkan ni shite ikeba ii to omoimasu.",
+          "english": "You don't need to make everything perfect from the beginning. I think you can gradually make it a habit."
+        }
+      ],
+      "notes": "～うちに expresses something happening while another situation continues. ～ておく means to prepare in advance. ～ておけば expresses a condition based on prior preparation. ～ていく describes a change or continuation into the future."
+    }
+  ]
+}

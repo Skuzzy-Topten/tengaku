@@ -1,6 +1,8 @@
 import SwiftUI
 
 struct VocabularyView: View {
+    @Namespace private var cardZoom
+
     @AppStorage("selectedLevel") private var selectedLevel: Level = .n5
     @AppStorage("selectedDifficulty") private var selectedDifficulty: Difficulty = .basic
 
@@ -55,6 +57,7 @@ struct VocabularyView: View {
                             }
                         }
                         .pickerStyle(.menu)
+                        .selectSound(on: selectedLevel)
                     }
 
                     Divider()
@@ -72,6 +75,7 @@ struct VocabularyView: View {
                             }
                         }
                         .pickerStyle(.menu)
+                        .selectSound(on: selectedDifficulty)
                     }
                 }
                 .padding(.horizontal, 14)
@@ -110,7 +114,8 @@ struct VocabularyView: View {
                             .padding(.vertical, 12)
                             .background(Color.primary, in: Capsule())
                         }
-                        .buttonStyle(.plain)
+                        .buttonStyle(.pressable)
+                        .tapSound(.press)
                     }
 
                     HStack {
@@ -164,10 +169,14 @@ struct VocabularyView: View {
                             ForEach(filteredItems) { item in
                                 NavigationLink {
                                     VocabularyDetailView(item: item, level: selectedLevel.rawValue)
+                                        .navigationTransition(.zoom(sourceID: item.id, in: cardZoom))
                                 } label: {
                                     VocabularyCard(item: item, level: selectedLevel.rawValue)
                                 }
-                                .buttonStyle(.plain)
+                                .buttonStyle(.pressable)
+                                .tapSound(.press)
+                                .matchedTransitionSource(id: item.id, in: cardZoom)
+                                .cardScrollTransition()
                             }
                         }
                         .padding(.bottom, 90)

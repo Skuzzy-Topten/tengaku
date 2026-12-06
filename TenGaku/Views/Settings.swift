@@ -9,6 +9,7 @@ struct SettingsView: View {
     @EnvironmentObject private var kanjiBookmarks: KanjiBookmarkStore
     @AppStorage("selectedAppearance") private var selectedAppearance: AppearanceMode = .system
     @AppStorage("showFurigana") private var showFurigana = true
+    @AppStorage(SoundEffects.enabledKey) private var soundEffectsEnabled = true
     @AppStorage("reminderEnabled") private var reminderEnabled = false
     @AppStorage("reminderHour") private var reminderHour = 19
     @AppStorage("reminderMinute") private var reminderMinute = 0
@@ -72,6 +73,7 @@ struct SettingsView: View {
                             }
                         }
                         .pickerStyle(.menu)
+                        .selectSound(on: selectedAppearance)
                     }
 
                     Divider()
@@ -84,6 +86,22 @@ struct SettingsView: View {
                         Spacer()
 
                         Toggle("", isOn: $showFurigana)
+                            .toggleSound(showFurigana)
+                            .labelsHidden()
+                            .tint(.primary)
+                    }
+
+                    Divider()
+
+                    HStack {
+                        Text("Sound effects")
+                            .font(.body)
+                            .foregroundColor(.primary)
+
+                        Spacer()
+
+                        Toggle("", isOn: $soundEffectsEnabled)
+                            .toggleSound(soundEffectsEnabled)
                             .labelsHidden()
                             .tint(.primary)
                     }
@@ -147,6 +165,7 @@ struct SettingsView: View {
                         Spacer()
 
                         Toggle("", isOn: $reminderEnabled)
+                            .toggleSound(reminderEnabled)
                             .labelsHidden()
                             .tint(.primary)
                             .onChange(of: reminderEnabled) { _, _ in

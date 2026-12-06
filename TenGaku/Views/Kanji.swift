@@ -1,6 +1,8 @@
 import SwiftUI
 
 struct KanjiView: View {
+    @Namespace private var cardZoom
+
     @AppStorage("selectedKanjiLevel") private var selectedLevel: Level = .n5
     @State private var allItems: [KanjiItem] = []
     @State private var searchText = ""
@@ -44,6 +46,7 @@ struct KanjiView: View {
                             }
                         }
                         .pickerStyle(.menu)
+                        .selectSound(on: selectedLevel)
                     }
                 }
                 .padding(.horizontal, 14)
@@ -79,7 +82,8 @@ struct KanjiView: View {
                             .padding(.vertical, 12)
                             .background(Color.primary, in: Capsule())
                         }
-                        .buttonStyle(.plain)
+                        .buttonStyle(.pressable)
+                        .tapSound(.press)
                     }
 
                     HStack {
@@ -120,10 +124,14 @@ struct KanjiView: View {
                             ForEach(displayedItems) { item in
                                 NavigationLink {
                                     KanjiDetailView(item: item, level: selectedLevel.rawValue)
+                                        .navigationTransition(.zoom(sourceID: item.id, in: cardZoom))
                                 } label: {
                                     KanjiCard(item: item, level: selectedLevel.rawValue)
                                 }
-                                .buttonStyle(.plain)
+                                .buttonStyle(.pressable)
+                                .tapSound(.press)
+                                .matchedTransitionSource(id: item.id, in: cardZoom)
+                                .cardScrollTransition()
                             }
                         }
                         .padding(.bottom, 90)

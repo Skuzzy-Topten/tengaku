@@ -148,6 +148,7 @@ struct OnboardingView: View {
                         .foregroundColor(.primary)
                     Spacer()
                     Toggle("", isOn: $reminderEnabled)
+                        .toggleSound(reminderEnabled)
                         .labelsHidden()
                         .tint(.primary)
                 }

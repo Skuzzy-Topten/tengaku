@@ -1,0 +1,38 @@
+Conversation data format
+========================
+
+One file per level, in this folder:
+  n5_conversation.json, n4_conversation.json, n3_conversation.json,
+  n2_conversation.json, n1_conversation.json
+
+Fields
+- id              unique across all levels, e.g. "n5-001" (saves learned progress, don't change it later)
+- title           English title shown on the card
+- title_japanese  optional Japanese title
+- situation       group used by the Situation dropdown, e.g. "Greetings", "Shopping", "Restaurant"
+- lines           the dialogue, in order. "speaker" is a name or "A"/"B";
+                  the first speaker appears on the left, the second on the right
+- notes           optional tip shown under the dialogue
+
+Example
+-------
+{
+  "level": "N5",
+  "type": "conversation",
+  "description": "Everyday N5 conversations",
+  "count": 1,
+  "conversations": [
+    {
+      "id": "n5-001",
+      "title": "Introducing yourself",
+      "title_japanese": "自己紹介",
+      "situation": "Greetings",
+      "lines": [
+        { "speaker": "田中", "kanji": "はじめまして。田中です。", "hiragana": "はじめまして。たなかです。", "romaji": "Hajimemashite. Tanaka desu.", "english": "Nice to meet you. I'm Tanaka." },
+        { "speaker": "マリア", "kanji": "はじめまして。マリアです。よろしくお願いします。", "hiragana": "はじめまして。まりあです。よろしくおねがいします。", "romaji": "Hajimemashite. Maria desu. Yoroshiku onegaishimasu.", "english": "Nice to meet you. I'm Maria. Pleased to meet you." },
+        { "speaker": "田中", "kanji": "こちらこそ、よろしくお願いします。", "hiragana": "こちらこそ、よろしくおねがいします。", "romaji": "Kochira koso, yoroshiku onegaishimasu.", "english": "Likewise, pleased to meet you." }
+      ],
+      "notes": "よろしくお願いします is used when meeting someone for the first time."
+    }
+  ]
+}

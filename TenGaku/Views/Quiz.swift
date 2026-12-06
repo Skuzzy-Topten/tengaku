@@ -2,6 +2,12 @@ import SwiftUI
 
 struct QuizView: View {
     let makeQuestions: () -> [QuizQuestion]
+    /// Set for a test: share of first-try answers needed to pass, shown on the results screen.
+    var passMark: Double? = nil
+    /// Message shown when a test is passed.
+    var passMessage = "Passed"
+    /// Called with (score, question count) when a first run finishes (not on retries).
+    var onFinish: ((Int, Int) -> Void)? = nil
 
     @EnvironmentObject private var learned: LearnedStore
     @EnvironmentObject private var reviews: ReviewStore
@@ -17,6 +23,16 @@ struct QuizView: View {
     @State private var missed: [QuizQuestion] = []
     /// True while retrying mistakes, which don't count toward reviews again.
     @State private var isRetry = false
+    /// Bumped on each wrong answer to shake the chosen option.
+    @State private var wrongShakes: CGFloat = 0
+    @State private var confettiBurst = 0
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    /// New questions slide in from the right; answered ones slide out to the left.
+    private let questionTransition: AnyTransition = .asymmetric(
+        insertion: .move(edge: .trailing).combined(with: .opacity),
+        removal: .move(edge: .leading).combined(with: .opacity)
+    )
 
     private var current: QuizQuestion? {
         questions.indices.contains(index) ? questions[index] : nil
@@ -33,9 +49,21 @@ struct QuizView: View {
                     .padding()
             } else if finished {
                 resultsView
+                    .transition(.scale(scale: 0.9).combined(with: .opacity))
             } else if let current {
                 questionView(current)
             }
+        }
+        .overlay {
+            if !reduceMotion {
+                ConfettiView(burst: confettiBurst)
+                    .ignoresSafeArea()
+                    .allowsHitTesting(false)
+            }
+        }
+        .sensoryFeedback(trigger: selected) { _, new in
+            guard let new, let current else { return nil }
+            return new == current.answer ? .success : .error
         }
         .navigationTitle("Study")
         .navigationBarTitleDisplayMode(.inline)
@@ -44,27 +72,31 @@ struct QuizView: View {
 
     private func questionView(_ question: QuizQuestion) -> some View {
         VStack(spacing: 20) {
-            ProgressView(value: Double(index + 1), total: Double(questions.count))
-                .tint(.primary)
+            GrowingProgressBar(fraction: Double(index + 1) / Double(questions.count))
 
             Text("Question \(index + 1) of \(questions.count)")
                 .font(.footnote)
                 .foregroundColor(.secondary)
                 .frame(maxWidth: .infinity, alignment: .leading)
+                .contentTransition(.numericText(value: Double(index)))
 
-            VStack(spacing: 10) {
-                if question.isListening && selected == nil {
-                    listeningPrompt(question)
-                } else {
-                    promptContent(question)
+            ZStack {
+                VStack(spacing: 10) {
+                    if question.isListening && selected == nil {
+                        listeningPrompt(question)
+                    } else {
+                        promptContent(question)
+                    }
                 }
+                .frame(maxWidth: .infinity)
+                .padding(.vertical, 24)
+                .overlay(
+                    RoundedRectangle(cornerRadius: 6)
+                        .stroke(Color.primary.opacity(0.2), lineWidth: 1)
+                )
+                .id(question.id)
+                .transition(questionTransition)
             }
-            .frame(maxWidth: .infinity)
-            .padding(.vertical, 24)
-            .overlay(
-                RoundedRectangle(cornerRadius: 6)
-                    .stroke(Color.primary.opacity(0.2), lineWidth: 1)
-            )
             .task(id: question.id) {
                 if question.isListening, let speakText = question.speakText {
                     Speaker.speak(speakText)
@@ -74,10 +106,15 @@ struct QuizView: View {
             if let strokes = writingStrokes(for: question) {
                 writingSection(question, strokes: strokes)
             } else {
-                VStack(spacing: 10) {
-                    ForEach(question.options, id: \.self) { option in
-                        optionButton(option, question: question)
+                // ZStack so the outgoing and incoming options overlap while sliding.
+                ZStack {
+                    VStack(spacing: 10) {
+                        ForEach(question.options, id: \.self) { option in
+                            optionButton(option, question: question)
+                        }
                     }
+                    .id(question.id)
+                    .transition(questionTransition)
                 }
             }
 
@@ -94,7 +131,8 @@ struct QuizView: View {
                         .padding(.vertical, 14)
                         .background(Color.primary, in: Capsule())
                 }
-                .buttonStyle(.plain)
+                .buttonStyle(.pressable)
+                .transition(.move(edge: .bottom).combined(with: .opacity))
             }
         }
         .padding()
@@ -243,16 +281,24 @@ struct QuizView: View {
                 if isAnswered && isCorrect {
                     Image(systemName: "checkmark.circle.fill")
                         .foregroundStyle(Color.green)
+                        .transition(
+                            .scale(scale: 0.2).animation(.bouncy(duration: 0.45, extraBounce: 0.3))
+                                .combined(with: .opacity)
+                        )
                 } else if isAnswered && isChosen {
                     Image(systemName: "xmark.circle.fill")
                         .foregroundStyle(Color.red)
+                        .transition(.scale.combined(with: .opacity))
                 }
             }
             .padding()
             .frame(maxWidth: .infinity, alignment: .leading)
             .background(background, in: RoundedRectangle(cornerRadius: 6))
+            // The row is full width, so it only nudges; the checkmark carries the big bounce.
+            .popOnChange(isAnswered && isCorrect, haptics: false, strength: 0.1)
+            .modifier(ShakeEffect(shakes: isChosen && !isCorrect ? wrongShakes : 0))
         }
-        .buttonStyle(.plain)
+        .buttonStyle(.pressable)
         .disabled(isAnswered)
     }
 
@@ -263,14 +309,34 @@ struct QuizView: View {
             Image(systemName: "checkmark.seal.fill")
                 .font(.system(size: 56))
                 .foregroundStyle(Color.primary)
+                .symbolEffect(.bounce, options: .repeat(.periodic(2, delay: 0.3)), isActive: !reduceMotion)
 
-            Text("\(score) / \(questions.count)")
-                .font(.system(size: 44, weight: .bold))
-                .foregroundColor(.primary)
+            HStack(alignment: .firstTextBaseline, spacing: 0) {
+                CountUpText(value: score, font: .system(size: 44, weight: .bold), delay: 0.3)
+                Text(" / \(questions.count)")
+                    .font(.system(size: 44, weight: .bold))
+            }
+            .foregroundColor(.primary)
 
             Text(isRetry ? "fixed" : "correct")
                 .font(.subheadline)
                 .foregroundColor(.secondary)
+
+            if let passMark, !isRetry {
+                let needed = Int((passMark * Double(questions.count)).rounded(.up))
+                let passed = score >= needed
+                HStack(spacing: 6) {
+                    Image(systemName: passed ? "lock.open.fill" : "lock.fill")
+                        .symbolEffect(.bounce, value: passed)
+                    Text(passed ? passMessage : "Get \(needed) of \(questions.count) to pass. Try again!")
+                }
+                .font(.subheadline.weight(.medium))
+                .foregroundColor(passed ? .primary : .secondary)
+                .padding(.horizontal, 14)
+                .padding(.vertical, 8)
+                .overlay(Capsule().stroke(Color.primary.opacity(0.2), lineWidth: 1))
+                .riseIn(delay: 0.6)
+            }
 
             Spacer()
 
@@ -287,6 +353,7 @@ struct QuizView: View {
                             .background(Color.primary, in: Capsule())
                     }
                     .buttonStyle(.plain)
+                    .tapSound(.press)
                 }
 
                 Button {
@@ -301,6 +368,7 @@ struct QuizView: View {
                         .overlay(Capsule().stroke(Color.primary.opacity(missed.isEmpty ? 0 : 0.3), lineWidth: 1))
                 }
                 .buttonStyle(.plain)
+                .tapSound(.press)
 
                 Button {
                     dismiss()
@@ -363,12 +431,17 @@ struct QuizView: View {
 
     private func answer(_ option: String, question: QuizQuestion) {
         guard selected == nil else { return }
-        selected = option
         let correct = option == question.answer
+        withAnimation(.snappy(duration: 0.3)) {
+            selected = option
+        }
         if correct {
             score += 1
+            SoundEffects.play(.correct)
         } else {
             missed.append(question)
+            SoundEffects.play(.wrong)
+            withAnimation(.linear(duration: 0.4)) { wrongShakes += 1 }
         }
         guard question.tracksProgress else { return }
         if correct {
@@ -378,12 +451,24 @@ struct QuizView: View {
     }
 
     private func advance() {
-        if index + 1 == questions.count {
-            finished = true
-        } else {
-            index += 1
-            selected = nil
-            writing = WritingProgress()
+        wrongShakes = 0
+        withAnimation(.snappy(duration: 0.4)) {
+            if index + 1 == questions.count {
+                finished = true
+            } else {
+                index += 1
+                SoundEffects.play(.swish)
+                selected = nil
+                writing = WritingProgress()
+            }
+        }
+        // A perfect first run earns confetti.
+        if finished && !isRetry && score == questions.count {
+            SoundEffects.play(.celebrate)
+            if !reduceMotion { confettiBurst += 1 }
+        }
+        if finished && !isRetry {
+            onFinish?(score, questions.count)
         }
     }
 }

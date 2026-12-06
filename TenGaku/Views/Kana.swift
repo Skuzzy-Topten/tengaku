@@ -18,6 +18,7 @@ struct KanaView: View {
                     }
                 }
                 .pickerStyle(.segmented)
+                .selectSound(on: script)
 
                 Picker("Section", selection: $section) {
                     ForEach(KanaData.Section.allCases) { section in
@@ -25,6 +26,7 @@ struct KanaView: View {
                     }
                 }
                 .pickerStyle(.segmented)
+                .selectSound(on: section)
 
                 NavigationLink {
                     QuizView { QuizBuilder.makeKanaQuiz(from: KanaData.characters(script, section)) }
@@ -43,7 +45,8 @@ struct KanaView: View {
                     .padding(.vertical, 12)
                     .background(Color.primary, in: Capsule())
                 }
-                .buttonStyle(.plain)
+                .buttonStyle(.pressable)
+                .tapSound(.press)
 
                 HStack {
                     Text("Tap a character for sound and strokes")
@@ -51,6 +54,7 @@ struct KanaView: View {
                         .foregroundColor(.secondary)
                     Spacer()
                     Toggle("Romaji", isOn: $showRomaji)
+                        .toggleSound(showRomaji)
                         .font(.footnote)
                         .fixedSize()
                         .tint(.primary)
@@ -103,7 +107,7 @@ struct KanaView: View {
             )
             .contentShape(Rectangle())
         }
-        .buttonStyle(.plain)
+        .buttonStyle(.pressable)
     }
 }
 

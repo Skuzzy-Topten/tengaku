@@ -1,0 +1,525 @@
+{
+  "level": "N5",
+  "type": "conversation",
+  "description": "Everyday N5 conversations",
+  "count": 5,
+  "conversations": [
+    {
+      "id": "n5-001",
+      "title": "Introducing yourself",
+      "title_japanese": "自己紹介",
+      "situation": "Greetings",
+      "lines": [
+        {
+          "speaker": "田中",
+          "kanji": "はじめまして。田中です。",
+          "hiragana": "はじめまして。たなかです。",
+          "romaji": "Hajimemashite. Tanaka desu.",
+          "english": "Nice to meet you. I'm Tanaka."
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "はじめまして。マリアです。よろしくお願いします。",
+          "hiragana": "はじめまして。まりあです。よろしくおねがいします。",
+          "romaji": "Hajimemashite. Maria desu. Yoroshiku onegaishimasu.",
+          "english": "Nice to meet you. I'm Maria. Pleased to meet you."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "マリアさんはどこから来ましたか。",
+          "hiragana": "まりあさんはどこからきましたか。",
+          "romaji": "Maria-san wa doko kara kimashita ka.",
+          "english": "Where are you from, Maria?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "スペインから来ました。",
+          "hiragana": "すぺいんからきました。",
+          "romaji": "Supein kara kimashita.",
+          "english": "I'm from Spain."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "そうですか。こちらこそ、よろしくお願いします。",
+          "hiragana": "そうですか。こちらこそ、よろしくおねがいします。",
+          "romaji": "Sō desu ka. Kochira koso, yoroshiku onegaishimasu.",
+          "english": "I see. Pleased to meet you too."
+        }
+      ],
+      "notes": "よろしくお願いします is said when meeting someone for the first time. こちらこそ means \"likewise\"."
+    },
+    {
+      "id": "n5-002",
+      "title": "Ordering at a café",
+      "title_japanese": "カフェで注文",
+      "situation": "Restaurant",
+      "lines": [
+        {
+          "speaker": "店員",
+          "kanji": "いらっしゃいませ。ご注文は？",
+          "hiragana": "いらっしゃいませ。ごちゅうもんは？",
+          "romaji": "Irasshaimase. Go-chūmon wa?",
+          "english": "Welcome. What would you like to order?"
+        },
+        {
+          "speaker": "客",
+          "kanji": "コーヒーを一つください。",
+          "hiragana": "こーひーをひとつください。",
+          "romaji": "Kōhī o hitotsu kudasai.",
+          "english": "One coffee, please."
+        },
+        {
+          "speaker": "店員",
+          "kanji": "ホットですか、アイスですか。",
+          "hiragana": "ほっとですか、あいすですか。",
+          "romaji": "Hotto desu ka, aisu desu ka.",
+          "english": "Hot or iced?"
+        },
+        {
+          "speaker": "客",
+          "kanji": "ホットでお願いします。",
+          "hiragana": "ほっとでおねがいします。",
+          "romaji": "Hotto de onegaishimasu.",
+          "english": "Hot, please."
+        },
+        {
+          "speaker": "店員",
+          "kanji": "三百五十円です。",
+          "hiragana": "さんびゃくごじゅうえんです。",
+          "romaji": "Sanbyaku gojū en desu.",
+          "english": "That's 350 yen."
+        },
+        {
+          "speaker": "客",
+          "kanji": "はい、どうぞ。",
+          "hiragana": "はい、どうぞ。",
+          "romaji": "Hai, dōzo.",
+          "english": "Here you go."
+        },
+        {
+          "speaker": "店員",
+          "kanji": "ありがとうございました。",
+          "hiragana": "ありがとうございました。",
+          "romaji": "Arigatō gozaimashita.",
+          "english": "Thank you very much."
+        }
+      ],
+      "notes": "Use ～をください to ask for something. ～でお願いします politely picks one of the options you were offered."
+    },
+    {
+      "id": "n5-003",
+      "title": "Asking the way to the station",
+      "title_japanese": "駅への道",
+      "situation": "Directions",
+      "lines": [
+        {
+          "speaker": "アン",
+          "kanji": "すみません、駅はどこですか。",
+          "hiragana": "すみません、えきはどこですか。",
+          "romaji": "Sumimasen, eki wa doko desu ka.",
+          "english": "Excuse me, where is the station?"
+        },
+        {
+          "speaker": "山田",
+          "kanji": "駅ですか。あの銀行の前です。",
+          "hiragana": "えきですか。あのぎんこうのまえです。",
+          "romaji": "Eki desu ka. Ano ginkō no mae desu.",
+          "english": "The station? It's in front of that bank."
+        },
+        {
+          "speaker": "アン",
+          "kanji": "ここから遠いですか。",
+          "hiragana": "ここからとおいですか。",
+          "romaji": "Koko kara tōi desu ka.",
+          "english": "Is it far from here?"
+        },
+        {
+          "speaker": "山田",
+          "kanji": "いいえ、歩いて五分ぐらいです。",
+          "hiragana": "いいえ、あるいてごふんぐらいです。",
+          "romaji": "Iie, aruite go-fun gurai desu.",
+          "english": "No, it's about five minutes on foot."
+        },
+        {
+          "speaker": "アン",
+          "kanji": "ありがとうございます。",
+          "hiragana": "ありがとうございます。",
+          "romaji": "Arigatō gozaimasu.",
+          "english": "Thank you."
+        },
+        {
+          "speaker": "山田",
+          "kanji": "どういたしまして。",
+          "hiragana": "どういたしまして。",
+          "romaji": "Dō itashimashite.",
+          "english": "You're welcome."
+        }
+      ],
+      "notes": "すみません works for both \"excuse me\" and \"sorry\". ぐらい after a number means \"about\"."
+    },
+    {
+      "id": "n5-004",
+      "title": "Talking About Your Weekend",
+      "title_japanese": "週末について話す",
+      "situation": "Daily Conversation",
+      "lines": [
+        {
+          "speaker": "田中",
+          "kanji": "週末、何をしましたか。",
+          "hiragana": "しゅうまつ、なにをしましたか。",
+          "romaji": "Shūmatsu, nani o shimashita ka.",
+          "english": "What did you do on the weekend?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "友達と公園へ行きました。",
+          "hiragana": "ともだちとこうえんへいきました。",
+          "romaji": "Tomodachi to kōen e ikimashita.",
+          "english": "I went to the park with my friend."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "公園で何をしましたか。",
+          "hiragana": "こうえんでなにをしましたか。",
+          "romaji": "Kōen de nani o shimashita ka.",
+          "english": "What did you do at the park?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "写真をたくさん撮りました。",
+          "hiragana": "しゃしんをたくさんとりました。",
+          "romaji": "Shashin o takusan torimashita.",
+          "english": "I took a lot of pictures."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "いいですね。楽しかったですか。",
+          "hiragana": "いいですね。たのしかったですか。",
+          "romaji": "Ii desu ne. Tanoshikatta desu ka.",
+          "english": "That sounds nice. Was it fun?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "はい、とても楽しかったです。",
+          "hiragana": "はい、とてもたのしかったです。",
+          "romaji": "Hai, totemo tanoshikatta desu.",
+          "english": "Yes, it was very fun."
+        }
+      ],
+      "notes": "週末 means weekend. 何をしましたか asks what someone did. ～ました is the polite past form of a verb."
+    },
+    {
+      "id": "n5-005",
+      "title": "Shopping at a Convenience Store",
+      "title_japanese": "コンビニで買い物する",
+      "situation": "Shopping",
+      "lines": [
+        {
+          "speaker": "店員",
+          "kanji": "いらっしゃいませ。",
+          "hiragana": "いらっしゃいませ。",
+          "romaji": "Irasshaimase.",
+          "english": "Welcome."
+        },
+        {
+          "speaker": "客",
+          "kanji": "おにぎりを二つください。",
+          "hiragana": "おにぎりをふたつください。",
+          "romaji": "Onigiri o futatsu kudasai.",
+          "english": "Two rice balls, please."
+        },
+        {
+          "speaker": "店員",
+          "kanji": "ほかに何かいりますか。",
+          "hiragana": "ほかになにかいりますか。",
+          "romaji": "Hoka ni nanika irimasu ka.",
+          "english": "Would you like anything else?"
+        },
+        {
+          "speaker": "客",
+          "kanji": "いいえ、これだけです。",
+          "hiragana": "いいえ、これだけです。",
+          "romaji": "Iie, kore dake desu.",
+          "english": "No, that's all."
+        },
+        {
+          "speaker": "店員",
+          "kanji": "全部で三百円です。",
+          "hiragana": "ぜんぶでさんびゃくえんです。",
+          "romaji": "Zenbu de sanbyaku en desu.",
+          "english": "That's 300 yen in total."
+        },
+        {
+          "speaker": "客",
+          "kanji": "はい、どうぞ。",
+          "hiragana": "はい、どうぞ。",
+          "romaji": "Hai, dōzo.",
+          "english": "Here you go."
+        },
+        {
+          "speaker": "店員",
+          "kanji": "ありがとうございました。",
+          "hiragana": "ありがとうございました。",
+          "romaji": "Arigatō gozaimashita.",
+          "english": "Thank you very much."
+        }
+      ],
+      "notes": "～をください is used to request something. 二つ（ふたつ）means two things. これだけです means that's all."
+    },
+    {
+      "id": "n5-006",
+      "title": "Talking About Your Favorite Food",
+      "title_japanese": "好きな食べ物について話す",
+      "situation": "Daily Conversation",
+      "lines": [
+        {
+          "speaker": "田中",
+          "kanji": "好きな食べ物は何ですか。",
+          "hiragana": "すきなたべものはなんですか。",
+          "romaji": "Suki na tabemono wa nan desu ka.",
+          "english": "What is your favorite food?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "ラーメンが好きです。",
+          "hiragana": "らーめんがすきです。",
+          "romaji": "Rāmen ga suki desu.",
+          "english": "I like ramen."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "よく食べますか。",
+          "hiragana": "よくたべますか。",
+          "romaji": "Yoku tabemasu ka.",
+          "english": "Do you eat it often?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "はい、週に二回食べます。",
+          "hiragana": "はい、しゅうににかいたべます。",
+          "romaji": "Hai, shū ni nikai tabemasu.",
+          "english": "Yes, I eat it twice a week."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "どこのラーメンが好きですか。",
+          "hiragana": "どこのらーめんがすきですか。",
+          "romaji": "Doko no rāmen ga suki desu ka.",
+          "english": "Which ramen do you like?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "駅の近くのラーメンが好きです。",
+          "hiragana": "えきのちかくのらーめんがすきです。",
+          "romaji": "Eki no chikaku no rāmen ga suki desu.",
+          "english": "I like the ramen near the station."
+        }
+      ],
+      "notes": "好きです means to like something. よく means often. 週に二回 means twice a week."
+    },
+    {
+      "id": "n5-007",
+      "title": "Asking About Train Times",
+      "title_japanese": "電車の時間を聞く",
+      "situation": "Travel",
+      "lines": [
+        {
+          "speaker": "アン",
+          "kanji": "すみません、京都へ行きたいです。",
+          "hiragana": "すみません、きょうとへいきたいです。",
+          "romaji": "Sumimasen, Kyōto e ikitai desu.",
+          "english": "Excuse me, I want to go to Kyoto."
+        },
+        {
+          "speaker": "駅員",
+          "kanji": "電車は十時に出ます。",
+          "hiragana": "でんしゃはじゅうじにでます。",
+          "romaji": "Densha wa jūji ni demasu.",
+          "english": "The train leaves at ten o'clock."
+        },
+        {
+          "speaker": "アン",
+          "kanji": "何番線ですか。",
+          "hiragana": "なんばんせんですか。",
+          "romaji": "Nan-bansen desu ka.",
+          "english": "Which platform is it?"
+        },
+        {
+          "speaker": "駅員",
+          "kanji": "二番線です。",
+          "hiragana": "にばんせんです。",
+          "romaji": "Ni-bansen desu.",
+          "english": "It's platform two."
+        },
+        {
+          "speaker": "アン",
+          "kanji": "ありがとうございます。",
+          "hiragana": "ありがとうございます。",
+          "romaji": "Arigatō gozaimasu.",
+          "english": "Thank you very much."
+        },
+        {
+          "speaker": "駅員",
+          "kanji": "どういたしまして。",
+          "hiragana": "どういたしまして。",
+          "romaji": "Dō itashimashite.",
+          "english": "You're welcome."
+        }
+      ],
+      "notes": "～たいです expresses wanting to do something. ～に indicates a specific time. 何番線 asks which train platform."
+    },
+    {
+      "id": "n5-008",
+      "title": "Talking About the Weather",
+      "title_japanese": "天気について話す",
+      "situation": "Daily Conversation",
+      "lines": [
+        {
+          "speaker": "田中",
+          "kanji": "今日は暑いですね。",
+          "hiragana": "きょうはあついですね。",
+          "romaji": "Kyō wa atsui desu ne.",
+          "english": "It's hot today, isn't it?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "そうですね。とても暑いです。",
+          "hiragana": "そうですね。とてもあついです。",
+          "romaji": "Sō desu ne. Totemo atsui desu.",
+          "english": "Yes, it is. It's very hot."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "明日は雨ですか。",
+          "hiragana": "あしたはあめですか。",
+          "romaji": "Ashita wa ame desu ka.",
+          "english": "Will it rain tomorrow?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "はい、雨が降ります。",
+          "hiragana": "はい、あめがふります。",
+          "romaji": "Hai, ame ga furimasu.",
+          "english": "Yes, it will rain."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "傘を持っていますか。",
+          "hiragana": "かさをもっていますか。",
+          "romaji": "Kasa o motte imasu ka.",
+          "english": "Do you have an umbrella?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "はい、持っています。",
+          "hiragana": "はい、もっています。",
+          "romaji": "Hai, motte imasu.",
+          "english": "Yes, I do."
+        }
+      ],
+      "notes": "暑い means hot (weather). 雨が降ります means it rains. 明日 means tomorrow. ～ています can describe having something or an ongoing state."
+    },
+    {
+      "id": "n5-009",
+      "title": "Making Plans to Watch a Movie",
+      "title_japanese": "映画を見る約束",
+      "situation": "Making Plans",
+      "lines": [
+        {
+          "speaker": "田中",
+          "kanji": "土曜日、何をしますか。",
+          "hiragana": "どようび、なにをしますか。",
+          "romaji": "Doyōbi, nani o shimasu ka.",
+          "english": "What are you doing on Saturday?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "まだ何も決めていません。",
+          "hiragana": "まだなにもきめていません。",
+          "romaji": "Mada nani mo kimete imasen.",
+          "english": "I haven't decided anything yet."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "一緒に映画を見ませんか。",
+          "hiragana": "いっしょにえいがをみませんか。",
+          "romaji": "Issho ni eiga o mimasen ka.",
+          "english": "Would you like to watch a movie together?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "いいですね。何時に会いますか。",
+          "hiragana": "いいですね。なんじにあいますか。",
+          "romaji": "Ii desu ne. Nanji ni aimasu ka.",
+          "english": "That sounds great. What time shall we meet?"
+        },
+        {
+          "speaker": "田中",
+          "kanji": "午後二時はどうですか。",
+          "hiragana": "ごごにじはどうですか。",
+          "romaji": "Gogo niji wa dō desu ka.",
+          "english": "How about two in the afternoon?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "はい、大丈夫です。",
+          "hiragana": "はい、だいじょうぶです。",
+          "romaji": "Hai, daijōbu desu.",
+          "english": "Yes, that works for me."
+        }
+      ],
+      "notes": "～ませんか is used to invite someone to do something. 一緒に means together. ～はどうですか is used to suggest an idea or time."
+    },
+    {
+      "id": "n5-010",
+      "title": "Talking About Your Daily Routine",
+      "title_japanese": "毎日の生活について話す",
+      "situation": "Daily Conversation",
+      "lines": [
+        {
+          "speaker": "田中",
+          "kanji": "毎朝、何時に起きますか。",
+          "hiragana": "まいあさ、なんじにおきますか。",
+          "romaji": "Maiasa, nanji ni okimasu ka.",
+          "english": "What time do you wake up every morning?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "毎朝六時に起きます。",
+          "hiragana": "まいあさろくじにおきます。",
+          "romaji": "Maiasa rokuji ni okimasu.",
+          "english": "I wake up at six every morning."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "朝ご飯は家で食べますか。",
+          "hiragana": "あさごはんはいえでたべますか。",
+          "romaji": "Asagohan wa ie de tabemasu ka.",
+          "english": "Do you eat breakfast at home?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "はい、パンと卵を食べます。",
+          "hiragana": "はい、ぱんとたまごをたべます。",
+          "romaji": "Hai, pan to tamago o tabemasu.",
+          "english": "Yes, I eat bread and eggs."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "何時に学校へ行きますか。",
+          "hiragana": "なんじにがっこうへいきますか。",
+          "romaji": "Nanji ni gakkō e ikimasu ka.",
+          "english": "What time do you go to school?"
+        },
+        {
+          "speaker": "マリア",
+          "kanji": "七時半に家を出ます。",
+          "hiragana": "しちじはんにいえをでます。",
+          "romaji": "Shichiji han ni ie o demasu.",
+          "english": "I leave home at half past seven."
+        }
+      ],
+      "notes": "毎朝 means every morning. ～時に indicates the time when something happens. 半 means half past the hour. 家を出ます means to leave home."
+    }
+  ]
+}

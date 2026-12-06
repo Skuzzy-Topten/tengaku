@@ -12,6 +12,8 @@ struct HomeView: View {
     @AppStorage("goalGrammar") private var goalGrammar: Int = 3
     @AppStorage("goalKanji") private var goalKanji: Int = 5
     @AppStorage("selectedLevel") private var vocabLevel: VocabularyView.Level = .n5
+    @State private var showingSettings = false
+    @AppStorage("selectedAppearance") private var selectedAppearance: SettingsView.AppearanceMode = .system
 
     @State private var wordOfDay: VocabularyItem?
 
@@ -55,7 +57,8 @@ struct HomeView: View {
                             statsRow
                         }
                     }
-                    .buttonStyle(.plain)
+                    .buttonStyle(.pressable)
+                    .tapSound(.press)
 
                     NavigationLink {
                         KanaView()
@@ -89,7 +92,8 @@ struct HomeView: View {
                         )
                         .contentShape(Rectangle())
                     }
-                    .buttonStyle(.plain)
+                    .buttonStyle(.pressable)
+                    .tapSound(.press)
 
                     if let wordOfDay {
                         Text("Word of the day")
@@ -101,7 +105,8 @@ struct HomeView: View {
                         } label: {
                             VocabularyCard(item: wordOfDay, level: vocabLevel.rawValue)
                         }
-                        .buttonStyle(.plain)
+                        .buttonStyle(.pressable)
+                        .tapSound(.press)
                     }
                 }
                 .padding()
@@ -118,6 +123,20 @@ struct HomeView: View {
                     }
                     .accessibilityLabel("Search all levels")
                 }
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button {
+                        showingSettings = true
+                        SoundEffects.play(.press)
+                    } label: {
+                        Image(systemName: "gearshape")
+                    }
+                    .accessibilityLabel("Settings")
+                }
+            }
+            .sheet(isPresented: $showingSettings) {
+                SettingsView()
+                    .presentationDragIndicator(.visible)
+                    .preferredColorScheme(selectedAppearance.colorScheme)
             }
         }
         .task(id: vocabLevel) {
@@ -160,7 +179,8 @@ struct HomeView: View {
             .padding(.vertical, 14)
             .background(Color.primary, in: Capsule())
         }
-        .buttonStyle(.plain)
+        .buttonStyle(.pressable)
+        .tapSound(.press)
     }
 
     // MARK: - Today's session
@@ -241,7 +261,8 @@ struct HomeView: View {
                     .stroke(Color.primary.opacity(0.3), lineWidth: 1)
             )
         }
-        .buttonStyle(.plain)
+        .buttonStyle(.pressable)
+        .tapSound(.press)
     }
 
     private var streakCard: some View {
@@ -250,10 +271,11 @@ struct HomeView: View {
                 Image(systemName: "flame.fill")
                     .font(.title2)
                     .foregroundStyle(learned.currentStreak > 0 ? Color.orange : Color.secondary)
+                    .symbolEffect(.breathe.pulse, options: .repeat(.continuous), isActive: learned.currentStreak > 0 && !todayDone)
+                    .symbolEffect(.bounce.up, value: learned.currentStreak)
 
                 VStack(alignment: .leading, spacing: 2) {
-                    Text("\(learned.currentStreak)")
-                        .font(.title.weight(.bold))
+                    CountUpText(value: learned.currentStreak, font: .title.weight(.bold))
                         .foregroundColor(.primary)
 
                     Text("day streak")
@@ -267,11 +289,14 @@ struct HomeView: View {
             HStack(spacing: 6) {
                 Image(systemName: todayDone ? "checkmark.circle.fill" : "circle")
                     .foregroundStyle(todayDone ? Color.green : Color.secondary)
+                    .contentTransition(.symbolEffect(.replace))
 
                 Text(todayDone ? "Done today" : "Study today")
                     .font(.footnote)
                     .foregroundColor(.secondary)
+                    .contentTransition(.opacity)
             }
+            .animation(.bouncy, value: todayDone)
         }
         .padding()
         .overlay(
@@ -313,13 +338,12 @@ struct HomeView: View {
                 Text("\(progress) / \(max(target, 0))")
                     .font(.caption)
                     .foregroundColor(.secondary)
+                    .monospacedDigit()
+                    .contentTransition(.numericText(value: Double(progress)))
+                    .animation(.snappy, value: progress)
             }
 
-            ProgressView(
-                value: Double(min(progress, max(target, 1))),
-                total: Double(max(target, 1))
-            )
-            .tint(.primary)
+            GrowingProgressBar(fraction: Double(min(progress, max(target, 1))) / Double(max(target, 1)))
         }
     }
 
@@ -333,8 +357,7 @@ struct HomeView: View {
 
     private func statTile(title: String, value: Int) -> some View {
         VStack(spacing: 4) {
-            Text("\(value)")
-                .font(.title2.weight(.bold))
+            CountUpText(value: value)
                 .foregroundColor(.primary)
 
             Text(title)

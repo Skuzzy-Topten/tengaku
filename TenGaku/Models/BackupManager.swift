@@ -27,12 +27,16 @@ enum BackupManager {
     /// @AppStorage settings, grouped by value type.
     private static let stringKeys = [
         "selectedAppearance", "selectedLevel", "selectedDifficulty",
-        "selectedKanjiLevel", "selectedGrammarLevel", "selectedKanaScript", "goalPeriod"
+        "selectedKanjiLevel", "selectedGrammarLevel", "selectedKanaScript", "goalPeriod",
+        "selectedConversationLevel", ConversationUnlocks.testedLevelsKey
     ]
     private static let intKeys = [
         "goalVocabulary", "goalGrammar", "goalKanji", "reminderHour", "reminderMinute"
     ]
-    private static let boolKeys = ["reminderEnabled", "hasOnboarded", "showFurigana"]
+    private static let boolKeys = [
+        "reminderEnabled", "hasOnboarded", "showFurigana", SoundEffects.enabledKey,
+        "conversationShowReading", "conversationShowTranslation",
+    ]
 
     static func makeSnapshot() -> BackupSnapshot {
         var snapshot = BackupSnapshot()

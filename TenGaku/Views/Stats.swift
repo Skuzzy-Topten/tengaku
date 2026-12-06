@@ -6,6 +6,9 @@ struct StatsView: View {
     @EnvironmentObject private var reviews: ReviewStore
 
     @State private var levels: [LevelMastery] = []
+    @State private var chartShown = false
+
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     private let levelOrder = ["N5", "N4", "N3", "N2", "N1"]
 
@@ -15,6 +18,7 @@ struct StatsView: View {
                 overviewGrid
                 masterySection
                 reviewSection
+                    .riseIn(delay: 0.45)
             }
             .padding()
             .padding(.bottom, 90)
@@ -34,18 +38,28 @@ struct StatsView: View {
 
     private var overviewGrid: some View {
         LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 12) {
-            overviewTile(value: "\(learned.currentStreak)", label: "Day streak", accent: learned.currentStreak > 0 ? .orange : .secondary)
-            overviewTile(value: "\(learned.longestStreak)", label: "Best streak", accent: .secondary)
-            overviewTile(value: "\(learned.totalLearned)", label: "Items learned", accent: .primary)
-            overviewTile(value: "\(reviews.dueCount)", label: "Reviews due", accent: reviews.dueCount > 0 ? .primary : .secondary)
+            overviewTile(value: learned.currentStreak, label: "Day streak", accent: learned.currentStreak > 0 ? .orange : .secondary, icon: learned.currentStreak > 0 ? "flame.fill" : nil)
+                .riseIn(delay: 0)
+            overviewTile(value: learned.longestStreak, label: "Best streak", accent: .secondary)
+                .riseIn(delay: 0.05)
+            overviewTile(value: learned.totalLearned, label: "Items learned", accent: .primary)
+                .riseIn(delay: 0.1)
+            overviewTile(value: reviews.dueCount, label: "Reviews due", accent: reviews.dueCount > 0 ? .primary : .secondary)
+                .riseIn(delay: 0.15)
         }
     }
 
-    private func overviewTile(value: String, label: String, accent: Color) -> some View {
+    private func overviewTile(value: Int, label: String, accent: Color, icon: String? = nil) -> some View {
         VStack(spacing: 4) {
-            Text(value)
-                .font(.title.weight(.bold))
-                .foregroundStyle(accent)
+            HStack(spacing: 6) {
+                if let icon {
+                    Image(systemName: icon)
+                        .font(.title3)
+                        .symbolEffect(.bounce.up, options: .nonRepeating, value: levels.count)
+                }
+                CountUpText(value: value, font: .title.weight(.bold), delay: 0.15)
+            }
+            .foregroundStyle(accent)
             Text(label)
                 .font(.caption)
                 .foregroundColor(.secondary)
@@ -68,14 +82,19 @@ struct StatsView: View {
                     .foregroundColor(.primary)
                 Spacer()
                 if totalItems > 0 {
-                    Text("\(Int((Double(totalLearned) / Double(totalItems)) * 100))% overall")
-                        .font(.caption)
-                        .foregroundColor(.secondary)
+                    HStack(spacing: 0) {
+                        CountUpText(value: Int((Double(totalLearned) / Double(totalItems)) * 100), font: .caption, delay: 0.2)
+                        Text("% overall")
+                            .font(.caption)
+                    }
+                    .foregroundColor(.secondary)
                 }
             }
+            .riseIn(delay: 0.2)
 
-            ForEach(levels) { level in
+            ForEach(Array(levels.enumerated()), id: \.element.id) { index, level in
                 masteryCard(level)
+                    .riseIn(delay: 0.25 + 0.06 * Double(index))
             }
         }
     }
@@ -87,9 +106,12 @@ struct StatsView: View {
                     .font(.subheadline.weight(.semibold))
                     .foregroundColor(.primary)
                 Spacer()
-                Text("\(m.learned) / \(m.total)")
-                    .font(.caption)
-                    .foregroundColor(.secondary)
+                HStack(spacing: 0) {
+                    CountUpText(value: m.learned, font: .caption, delay: 0.3)
+                    Text(" / \(m.total)")
+                        .font(.caption)
+                }
+                .foregroundColor(.secondary)
             }
 
             masteryBar(title: "Vocabulary", learned: m.vocabLearned, total: m.vocabTotal)
@@ -114,11 +136,7 @@ struct StatsView: View {
                     .font(.caption2)
                     .foregroundColor(.secondary)
             }
-            ProgressView(
-                value: Double(min(learned, max(total, 1))),
-                total: Double(max(total, 1))
-            )
-            .tint(.primary)
+            GrowingProgressBar(fraction: Double(min(learned, max(total, 1))) / Double(max(total, 1)))
         }
     }
 
@@ -157,8 +175,7 @@ struct StatsView: View {
                 HStack(spacing: 8) {
                     ForEach(Array(boxCounts.enumerated()), id: \.offset) { index, count in
                         VStack(spacing: 4) {
-                            Text("\(count)")
-                                .font(.subheadline.weight(.semibold))
+                            CountUpText(value: count, font: .subheadline.weight(.semibold), delay: 0.5)
                                 .foregroundColor(.primary)
                             Text(boxLabel(index))
                                 .font(.caption2)
@@ -225,19 +242,30 @@ struct StatsView: View {
                         Text("\(entry.count)")
                             .font(.caption2.weight(.semibold))
                             .foregroundColor(entry.count > 0 ? .primary : .secondary)
+                            .opacity(chartShown ? 1 : 0)
 
+                        // Bars grow up from the baseline one after another.
                         RoundedRectangle(cornerRadius: 3)
                             .fill(Color.primary.opacity(index == 0 ? 1 : 0.35))
-                            .frame(height: max(CGFloat(entry.count) / CGFloat(peak) * 60, 3))
+                            .frame(height: chartShown ? max(CGFloat(entry.count) / CGFloat(peak) * 60, 3) : 3)
 
                         Text(dayLabel(entry.day, index: index))
                             .font(.caption2)
                             .foregroundColor(.secondary)
                     }
                     .frame(maxWidth: .infinity)
+                    .animation(.spring(duration: 0.6, bounce: 0.3).delay(0.5 + 0.05 * Double(index)), value: chartShown)
                 }
             }
             .frame(height: 100, alignment: .bottom)
+            .onAppear {
+                if reduceMotion {
+                    chartShown = true
+                } else {
+                    // Next run loop so the bars render short first, then grow.
+                    DispatchQueue.main.async { chartShown = true }
+                }
+            }
         }
     }
 

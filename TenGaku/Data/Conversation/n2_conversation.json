@@ -1,0 +1,448 @@
+{
+  "level": "N2",
+  "type": "conversation",
+  "description": "Everyday and practical Japanese conversations for N2 learners",
+  "count": 10,
+  "conversations": [
+    {
+      "id": "n2-001",
+      "title": "Discussing a Career Opportunity",
+      "title_japanese": "転職のチャンスについて話す",
+      "situation": "Career",
+      "lines": [
+        {
+          "speaker": "佐藤",
+          "kanji": "新しい会社から誘いを受けたんだけど、転職するべきか迷っているんだ。",
+          "hiragana": "あたらしいかいしゃからさそいをうけたんだけど、てんしょくするべきかまよっているんだ。",
+          "romaji": "Atarashii kaisha kara sasoi o uketa n da kedo, tenshoku suru beki ka mayotte iru n da.",
+          "english": "I received an offer from a new company, but I'm unsure whether I should change jobs."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "今の会社に不満があるわけではないんでしょう？",
+          "hiragana": "いまのかいしゃにふまんがあるわけではないんでしょう？",
+          "romaji": "Ima no kaisha ni fuman ga aru wake de wa nai n deshou?",
+          "english": "It's not that you're dissatisfied with your current company, right?"
+        },
+        {
+          "speaker": "佐藤",
+          "kanji": "そうなんだ。ただ、新しい仕事のほうが自分の能力を生かせそうでね。",
+          "hiragana": "そうなんだ。ただ、あたらしいしごとのほうがじぶんののうりょくをいかせそうでね。",
+          "romaji": "Sou nan da. Tada, atarashii shigoto no hou ga jibun no nouryoku o ikas esou de ne.",
+          "english": "That's right. It's just that I feel I could make better use of my abilities in the new job."
+        },
+        {
+          "speaker": "田中",
+          "kanji": "給料だけでなく、将来性についても考えたほうがいいよ。",
+          "hiragana": "きゅうりょうだけでなく、しょうらいせいについてもかんがえたほうがいいよ。",
+          "romaji": "Kyuuryou dake de naku, shouraisei ni tsuite mo kangaeta hou ga ii yo.",
+          "english": "You should consider not only the salary but also the future prospects."
+        },
+        {
+          "speaker": "佐藤",
+          "kanji": "確かに。目先の条件にとらわれず、長期的に考えてみるよ。",
+          "hiragana": "たしかに。めさきのじょうけんにとらわれず、ちょうきてきにかんがえてみるよ。",
+          "romaji": "Tashika ni. Mesaki no jouken ni torawarezu, choukiteki ni kangaete miru yo.",
+          "english": "You're right. I'll think long-term instead of being distracted by immediate conditions."
+        }
+      ],
+      "notes": "N2 grammar: ～わけではない (it is not that...), ～だけでなく (not only...), ～にとらわれず (without being restricted by...)."
+    },
+    {
+      "id": "n2-002",
+      "title": "Handling a Customer Complaint",
+      "title_japanese": "お客様からの苦情に対応する",
+      "situation": "Workplace",
+      "lines": [
+        {
+          "speaker": "店員",
+          "kanji": "このたびは商品に不具合があり、ご迷惑をおかけして申し訳ございません。",
+          "hiragana": "このたびはしょうひんにふぐあいがあり、ごめいわくをおかけしてもうしわけございません。",
+          "romaji": "Kono tabi wa shouhin ni fuguai ga ari, gomeiwaku o okake shite moushiwake gozaimasen.",
+          "english": "We sincerely apologize for the inconvenience caused by the defect in the product."
+        },
+        {
+          "speaker": "客",
+          "kanji": "購入したばかりなのに、電源が入らなくなってしまったんです。",
+          "hiragana": "こうにゅうしたばかりなのに、でんげんがはいらなくなってしまったんです。",
+          "romaji": "Kounyuu shita bakari na noni, dengen ga hairanaku natte shimatta n desu.",
+          "english": "I only just bought it, but it has stopped turning on."
+        },
+        {
+          "speaker": "店員",
+          "kanji": "状況を確認したうえで、交換または返金の手続きをさせていただきます。",
+          "hiragana": "じょうきょうをかくにんしたうえで、こうかんまたはへんきんのてつづきをさせていただきます。",
+          "romaji": "Joukyou o kakunin shita ue de, koukan mata wa henkin no tetsuzuki o sasete itadakimasu.",
+          "english": "After checking the situation, we will arrange either an exchange or a refund."
+        },
+        {
+          "speaker": "客",
+          "kanji": "できれば、同じ商品と交換していただきたいのですが。",
+          "hiragana": "できれば、おなじしょうひんとこうかんしていただきたいのですが。",
+          "romaji": "Dekireba, onaji shouhin to koukan shite itadakitai no desu ga.",
+          "english": "If possible, I would like to exchange it for the same product."
+        },
+        {
+          "speaker": "店員",
+          "kanji": "かしこまりました。交換品の在庫を確認いたしますので、少々お待ちください。",
+          "hiragana": "かしこまりました。こうかんひんのざいこをかくにんいたしますので、しょうしょうおまちください。",
+          "romaji": "Kashikomarimashita. Koukanhin no zaiko o kakunin itashimasu node, shoushou omachi kudasai.",
+          "english": "Certainly. I'll check the stock for a replacement, so please wait a moment."
+        }
+      ],
+      "notes": "N2 grammar: ～たばかり (have just done...), ～たうえで (after doing...), ～または (or). Includes formal customer-service expressions."
+    },
+    {
+      "id": "n2-003",
+      "title": "Discussing Remote Work",
+      "title_japanese": "在宅勤務について話し合う",
+      "situation": "Workplace",
+      "lines": [
+        {
+          "speaker": "山田",
+          "kanji": "最近、在宅勤務を導入する企業が増えているそうですね。",
+          "hiragana": "さいきん、ざいたくきんむをどうにゅうするきぎょうがふえているそうですね。",
+          "romaji": "Saikin, zaitaku kinmu o dounyuu suru kigyou ga fuete iru sou desu ne.",
+          "english": "I hear that more companies have been introducing remote work recently."
+        },
+        {
+          "speaker": "鈴木",
+          "kanji": "通勤時間が省ける反面、仕事と私生活の区別がつきにくくなることもあります。",
+          "hiragana": "つうきんじかんがはぶけるはんめん、しごととしせいかつのくべつがつきにくくなることもあります。",
+          "romaji": "Tsuukin jikan ga habukeru hanmen, shigoto to shiseikatsu no kubetsu ga tsuki nikuku naru koto mo arimasu.",
+          "english": "Although it saves commuting time, it can also become difficult to separate work from personal life."
+        },
+        {
+          "speaker": "山田",
+          "kanji": "確かに。自宅だと集中できないという人も少なくないでしょう。",
+          "hiragana": "たしかに。じたくだとしゅうちゅうできないというひともすくなくないでしょう。",
+          "romaji": "Tashika ni. Jitaku da to shuuchuu dekinai to iu hito mo sukunaku nai deshou.",
+          "english": "That's true. Quite a few people probably find it difficult to concentrate at home."
+        },
+        {
+          "speaker": "鈴木",
+          "kanji": "だからこそ、会社側が柔軟な働き方を支援する必要があると思います。",
+          "hiragana": "だからこそ、かいしゃがわがじゅうなんなはたらきかたをしえんするひつようがあるとおもいます。",
+          "romaji": "Dakara koso, kaishagawa ga juunan na hatarakikata o shien suru hitsuyou ga aru to omoimasu.",
+          "english": "That's exactly why I think companies need to support flexible working styles."
+        },
+        {
+          "speaker": "山田",
+          "kanji": "仕事の効率を高めるためにも、環境を整えることが大切ですね。",
+          "hiragana": "しごとのこうりつをたかめるためにも、かんきょうをととのえることがたいせつですね。",
+          "romaji": "Shigoto no kouritsu o takameru tame ni mo, kankyou o totonoeru koto ga taisetsu desu ne.",
+          "english": "It's important to create a suitable environment in order to improve work efficiency."
+        }
+      ],
+      "notes": "N2 grammar: ～反面 (on the other hand), ～こともある (sometimes...), ～だからこそ (precisely because...)."
+    },
+    {
+      "id": "n2-004",
+      "title": "Explaining a Delayed Project",
+      "title_japanese": "プロジェクトの遅れを説明する",
+      "situation": "Business meeting",
+      "lines": [
+        {
+          "speaker": "部長",
+          "kanji": "今回のプロジェクトが予定より遅れている理由を説明してください。",
+          "hiragana": "こんかいのぷろじぇくとがよていよりおくれているりゆうをせつめいしてください。",
+          "romaji": "Konkai no purojekuto ga yotei yori okurete iru riyuu o setsumei shite kudasai.",
+          "english": "Please explain why this project is behind schedule."
+        },
+        {
+          "speaker": "社員",
+          "kanji": "主な原因は、必要な資料が予定どおりに届かなかったことです。",
+          "hiragana": "おもなげんいんは、ひつようなしりょうがよていどおりにとどかなかったことです。",
+          "romaji": "Omona gen'in wa, hitsuyou na shiryou ga yotei doori ni todokanakatta koto desu.",
+          "english": "The main reason is that the necessary documents did not arrive as scheduled."
+        },
+        {
+          "speaker": "部長",
+          "kanji": "それについて、事前に取引先と確認しておくべきだったのではありませんか。",
+          "hiragana": "それについて、じぜんにとりひきさきとかくにんしておくべきだったのではありませんか。",
+          "romaji": "Sore ni tsuite, jizen ni torihikisaki to kakunin shite oku beki datta no de wa arimasen ka.",
+          "english": "Shouldn't you have confirmed that with the business partner in advance?"
+        },
+        {
+          "speaker": "社員",
+          "kanji": "おっしゃるとおりです。今後は同じ問題が起こらないよう、確認を徹底します。",
+          "hiragana": "おっしゃるとおりです。こんごはおなじもんだいがおこらないよう、かくにんをてっていします。",
+          "romaji": "Ossharu toori desu. Kongo wa onaji mondai ga okoranai you, kakunin o tettei shimasu.",
+          "english": "You're absolutely right. I'll make sure to check thoroughly so that the same problem doesn't happen again."
+        },
+        {
+          "speaker": "部長",
+          "kanji": "では、遅れを取り戻すための具体的な計画を提出してください。",
+          "hiragana": "では、おくれをとりもどすためのぐたいてきなけいかくをていしゅつしてください。",
+          "romaji": "Dewa, okure o torimodosu tame no gutaiteki na keikaku o teishutsu shite kudasai.",
+          "english": "Then please submit a concrete plan to make up for the delay."
+        }
+      ],
+      "notes": "N2 grammar: ～どおりに (as...), ～べきだった (should have...), ～ないよう (so that something does not happen)."
+    },
+    {
+      "id": "n2-005",
+      "title": "Discussing the Impact of Social Media",
+      "title_japanese": "SNSの影響について話す",
+      "situation": "Social issues",
+      "lines": [
+        {
+          "speaker": "美咲",
+          "kanji": "SNSは便利ですが、使い方によっては人間関係に悪影響を与えることもあります。",
+          "hiragana": "えすえぬえすはべんりですが、つかいかたによってはにんげんかんけいにあくえいきょうをあたえることもあります。",
+          "romaji": "Esuenu-esu wa benri desu ga, tsukaikata ni yotte wa ningen kankei ni akueikyou o ataeru koto mo arimasu.",
+          "english": "Social media is convenient, but depending on how it is used, it can also negatively affect relationships."
+        },
+        {
+          "speaker": "健太",
+          "kanji": "特に、他人の投稿と自分の生活を比べてしまう人が多い気がする。",
+          "hiragana": "とくに、たにんのとうこうとじぶんのせいかつをくらべてしまうひとがおおいきがする。",
+          "romaji": "Toku ni, tanin no toukou to jibun no seikatsu o kurabete shimau hito ga ooi ki ga suru.",
+          "english": "I feel that many people end up comparing their lives with other people's posts."
+        },
+        {
+          "speaker": "美咲",
+          "kanji": "そうだね。画面に映っている情報が、その人の生活のすべてとは限らないのに。",
+          "hiragana": "そうだね。がめんにうつっているじょうほうが、そのひとのせいかつのすべてとはかぎらないのに。",
+          "romaji": "Sou da ne. Gamen ni utsutte iru jouhou ga, sono hito no seikatsu no subete to wa kagiranai noni.",
+          "english": "That's true. Even though what appears on the screen isn't necessarily everything about that person's life."
+        },
+        {
+          "speaker": "健太",
+          "kanji": "情報をそのまま信じるのではなく、自分で判断する力が求められているね。",
+          "hiragana": "じょうほうをそのまましんじるのではなく、じぶんではんだんするちからがもとめられているね。",
+          "romaji": "Jouhou o sono mama shinjiru no de wa naku, jibun de handan suru chikara ga motomerarete iru ne.",
+          "english": "Rather than believing information as it is, we're expected to develop the ability to judge for ourselves."
+        },
+        {
+          "speaker": "美咲",
+          "kanji": "SNSと適度な距離を保つことも、必要なのかもしれないね。",
+          "hiragana": "えすえぬえすとてきどなきょりをたもつことも、ひつようなのかもしれないね。",
+          "romaji": "Esuenu-esu to tekido na kyori o tamotsu koto mo, hitsuyou na no kamo shirenai ne.",
+          "english": "Maybe it's also necessary to maintain a healthy distance from social media."
+        }
+      ],
+      "notes": "N2 grammar: ～によっては (depending on...), ～とは限らない (not necessarily...), ～のではなく (rather than...)."
+    },
+    {
+      "id": "n2-006",
+      "title": "Negotiating a Salary",
+      "title_japanese": "給料について交渉する",
+      "situation": "Job interview",
+      "lines": [
+        {
+          "speaker": "採用担当者",
+          "kanji": "希望する給与について、何かご希望はございますか。",
+          "hiragana": "きぼうするきゅうよについて、なにかごきぼうはございますか。",
+          "romaji": "Kibou suru kyuuyo ni tsuite, nanika gokibou wa gozaimasu ka.",
+          "english": "Do you have any particular salary expectations?"
+        },
+        {
+          "speaker": "応募者",
+          "kanji": "これまでの経験や担当する業務を考慮して、月給三十五万円を希望しております。",
+          "hiragana": "これまでのけいけんやたんとうするぎょうむをこうりょして、げっきゅうさんじゅうごまんえんをきぼうしております。",
+          "romaji": "Kore made no keiken ya tantou suru gyoumu o kouryo shite, gekkyuu sanjuugo man en o kibou shite orimasu.",
+          "english": "Considering my previous experience and the responsibilities of the position, I am hoping for a monthly salary of 350,000 yen."
+        },
+        {
+          "speaker": "採用担当者",
+          "kanji": "ご希望の金額に添えるかどうかは、社内で検討する必要があります。",
+          "hiragana": "ごきぼうのきんがくにそえるかどうかは、しゃないでけんとうするひつようがあります。",
+          "romaji": "Gokibou no kingaku ni soeru ka dou ka wa, shanai de kentou suru hitsuyou ga arimasu.",
+          "english": "We need to discuss internally whether we can meet your requested amount."
+        },
+        {
+          "speaker": "応募者",
+          "kanji": "承知いたしました。福利厚生や昇給制度についても、詳しく伺えますでしょうか。",
+          "hiragana": "しょうちいたしました。ふくりこうせいやしょうきゅうせいどについても、くわしくうかがえますでしょうか。",
+          "romaji": "Shouchi itashimashita. Fukurikousei ya shoukyuu seido ni tsuite mo, kuwashiku ukagaemasu deshou ka.",
+          "english": "I understand. May I also ask for more details about the benefits and salary increase system?"
+        },
+        {
+          "speaker": "採用担当者",
+          "kanji": "もちろんです。給与と合わせて、後ほど資料をお送りします。",
+          "hiragana": "もちろんです。きゅうよとあわせて、のちほどしりょうをおおくりします。",
+          "romaji": "Mochiron desu. Kyuuyo to awasete, nochihodo shiryou o ookuri shimasu.",
+          "english": "Of course. I'll send you the relevant documents along with the salary details later."
+        }
+      ],
+      "notes": "N2 grammar: ～を考慮して (considering...), ～かどうか (whether or not...), ～と合わせて (together with...). Includes formal business expressions."
+    },
+    {
+      "id": "n2-007",
+      "title": "Discussing an Environmental Policy",
+      "title_japanese": "環境政策について意見を述べる",
+      "situation": "Public discussion",
+      "lines": [
+        {
+          "speaker": "司会者",
+          "kanji": "この地域では、プラスチックごみを減らすための新しい政策が検討されています。",
+          "hiragana": "このちいきでは、ぷらすちっくごみをへらすためのあたらしいせいさくがけんとうされています。",
+          "romaji": "Kono chiiki de wa, purasuchikku gomi o herasu tame no atarashii seisaku ga kentou sarete imasu.",
+          "english": "A new policy to reduce plastic waste is being considered in this area."
+        },
+        {
+          "speaker": "市民",
+          "kanji": "環境を守るためには必要だと思いますが、住民への負担が大きくならないか心配です。",
+          "hiragana": "かんきょうをまもるためにはひつようだとおもいますが、じゅうみんへのふたんがおおきくならないかしんぱいです。",
+          "romaji": "Kankyou o mamoru tame ni wa hitsuyou da to omoimasu ga, juumin e no futan ga ookiku naranai ka shinpai desu.",
+          "english": "I think it's necessary to protect the environment, but I'm concerned that it might place too much of a burden on residents."
+        },
+        {
+          "speaker": "司会者",
+          "kanji": "その点については、住民の意見を聞いたうえで、具体的な方法を決める予定です。",
+          "hiragana": "そのてんについては、じゅうみんのいけんをきいたうえで、ぐたいてきなほうほうをきめるよていです。",
+          "romaji": "Sono ten ni tsuite wa, juumin no iken o kiita ue de, gutaiteki na houhou o kimeru yotei desu.",
+          "english": "Regarding that point, we plan to decide on specific methods after listening to residents' opinions."
+        },
+        {
+          "speaker": "市民",
+          "kanji": "それなら、実際に生活する人々の立場も反映されるはずですね。",
+          "hiragana": "それなら、じっさいにせいかつするひとびとのたちばもはんえいされるはずですね。",
+          "romaji": "Sore nara, jissai ni seikatsu suru hitobito no tachiba mo han'ei sareru hazu desu ne.",
+          "english": "In that case, the perspectives of the people who actually live here should be reflected."
+        },
+        {
+          "speaker": "司会者",
+          "kanji": "はい。環境への効果と住民の暮らしやすさの両方を考慮することが重要です。",
+          "hiragana": "はい。かんきょうへのこうかとじゅうみんのくらしやすさのりょうほうをこうりょすることがじゅうようです。",
+          "romaji": "Hai. Kankyou e no kouka to juumin no kurashiyasusa no ryouhou o kouryo suru koto ga juuyou desu.",
+          "english": "Yes. It is important to consider both the environmental impact and residents' quality of life."
+        }
+      ],
+      "notes": "N2 grammar: ～ないか心配 (worry whether...), ～たうえで (after doing...), ～はず (should be expected to...)."
+    },
+    {
+      "id": "n2-008",
+      "title": "Explaining a Health Concern",
+      "title_japanese": "体調の不安について相談する",
+      "situation": "At the clinic",
+      "lines": [
+        {
+          "speaker": "医師",
+          "kanji": "今日はどのような症状でいらっしゃいましたか。",
+          "hiragana": "きょうはどのようなしょうじょうでいらっしゃいましたか。",
+          "romaji": "Kyou wa dono you na shoujou de irasshaimashita ka.",
+          "english": "What symptoms have brought you here today?"
+        },
+        {
+          "speaker": "患者",
+          "kanji": "ここ数週間、十分に寝ているにもかかわらず、疲れが取れないんです。",
+          "hiragana": "ここすうしゅうかん、じゅうぶんにねているにもかかわらず、つかれがとれないんです。",
+          "romaji": "Koko suushuu kan, juubun ni nete iru ni mo kakawarazu, tsukare ga torenai n desu.",
+          "english": "For the past few weeks, I haven't been able to get rid of my fatigue despite getting enough sleep."
+        },
+        {
+          "speaker": "医師",
+          "kanji": "生活習慣に変化があったかどうか、教えていただけますか。",
+          "hiragana": "せいかつしゅうかんにへんかがあったかどうか、おしえていただけますか。",
+          "romaji": "Seikatsu shuukan ni henka ga atta ka dou ka, oshiete itadakemasu ka.",
+          "english": "Could you tell me whether there have been any changes in your lifestyle?"
+        },
+        {
+          "speaker": "患者",
+          "kanji": "仕事が忙しくなってから、運動する時間がほとんどなくなりました。",
+          "hiragana": "しごとがいそがしくなってから、うんどうするじかんがほとんどなくなりました。",
+          "romaji": "Shigoto ga isogashiku natte kara, undou suru jikan ga hotondo nakunarimashita.",
+          "english": "Since work became busier, I have hardly had any time to exercise."
+        },
+        {
+          "speaker": "医師",
+          "kanji": "原因を判断するには検査が必要です。結果が分かり次第、今後の対応について説明します。",
+          "hiragana": "げんいんをはんだんするにはけんさがひつようです。けっかがわかりしだい、こんごのたいおうについてせつめいします。",
+          "romaji": "Gen'in o handan suru ni wa kensa ga hitsuyou desu. Kekka ga wakari shidai, kongo no taiou ni tsuite setsumei shimasu.",
+          "english": "An examination is necessary to determine the cause. I'll explain the next steps as soon as the results are available."
+        }
+      ],
+      "notes": "N2 grammar: ～にもかかわらず (despite...), ～かどうか (whether or not...), ～次第 (as soon as...)."
+    },
+    {
+      "id": "n2-009",
+      "title": "Discussing a Difficult Decision",
+      "title_japanese": "難しい決断について相談する",
+      "situation": "Personal advice",
+      "lines": [
+        {
+          "speaker": "彩",
+          "kanji": "海外で働くチャンスがあるんだけど、家族と離れることを考えると決断できないの。",
+          "hiragana": "かいがいではたらくちゃんすがあるんだけど、かぞくとはなれることをかんがえるとけつだんできないの。",
+          "romaji": "Kaigai de hataraku chansu ga aru n da kedo, kazoku to hanareru koto o kangaeru to ketsudan dekinai no.",
+          "english": "I have a chance to work overseas, but I can't make a decision when I think about being away from my family."
+        },
+        {
+          "speaker": "由美",
+          "kanji": "それは悩むよね。でも、挑戦しなかったことを後悔する可能性もあるんじゃない？",
+          "hiragana": "それはなやむよね。でも、ちょうせんしなかったことをこうかいするかのうせいもあるんじゃない？",
+          "romaji": "Sore wa nayamu yo ne. Demo, chousen shinakatta koto o koukai suru kanousei mo aru n ja nai?",
+          "english": "That's a difficult choice. But isn't there also a possibility that you'll regret not taking the challenge?"
+        },
+        {
+          "speaker": "彩",
+          "kanji": "確かに。今の生活を変えるのは不安だけど、自分の成長につながる気もする。",
+          "hiragana": "たしかに。いまのせいかつをかえるのはふあんだけど、じぶんのせいちょうにつながるきもする。",
+          "romaji": "Tashika ni. Ima no seikatsu o kaeru no wa fuan da kedo, jibun no seichou ni tsunagaru ki mo suru.",
+          "english": "That's true. I'm anxious about changing my current life, but I also feel it could lead to personal growth."
+        },
+        {
+          "speaker": "由美",
+          "kanji": "すぐに答えを出す必要はないし、家族とも十分に話し合ってみたら？",
+          "hiragana": "すぐにこたえをだすひつようはないし、かぞくともじゅうぶんにはなしあってみたら？",
+          "romaji": "Sugu ni kotae o dasu hitsuyou wa nai shi, kazoku to mo juubun ni hanashiatte mitara?",
+          "english": "You don't need to decide immediately. Why don't you discuss it thoroughly with your family too?"
+        },
+        {
+          "speaker": "彩",
+          "kanji": "そうする。自分の気持ちだけでなく、家族の考えも大切にしたいから。",
+          "hiragana": "そうする。じぶんのきもちだけでなく、かぞくのかんがえもたいせつにしたいから。",
+          "romaji": "Sou suru. Jibun no kimochi dake de naku, kazoku no kangae mo taisetsu ni shitai kara.",
+          "english": "I'll do that. I want to value my family's thoughts as well as my own feelings."
+        }
+      ],
+      "notes": "N2 grammar: ～可能性がある (there is a possibility...), ～につながる (lead to...), ～だけでなく (not only...)."
+    },
+    {
+      "id": "n2-010",
+      "title": "Discussing the Importance of Lifelong Learning",
+      "title_japanese": "生涯学習の重要性について話す",
+      "situation": "Education and society",
+      "lines": [
+        {
+          "speaker": "先生",
+          "kanji": "社会の変化が激しい今、学校を卒業してからも学び続けることが求められています。",
+          "hiragana": "しゃかいのへんかがはげしいいま、がっこうをそつぎょうしてからもまなびつづけることがもとめられています。",
+          "romaji": "Shakai no henka ga hageshii ima, gakkou o sotsugyou shite kara mo manabi tsuzukeru koto ga motomerarete imasu.",
+          "english": "In today's rapidly changing society, people are expected to continue learning even after graduating from school."
+        },
+        {
+          "speaker": "学生",
+          "kanji": "確かに。一度身につけた知識だけでは、対応しきれない場面が増えていると思います。",
+          "hiragana": "たしかに。いちどみにつけたちしきだけでは、たいおうしきれないばめんがふえているとおもいます。",
+          "romaji": "Tashika ni. Ichido mi ni tsuketa chishiki dake de wa, taiou shikirenai bamen ga fuete iru to omoimasu.",
+          "english": "That's true. I think there are more situations that we cannot handle with knowledge acquired just once."
+        },
+        {
+          "speaker": "先生",
+          "kanji": "そのため、年齢に関係なく、新しいことを学ぶ姿勢が大切になります。",
+          "hiragana": "そのため、ねんれいにかんけいなく、あたらしいことをまなぶしせいがたいせつになります。",
+          "romaji": "Sono tame, nenrei ni kankei naku, atarashii koto o manabu shisei ga taisetsu ni narimasu.",
+          "english": "For that reason, it is important to maintain an attitude of learning new things regardless of age."
+        },
+        {
+          "speaker": "学生",
+          "kanji": "仕事に必要な技術を学ぶだけでなく、興味のある分野を深く勉強するのもよさそうですね。",
+          "hiragana": "しごとにひつようなぎじゅつをまなぶだけでなく、きょうみのあるぶんやをふかくべんきょうするのもよさそうですね。",
+          "romaji": "Shigoto ni hitsuyou na gijutsu o manabu dake de naku, kyoumi no aru bunya o fukaku benkyou suru no mo yosasou desu ne.",
+          "english": "It seems worthwhile not only to learn skills needed for work but also to study subjects that interest us in depth."
+        },
+        {
+          "speaker": "先生",
+          "kanji": "そうですね。学び続けることによって、視野が広がり、人生の選択肢も増えるでしょう。",
+          "hiragana": "そうですね。まなびつづけることによって、しやがひろがり、じんせいのせんたくしもふえるでしょう。",
+          "romaji": "Sou desu ne. Manabi tsuzukeru koto ni yotte, shiya ga hirogari, jinsei no sentakushi mo fueru deshou.",
+          "english": "Exactly. By continuing to learn, our perspectives broaden and the choices available in life are likely to increase."
+        }
+      ],
+      "notes": "N2 grammar: ～てからも (even after...), ～に関係なく (regardless of...), ～ことによって (by doing...)."
+    }
+  ]
+}

@@ -77,6 +77,7 @@ struct SearchView: View {
                     }
                 }
                 .pickerStyle(.segmented)
+                .selectSound(on: scope)
 
                 if trimmed.isEmpty {
                     message("Search words, grammar, and kanji from N5 to N1 in English, romaji, kana, or kanji.")

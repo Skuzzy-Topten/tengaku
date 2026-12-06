@@ -217,6 +217,7 @@ struct VocabularyCalendarView: View {
             let isToday = calendar.isDateInToday(date)
 
             Button {
+                if selectedDate != date { SoundEffects.play(.select) }
                 selectedDate = date
             } label: {
                 Text("\(calendar.component(.day, from: date))")
@@ -304,6 +305,7 @@ struct VocabularyCalendarView: View {
                     }
                 }
                 .pickerStyle(.menu)
+                .selectSound(on: goalPeriod)
             }
 
             Divider()
@@ -343,6 +345,7 @@ struct VocabularyCalendarView: View {
                         .foregroundColor(.primary)
                 }
                 .fixedSize()
+                .selectSound(on: goal.wrappedValue)
             }
 
             HStack {
@@ -356,14 +359,12 @@ struct VocabularyCalendarView: View {
                     Text("Goal reached")
                         .font(.caption.weight(.medium))
                         .foregroundColor(.primary)
+                        .transition(.scale(scale: 0.6).combined(with: .opacity))
                 }
             }
+            .animation(.bouncy, value: reached)
 
-            ProgressView(
-                value: Double(min(progress, max(target, 1))),
-                total: Double(max(target, 1))
-            )
-            .tint(.primary)
+            GrowingProgressBar(fraction: Double(min(progress, max(target, 1))) / Double(max(target, 1)))
         }
     }
 

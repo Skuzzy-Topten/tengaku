@@ -3,6 +3,8 @@ import SwiftUI
 struct BottomNavbar: View {
     @Binding var selectedTab: Int
 
+    @Namespace private var tabHighlight
+
     var body: some View {
         ZStack(alignment: .bottom) {
             Group {
@@ -16,7 +18,7 @@ struct BottomNavbar: View {
                 case 3:
                     KanjiView()
                 default:
-                    SettingsView()
+                    ConversationView()
                 }
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -26,36 +28,40 @@ struct BottomNavbar: View {
                 tabButton(index: 1, imageName: "icon-bottom-navbar-vocabulary", title: "Vocabulary", iconWidth: 36)
                 tabButton(index: 2, imageName: "icon-bottom-navbar-grammar", title: "Grammar", iconWidth: 36)
                 tabButton(index: 3, imageName: "icon-bottom-navbar-kanji", title: "Kanji", iconWidth: 36)
-                tabButton(index: 4, imageName: "icon-bottom-navbar-settings", title: "Settings")
+                tabButton(index: 4, imageName: "icon-bottom-navbar-conversation", title: "Conversation", iconWidth: 36, fallbackSymbol: "bubble.left.and.bubble.right")
             }
+            // Only the navbar animates; pages swap instantly like a system tab bar.
+            .animation(.bouncy(duration: 0.4), value: selectedTab)
             .padding(6)
             .glassEffect(.regular, in: Capsule())
             .padding(.bottom, 12)
         }
         .tint(.primary)
+        .sensoryFeedback(.selection, trigger: selectedTab)
     }
 
-    private func tabButton(index: Int, imageName: String, title: String, iconWidth: CGFloat = 22) -> some View {
+    private func tabButton(index: Int, imageName: String, title: String, iconWidth: CGFloat = 22, fallbackSymbol: String? = nil) -> some View {
         let isSelected = selectedTab == index
         let color: Color = isSelected ? .primary : .secondary
 
         return Button {
-            withAnimation(.snappy(duration: 0.25)) {
-                selectedTab = index
-            }
+            if selectedTab != index { SoundEffects.play(.select) }
+            selectedTab = index
         } label: {
-            Image(imageName)
-                .renderingMode(.template)
-                .resizable()
-                .aspectRatio(contentMode: .fit)
+            tabIcon(imageName, fallbackSymbol: fallbackSymbol)
                 .frame(width: iconWidth, height: 22)
                 .foregroundStyle(color)
+                .popOnChange(isSelected, haptics: false)
                 .padding(.vertical, 10)
                 .padding(.horizontal, 12)
-                .background(
-                    isSelected ? Color.primary.opacity(0.1) : Color.clear,
-                    in: Capsule()
-                )
+                .background {
+                    // One highlight that slides between tabs.
+                    if isSelected {
+                        Capsule()
+                            .fill(Color.primary.opacity(0.1))
+                            .matchedGeometryEffect(id: "highlight", in: tabHighlight)
+                    }
+                }
                 .contentShape(Capsule())
                 .overlay(alignment: .top) {
                     if isSelected {
@@ -74,5 +80,19 @@ struct BottomNavbar: View {
         }
         .buttonStyle(.plain)
         .tint(.primary)
+    }
+
+    /// Uses the asset when it exists, otherwise an SF Symbol so the tab is never blank.
+    @ViewBuilder
+    private func tabIcon(_ imageName: String, fallbackSymbol: String?) -> some View {
+        if let fallbackSymbol, UIImage(named: imageName) == nil {
+            Image(systemName: fallbackSymbol)
+                .font(.system(size: 18, weight: .regular))
+        } else {
+            Image(imageName)
+                .renderingMode(.template)
+                .resizable()
+                .aspectRatio(contentMode: .fit)
+        }
     }
 }
