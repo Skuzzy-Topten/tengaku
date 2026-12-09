@@ -15,6 +15,18 @@ struct QuizQuestion: Identifiable {
     var writeKanji: String? = nil
     /// False for practice that sits outside goals and reviews, like kana drills.
     var tracksProgress = true
+    /// False for drills that feed reviews but don't count as learning a new item (conjugation).
+    var marksLearned = true
+    /// Type the answer instead of choosing it.
+    var typesAnswer = false
+    /// Other spellings accepted when typing (e.g. the kana form of a kanji answer).
+    var acceptedAnswers: [String] = []
+    /// Short rule shown after answering.
+    var explanation: String? = nil
+    /// Small label above the prompt, e.g. "て-form".
+    var promptTag: String? = nil
+    /// Read aloud after answering (the correct form).
+    var answerSpeech: String? = nil
 }
 
 enum QuizBuilder {

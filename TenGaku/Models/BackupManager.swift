@@ -28,15 +28,29 @@ enum BackupManager {
     private static let stringKeys = [
         "selectedAppearance", "selectedLevel", "selectedDifficulty",
         "selectedKanjiLevel", "selectedGrammarLevel", "selectedKanaScript", "goalPeriod",
+<<<<<<< HEAD
         "selectedConversationLevel", ConversationUnlocks.testedLevelsKey
+=======
+        "selectedConversationLevel", ConversationUnlocks.testedLevelsKey, "reviewMode",
+        "conjugationLevel", "conjugationWords", "conjugationVerbForms", "conjugationAdjectiveForms",
+        "selectedReadingLevel", "sentenceLevel", "particleDrillSet"
+>>>>>>> bbd6fdd (v1.3)
     ]
     private static let intKeys = [
-        "goalVocabulary", "goalGrammar", "goalKanji", "reminderHour", "reminderMinute"
+        "goalVocabulary", "goalGrammar", "goalKanji", "reminderHour", "reminderMinute",
+        ReviewStore.retentionKey
     ]
+    private static let boolKeys = [
+        "reminderEnabled", "hasOnboarded", "showFurigana", SoundEffects.enabledKey,
+        "conversationShowReading", "conversationShowTranslation", "conjugationTyped", "readingShowTranslation",
+    ]
+<<<<<<< HEAD
     private static let boolKeys = [
         "reminderEnabled", "hasOnboarded", "showFurigana", SoundEffects.enabledKey,
         "conversationShowReading", "conversationShowTranslation",
     ]
+=======
+>>>>>>> bbd6fdd (v1.3)
 
     static func makeSnapshot() -> BackupSnapshot {
         var snapshot = BackupSnapshot()

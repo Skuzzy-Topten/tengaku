@@ -1,0 +1,40 @@
+Reading passage data format
+===========================
+
+One file per level, in this folder:
+  n5_reading.json, n4_reading.json, n3_reading.json, n2_reading.json, n1_reading.json
+
+Passage fields
+- id              unique across all levels, e.g. "n4-r001" (saves progress, don't change it later)
+- title           English title
+- title_japanese  optional Japanese title
+- topic           group used by the Topic dropdown, e.g. "Daily life", "Shopping"
+- sentences       the passage, in order
+- questions       comprehension questions (2-4 is ideal)
+
+Each sentence
+- tokens   the sentence split into words and punctuation, in order
+- english  translation, shown with the Translation toggle
+
+Each token (short keys keep the files small)
+- t   text as written                          "行きました"
+- r   reading in hiragana, if t has kanji      "いきました"   (drives furigana and audio)
+- l   dictionary form, if t is conjugated      "行く"         (used for tap-to-lookup)
+- m   meaning, for words NOT in the vocabulary files (names, numbers, particles you want explained)
+Tokens are tappable when their dictionary form is in the vocabulary files, or when they have "m".
+Punctuation and plain particles can be just {"t":"。"} or {"t":"は"}.
+
+Each question
+- question           the question in Japanese
+- question_reading   optional, the question in hiragana (adds furigana)
+- question_english   optional translation
+- options            2-4 answers
+- answer             index of the correct option (0 = first). Options are shuffled in the app.
+- sentence           optional, index of the sentence holding the answer (0 = first)
+- explanation        optional note shown after answering
+
+Example sentence
+----------------
+{ "tokens": [ {"t":"友達","r":"ともだち"}, {"t":"と","m":"with"}, {"t":"公園","r":"こうえん"},
+              {"t":"へ"}, {"t":"行きました","r":"いきました","l":"行く"}, {"t":"。"} ],
+  "english": "I went to the park with a friend." }

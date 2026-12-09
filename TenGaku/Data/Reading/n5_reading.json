@@ -1,0 +1,125 @@
+{
+  "level": "N5",
+  "type": "reading",
+  "description": "Short graded N5 reading passages with marked words and comprehension questions",
+  "count": 4,
+  "passages": [
+    {
+      "id": "n5-r001",
+      "title": "My day",
+      "title_japanese": "私の一日",
+      "topic": "Daily life",
+      "sentences": [
+        { "tokens": [ {"t":"私","r":"わたし"}, {"t":"は"}, {"t":"マリア","m":"Maria (a name)"}, {"t":"です","m":"am / is (polite)"}, {"t":"。"} ],
+          "english": "I am Maria." },
+        { "tokens": [ {"t":"大学","r":"だいがく"}, {"t":"の"}, {"t":"学生","r":"がくせい"}, {"t":"です","m":"am / is (polite)"}, {"t":"。"} ],
+          "english": "I'm a university student." },
+        { "tokens": [ {"t":"毎朝","r":"まいあさ"}, {"t":"六時","r":"ろくじ","m":"six o'clock"}, {"t":"に"}, {"t":"起きます","r":"おきます","l":"起きる"}, {"t":"。"} ],
+          "english": "I get up at six every morning." },
+        { "tokens": [ {"t":"朝ご飯","r":"あさごはん"}, {"t":"を"}, {"t":"食べて","r":"たべて","l":"食べる"}, {"t":"から","m":"after (～てから)"}, {"t":"、"}, {"t":"電車","r":"でんしゃ"}, {"t":"で","m":"by (means)"}, {"t":"大学","r":"だいがく"}, {"t":"に"}, {"t":"行きます","r":"いきます","l":"行く"}, {"t":"。"} ],
+          "english": "After eating breakfast, I go to university by train." },
+        { "tokens": [ {"t":"授業","r":"じゅぎょう"}, {"t":"は"}, {"t":"九時","r":"くじ","m":"nine o'clock"}, {"t":"から","m":"from"}, {"t":"三時","r":"さんじ","m":"three o'clock"}, {"t":"まで","m":"until"}, {"t":"です","m":"am / is (polite)"}, {"t":"。"} ],
+          "english": "Classes are from nine to three." },
+        { "tokens": [ {"t":"夜","r":"よる"}, {"t":"は"}, {"t":"図書館","r":"としょかん"}, {"t":"で","m":"at (place of action)"}, {"t":"宿題","r":"しゅくだい"}, {"t":"を"}, {"t":"します","l":"する"}, {"t":"。"} ],
+          "english": "In the evening I do my homework at the library." },
+        { "tokens": [ {"t":"十一時","r":"じゅういちじ","m":"eleven o'clock"}, {"t":"に"}, {"t":"寝ます","r":"ねます","l":"寝る"}, {"t":"。"} ],
+          "english": "I go to bed at eleven." }
+      ],
+      "questions": [
+        { "question": "マリアさんは何時に起きますか。", "question_reading": "まりあさんはなんじにおきますか。", "question_english": "What time does Maria get up?",
+          "options": ["六時", "九時", "三時", "十一時"], "answer": 0, "sentence": 2 },
+        { "question": "マリアさんはどうやって大学に行きますか。", "question_reading": "まりあさんはどうやってだいがくにいきますか。", "question_english": "How does Maria get to university?",
+          "options": ["電車で", "バスで", "歩いて", "車で"], "answer": 0, "sentence": 3 },
+        { "question": "夜、マリアさんはどこで宿題をしますか。", "question_reading": "よる、まりあさんはどこでしゅくだいをしますか。", "question_english": "Where does Maria do her homework in the evening?",
+          "options": ["図書館", "家", "大学", "喫茶店"], "answer": 0, "sentence": 5,
+          "explanation": "夜は図書館で宿題をします — in the evening, at the library." }
+      ]
+    },
+    {
+      "id": "n5-r002",
+      "title": "Sunday in the park",
+      "title_japanese": "日曜日",
+      "topic": "Weekend",
+      "sentences": [
+        { "tokens": [ {"t":"日曜日","r":"にちようび"}, {"t":"は"}, {"t":"天気","r":"てんき"}, {"t":"が"}, {"t":"よかった","l":"良い"}, {"t":"です","m":"(polite ending)"}, {"t":"。"} ],
+          "english": "On Sunday the weather was nice." },
+        { "tokens": [ {"t":"友達","r":"ともだち"}, {"t":"と","m":"with"}, {"t":"公園","r":"こうえん"}, {"t":"へ","m":"to (direction)"}, {"t":"行きました","r":"いきました","l":"行く"}, {"t":"。"} ],
+          "english": "I went to the park with a friend." },
+        { "tokens": [ {"t":"公園","r":"こうえん"}, {"t":"に"}, {"t":"は"}, {"t":"花","r":"はな"}, {"t":"が"}, {"t":"たくさん","m":"a lot, many"}, {"t":"ありました","l":"ある"}, {"t":"。"} ],
+          "english": "There were lots of flowers in the park." },
+        { "tokens": [ {"t":"とても","m":"very"}, {"t":"きれい"}, {"t":"でした","m":"was (polite)"}, {"t":"。"} ],
+          "english": "They were very pretty." },
+        { "tokens": [ {"t":"それから","m":"after that"}, {"t":"、"}, {"t":"喫茶店","r":"きっさてん"}, {"t":"で","m":"at (place of action)"}, {"t":"コーヒー"}, {"t":"を"}, {"t":"飲みました","r":"のみました","l":"飲む"}, {"t":"。"} ],
+          "english": "After that, we had coffee at a café." },
+        { "tokens": [ {"t":"コーヒー"}, {"t":"は"}, {"t":"安くて","r":"やすくて","l":"安い"}, {"t":"おいしかった","l":"美味しい"}, {"t":"です","m":"(polite ending)"}, {"t":"。"} ],
+          "english": "The coffee was cheap and tasty." },
+        { "tokens": [ {"t":"楽しい","r":"たのしい"}, {"t":"一日","r":"いちにち","m":"one day"}, {"t":"でした","m":"was (polite)"}, {"t":"。"} ],
+          "english": "It was a fun day." }
+      ],
+      "questions": [
+        { "question": "日曜日の天気はどうでしたか。", "question_reading": "にちようびのてんきはどうでしたか。", "question_english": "How was the weather on Sunday?",
+          "options": ["よかった", "雨だった", "寒かった", "悪かった"], "answer": 0, "sentence": 0 },
+        { "question": "公園に何がたくさんありましたか。", "question_reading": "こうえんになにがたくさんありましたか。", "question_english": "What was there a lot of in the park?",
+          "options": ["花", "木", "人", "犬"], "answer": 0, "sentence": 2 },
+        { "question": "喫茶店のコーヒーはどうでしたか。", "question_reading": "きっさてんのこーひーはどうでしたか。", "question_english": "What was the café's coffee like?",
+          "options": ["安くておいしかった", "高くておいしかった", "安くてまずかった", "高くてまずかった"], "answer": 0, "sentence": 5,
+          "explanation": "安くて means \"cheap, and…\" — the て-form links the two adjectives." }
+      ]
+    },
+    {
+      "id": "n5-r003",
+      "title": "A birthday present",
+      "title_japanese": "誕生日のプレゼント",
+      "topic": "Shopping",
+      "sentences": [
+        { "tokens": [ {"t":"来週","r":"らいしゅう"}, {"t":"は"}, {"t":"妹","r":"いもうと"}, {"t":"の"}, {"t":"誕生日","r":"たんじょうび","m":"birthday"}, {"t":"です","m":"is (polite)"}, {"t":"。"} ],
+          "english": "Next week is my younger sister's birthday." },
+        { "tokens": [ {"t":"昨日","r":"きのう"}, {"t":"、"}, {"t":"デパート"}, {"t":"へ","m":"to (direction)"}, {"t":"プレゼント","m":"present, gift"}, {"t":"を"}, {"t":"買い","r":"かい","l":"買う"}, {"t":"に","m":"in order to (～に行く)"}, {"t":"行きました","r":"いきました","l":"行く"}, {"t":"。"} ],
+          "english": "Yesterday I went to the department store to buy a present." },
+        { "tokens": [ {"t":"新しい","r":"あたらしい"}, {"t":"靴","r":"くつ"}, {"t":"を"}, {"t":"見ました","r":"みました","l":"見る"}, {"t":"が","m":"but"}, {"t":"、"}, {"t":"とても","m":"very"}, {"t":"高かった","r":"たかかった","l":"高い"}, {"t":"です","m":"(polite ending)"}, {"t":"。"} ],
+          "english": "I looked at new shoes, but they were very expensive." },
+        { "tokens": [ {"t":"それで","m":"so, therefore"}, {"t":"、"}, {"t":"本","r":"ほん"}, {"t":"を"}, {"t":"買いました","r":"かいました","l":"買う"}, {"t":"。"} ],
+          "english": "So I bought a book." },
+        { "tokens": [ {"t":"妹","r":"いもうと"}, {"t":"は"}, {"t":"本","r":"ほん"}, {"t":"を"}, {"t":"読む","r":"よむ"}, {"t":"の","m":"(turns a verb into a noun)"}, {"t":"が"}, {"t":"好き","r":"すき"}, {"t":"です","m":"is (polite)"}, {"t":"。"} ],
+          "english": "My sister likes reading books." },
+        { "tokens": [ {"t":"本","r":"ほん"}, {"t":"は"}, {"t":"千五百円","r":"せんごひゃくえん","m":"1,500 yen"}, {"t":"でした","m":"was (polite)"}, {"t":"。"} ],
+          "english": "The book was 1,500 yen." }
+      ],
+      "questions": [
+        { "question": "来週は何がありますか。", "question_reading": "らいしゅうはなにがありますか。", "question_english": "What's happening next week?",
+          "options": ["妹の誕生日", "母の誕生日", "父の誕生日", "友達の誕生日"], "answer": 0, "sentence": 0 },
+        { "question": "どうして靴を買いませんでしたか。", "question_reading": "どうしてくつをかいませんでしたか。", "question_english": "Why didn't they buy the shoes?",
+          "options": ["高かったから", "小さかったから", "古かったから", "好きじゃなかったから"], "answer": 0, "sentence": 2 },
+        { "question": "本はいくらでしたか。", "question_reading": "ほんはいくらでしたか。", "question_english": "How much was the book?",
+          "options": ["千五百円", "五百円", "千円", "二千円"], "answer": 0, "sentence": 5 }
+      ]
+    },
+    {
+      "id": "n5-r004",
+      "title": "A rainy day",
+      "title_japanese": "雨の日",
+      "topic": "Weather",
+      "sentences": [
+        { "tokens": [ {"t":"今日","r":"きょう"}, {"t":"は"}, {"t":"朝","r":"あさ"}, {"t":"から","m":"from, since"}, {"t":"雨","r":"あめ"}, {"t":"です","m":"is (polite)"}, {"t":"。"} ],
+          "english": "It has been raining since this morning." },
+        { "tokens": [ {"t":"私","r":"わたし"}, {"t":"は"}, {"t":"傘","r":"かさ"}, {"t":"を"}, {"t":"持って","r":"もって","l":"持つ"}, {"t":"学校","r":"がっこう"}, {"t":"へ","m":"to (direction)"}, {"t":"行きました","r":"いきました","l":"行く"}, {"t":"。"} ],
+          "english": "I took an umbrella and went to school." },
+        { "tokens": [ {"t":"でも","m":"but"}, {"t":"、"}, {"t":"田中","r":"たなか","m":"Tanaka (a family name)"}, {"t":"さん","m":"Mr. / Ms."}, {"t":"は"}, {"t":"傘","r":"かさ"}, {"t":"が"}, {"t":"ありませんでした","l":"ある"}, {"t":"。"} ],
+          "english": "But Tanaka didn't have an umbrella." },
+        { "tokens": [ {"t":"授業","r":"じゅぎょう"}, {"t":"の"}, {"t":"後","r":"あと","m":"after"}, {"t":"で"}, {"t":"、"}, {"t":"一緒","r":"いっしょ","m":"together"}, {"t":"に"}, {"t":"駅","r":"えき"}, {"t":"まで","m":"as far as, until"}, {"t":"帰りました","r":"かえりました","l":"帰る"}, {"t":"。"} ],
+          "english": "After class, we walked back together as far as the station." },
+        { "tokens": [ {"t":"田中","r":"たなか","m":"Tanaka (a family name)"}, {"t":"さん","m":"Mr. / Ms."}, {"t":"は"}, {"t":"「"}, {"t":"ありがとう","m":"thank you"}, {"t":"」"}, {"t":"と","m":"(quotes what was said)"}, {"t":"言いました","r":"いいました","l":"言う","m":"to say"}, {"t":"。"} ],
+          "english": "Tanaka said, \"Thank you.\"" }
+      ],
+      "questions": [
+        { "question": "今日の天気はどうですか。", "question_reading": "きょうのてんきはどうですか。", "question_english": "What's the weather like today?",
+          "options": ["雨", "晴れ", "雪", "くもり"], "answer": 0, "sentence": 0 },
+        { "question": "傘がなかったのはだれですか。", "question_reading": "かさがなかったのはだれですか。", "question_english": "Who didn't have an umbrella?",
+          "options": ["田中さん", "私", "先生", "友達"], "answer": 0, "sentence": 2 },
+        { "question": "二人はどこまで一緒に帰りましたか。", "question_reading": "ふたりはどこまでいっしょにかえりましたか。", "question_english": "How far did the two of them go home together?",
+          "options": ["駅", "家", "学校", "公園"], "answer": 0, "sentence": 3,
+          "explanation": "駅まで means \"as far as the station\"." }
+      ]
+    }
+  ]
+}

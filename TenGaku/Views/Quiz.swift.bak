@@ -1,0 +1,482 @@
+import SwiftUI
+
+struct QuizView: View {
+    let makeQuestions: () -> [QuizQuestion]
+    /// Set for a test: share of first-try answers needed to pass, shown on the results screen.
+    var passMark: Double? = nil
+    /// Message shown when a test is passed.
+    var passMessage = "Passed"
+    /// Called with (score, question count) when a first run finishes (not on retries).
+    var onFinish: ((Int, Int) -> Void)? = nil
+
+    @EnvironmentObject private var learned: LearnedStore
+    @EnvironmentObject private var reviews: ReviewStore
+    @Environment(\.dismiss) private var dismiss
+
+    @State private var questions: [QuizQuestion] = []
+    @State private var index = 0
+    @State private var selected: String?
+    @State private var score = 0
+    @State private var finished = false
+    @State private var writing = WritingProgress()
+    /// Questions answered wrong this round, offered again on the results screen.
+    @State private var missed: [QuizQuestion] = []
+    /// True while retrying mistakes, which don't count toward reviews again.
+    @State private var isRetry = false
+    /// Bumped on each wrong answer to shake the chosen option.
+    @State private var wrongShakes: CGFloat = 0
+    @State private var confettiBurst = 0
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    /// New questions slide in from the right; answered ones slide out to the left.
+    private let questionTransition: AnyTransition = .asymmetric(
+        insertion: .move(edge: .trailing).combined(with: .opacity),
+        removal: .move(edge: .leading).combined(with: .opacity)
+    )
+
+    private var current: QuizQuestion? {
+        questions.indices.contains(index) ? questions[index] : nil
+    }
+
+    var body: some View {
+        Group {
+            if questions.isEmpty {
+                Text("Not enough items to start a quiz.\nNeed at least 4.")
+                    .font(.subheadline)
+                    .foregroundColor(.secondary)
+                    .multilineTextAlignment(.center)
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+                    .padding()
+            } else if finished {
+                resultsView
+                    .transition(.scale(scale: 0.9).combined(with: .opacity))
+            } else if let current {
+                questionView(current)
+            }
+        }
+        .overlay {
+            if !reduceMotion {
+                ConfettiView(burst: confettiBurst)
+                    .ignoresSafeArea()
+                    .allowsHitTesting(false)
+            }
+        }
+        .sensoryFeedback(trigger: selected) { _, new in
+            guard let new, let current else { return nil }
+            return new == current.answer ? .success : .error
+        }
+        .navigationTitle("Study")
+        .navigationBarTitleDisplayMode(.inline)
+        .onAppear(perform: startIfNeeded)
+    }
+
+    private func questionView(_ question: QuizQuestion) -> some View {
+        VStack(spacing: 20) {
+            GrowingProgressBar(fraction: Double(index + 1) / Double(questions.count))
+
+            Text("Question \(index + 1) of \(questions.count)")
+                .font(.footnote)
+                .foregroundColor(.secondary)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .contentTransition(.numericText(value: Double(index)))
+
+            ZStack {
+                VStack(spacing: 10) {
+                    if question.isListening && selected == nil {
+                        listeningPrompt(question)
+                    } else {
+                        promptContent(question)
+                    }
+                }
+                .frame(maxWidth: .infinity)
+                .padding(.vertical, 24)
+                .overlay(
+                    RoundedRectangle(cornerRadius: 6)
+                        .stroke(Color.primary.opacity(0.2), lineWidth: 1)
+                )
+                .id(question.id)
+                .transition(questionTransition)
+            }
+            .task(id: question.id) {
+                if question.isListening, let speakText = question.speakText {
+                    Speaker.speak(speakText)
+                }
+            }
+
+            if let strokes = writingStrokes(for: question) {
+                writingSection(question, strokes: strokes)
+            } else {
+                // ZStack so the outgoing and incoming options overlap while sliding.
+                ZStack {
+                    VStack(spacing: 10) {
+                        ForEach(question.options, id: \.self) { option in
+                            optionButton(option, question: question)
+                        }
+                    }
+                    .id(question.id)
+                    .transition(questionTransition)
+                }
+            }
+
+            Spacer()
+
+            if selected != nil {
+                Button {
+                    advance()
+                } label: {
+                    Text(index + 1 == questions.count ? "See results" : "Next")
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(Color(.systemBackground))
+                        .frame(maxWidth: .infinity)
+                        .padding(.vertical, 14)
+                        .background(Color.primary, in: Capsule())
+                }
+                .buttonStyle(.pressable)
+                .transition(.move(edge: .bottom).combined(with: .opacity))
+            }
+        }
+        .padding()
+        .padding(.bottom, 90)
+    }
+
+    @ViewBuilder
+    private func promptContent(_ question: QuizQuestion) -> some View {
+        Text(question.prompt)
+            .font(.system(size: question.promptIsJapanese ? 44 : 26, weight: .semibold))
+            .foregroundColor(.primary)
+            .multilineTextAlignment(.center)
+            .padding(.horizontal)
+
+        if let reading = question.reading {
+            Text(reading)
+                .font(.subheadline)
+                .foregroundColor(.secondary)
+                .multilineTextAlignment(.center)
+                .padding(.horizontal)
+        }
+
+        if let speakText = question.speakText {
+            Button {
+                Speaker.speak(speakText)
+            } label: {
+                Image("icon-voice")
+                    .renderingMode(.template)
+                    .resizable()
+                    .aspectRatio(contentMode: .fit)
+                    .frame(width: 16, height: 16)
+                    .foregroundStyle(Color.secondary)
+                    .frame(width: 32, height: 32)
+                    .overlay(Circle().stroke(Color.primary.opacity(0.2), lineWidth: 1))
+                    .contentShape(Circle())
+            }
+            .buttonStyle(.plain)
+        }
+    }
+
+    private func listeningPrompt(_ question: QuizQuestion) -> some View {
+        VStack(spacing: 12) {
+            Button {
+                if let speakText = question.speakText {
+                    Speaker.speak(speakText)
+                }
+            } label: {
+                Image("icon-voice")
+                    .renderingMode(.template)
+                    .resizable()
+                    .aspectRatio(contentMode: .fit)
+                    .frame(width: 32, height: 32)
+                    .foregroundStyle(Color(.systemBackground))
+                    .frame(width: 80, height: 80)
+                    .background(Color.primary, in: Circle())
+                    .contentShape(Circle())
+            }
+            .buttonStyle(.plain)
+
+            Text("Listen and choose the meaning")
+                .font(.footnote)
+                .foregroundColor(.secondary)
+        }
+    }
+
+    // MARK: - Writing questions
+
+    /// Stroke data for a writing question, or nil to fall back to multiple choice.
+    private func writingStrokes(for question: QuizQuestion) -> [KanjiStrokeData]? {
+        guard let character = question.writeKanji?.first else { return nil }
+        return KanjiVGLoader.strokes(for: character)
+    }
+
+    private func writingSection(_ question: QuizQuestion, strokes: [KanjiStrokeData]) -> some View {
+        let isAnswered = selected != nil
+        let isCorrect = selected == question.answer
+
+        return VStack(spacing: 12) {
+            KanjiWritingPad(
+                strokes: strokes,
+                progress: $writing,
+                showGuide: false,
+                revealed: isAnswered
+            )
+            .frame(maxWidth: 260)
+            .id(question.id)
+            .onChange(of: writing.completed) { _, completed in
+                guard completed >= strokes.count, selected == nil else { return }
+                // Writing it without needing a hint counts as correct.
+                answer(writing.hintsUsed == 0 ? question.answer : "", question: question)
+            }
+
+            if isAnswered {
+                HStack(spacing: 6) {
+                    Image(systemName: isCorrect ? "checkmark.circle.fill" : "xmark.circle.fill")
+                        .foregroundStyle(isCorrect ? Color.green : Color.red)
+                    Text(isCorrect ? "Correct — \(question.answer)" : "The answer is \(question.answer)")
+                        .font(.subheadline)
+                        .foregroundColor(.primary)
+                }
+            } else {
+                HStack {
+                    Text(writing.misses >= KanjiWritingPad.hintAfter
+                         ? "Follow the red stroke from the dot."
+                         : "Write it stroke by stroke.")
+                        .font(.footnote)
+                        .foregroundColor(.secondary)
+
+                    Spacer()
+
+                    Button("Show answer") {
+                        answer("", question: question)
+                    }
+                    .font(.footnote.weight(.medium))
+                    .foregroundColor(.primary)
+                }
+                .frame(maxWidth: 260)
+            }
+        }
+        .frame(maxWidth: .infinity)
+    }
+
+    private func optionButton(_ option: String, question: QuizQuestion) -> some View {
+        let isAnswered = selected != nil
+        let isCorrect = option == question.answer
+        let isChosen = option == selected
+
+        let background: Color = {
+            guard isAnswered else { return Color.primary.opacity(0.06) }
+            if isCorrect { return Color.green.opacity(0.2) }
+            if isChosen { return Color.red.opacity(0.2) }
+            return Color.primary.opacity(0.06)
+        }()
+
+        return Button {
+            answer(option, question: question)
+        } label: {
+            HStack {
+                Text(option)
+                    .font(.body)
+                    .foregroundColor(.primary)
+                    .multilineTextAlignment(.leading)
+
+                Spacer()
+
+                if isAnswered && isCorrect {
+                    Image(systemName: "checkmark.circle.fill")
+                        .foregroundStyle(Color.green)
+                        .transition(
+                            .scale(scale: 0.2).animation(.bouncy(duration: 0.45, extraBounce: 0.3))
+                                .combined(with: .opacity)
+                        )
+                } else if isAnswered && isChosen {
+                    Image(systemName: "xmark.circle.fill")
+                        .foregroundStyle(Color.red)
+                        .transition(.scale.combined(with: .opacity))
+                }
+            }
+            .padding()
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(background, in: RoundedRectangle(cornerRadius: 6))
+            // The row is full width, so it only nudges; the checkmark carries the big bounce.
+            .popOnChange(isAnswered && isCorrect, haptics: false, strength: 0.1)
+            .modifier(ShakeEffect(shakes: isChosen && !isCorrect ? wrongShakes : 0))
+        }
+        .buttonStyle(.pressable)
+        .disabled(isAnswered)
+    }
+
+    private var resultsView: some View {
+        VStack(spacing: 20) {
+            Spacer()
+
+            Image(systemName: "checkmark.seal.fill")
+                .font(.system(size: 56))
+                .foregroundStyle(Color.primary)
+                .symbolEffect(.bounce, options: .repeat(.periodic(2, delay: 0.3)), isActive: !reduceMotion)
+
+            HStack(alignment: .firstTextBaseline, spacing: 0) {
+                CountUpText(value: score, font: .system(size: 44, weight: .bold), delay: 0.3)
+                Text(" / \(questions.count)")
+                    .font(.system(size: 44, weight: .bold))
+            }
+            .foregroundColor(.primary)
+
+            Text(isRetry ? "fixed" : "correct")
+                .font(.subheadline)
+                .foregroundColor(.secondary)
+
+            if let passMark, !isRetry {
+                let needed = Int((passMark * Double(questions.count)).rounded(.up))
+                let passed = score >= needed
+                HStack(spacing: 6) {
+                    Image(systemName: passed ? "lock.open.fill" : "lock.fill")
+                        .symbolEffect(.bounce, value: passed)
+                    Text(passed ? passMessage : "Get \(needed) of \(questions.count) to pass. Try again!")
+                }
+                .font(.subheadline.weight(.medium))
+                .foregroundColor(passed ? .primary : .secondary)
+                .padding(.horizontal, 14)
+                .padding(.vertical, 8)
+                .overlay(Capsule().stroke(Color.primary.opacity(0.2), lineWidth: 1))
+                .riseIn(delay: 0.6)
+            }
+
+            Spacer()
+
+            VStack(spacing: 10) {
+                if !missed.isEmpty {
+                    Button {
+                        retryMistakes()
+                    } label: {
+                        Text("Retry \(missed.count) \(missed.count == 1 ? "mistake" : "mistakes")")
+                            .font(.subheadline.weight(.semibold))
+                            .foregroundStyle(Color(.systemBackground))
+                            .frame(maxWidth: .infinity)
+                            .padding(.vertical, 14)
+                            .background(Color.primary, in: Capsule())
+                    }
+                    .buttonStyle(.plain)
+                    .tapSound(.press)
+                }
+
+                Button {
+                    buildQuiz()
+                } label: {
+                    Text("Study again")
+                        .font(.subheadline.weight(missed.isEmpty ? .semibold : .medium))
+                        .foregroundStyle(missed.isEmpty ? Color(.systemBackground) : Color.primary)
+                        .frame(maxWidth: .infinity)
+                        .padding(.vertical, 14)
+                        .background(missed.isEmpty ? Color.primary : Color.clear, in: Capsule())
+                        .overlay(Capsule().stroke(Color.primary.opacity(missed.isEmpty ? 0 : 0.3), lineWidth: 1))
+                }
+                .buttonStyle(.plain)
+                .tapSound(.press)
+
+                Button {
+                    dismiss()
+                } label: {
+                    Text("Done")
+                        .font(.subheadline.weight(.medium))
+                        .foregroundColor(.primary)
+                        .frame(maxWidth: .infinity)
+                        .padding(.vertical, 12)
+                }
+                .buttonStyle(.plain)
+            }
+        }
+        .padding()
+        .padding(.bottom, 90)
+    }
+
+    private func startIfNeeded() {
+        if questions.isEmpty {
+            buildQuiz()
+        }
+    }
+
+    private func buildQuiz() {
+        start(makeQuestions(), retry: false)
+    }
+
+    /// Replays this round's misses with fresh ids (so views reset) and
+    /// reshuffled options. Retries only affect the score shown here; the
+    /// original miss was already recorded for spaced review.
+    private func retryMistakes() {
+        let retry = missed.shuffled().map { question in
+            var copy = QuizQuestion(
+                learnedID: question.learnedID,
+                prompt: question.prompt,
+                reading: question.reading,
+                answer: question.answer,
+                options: question.options.shuffled(),
+                speakText: question.speakText,
+                promptIsJapanese: question.promptIsJapanese,
+                isListening: question.isListening,
+                writeKanji: question.writeKanji
+            )
+            copy.tracksProgress = false
+            return copy
+        }
+        start(retry, retry: true)
+    }
+
+    private func start(_ newQuestions: [QuizQuestion], retry: Bool) {
+        questions = newQuestions
+        isRetry = retry
+        missed = []
+        index = 0
+        selected = nil
+        score = 0
+        finished = false
+        writing = WritingProgress()
+    }
+
+    private func answer(_ option: String, question: QuizQuestion) {
+        guard selected == nil else { return }
+        let correct = option == question.answer
+        withAnimation(.snappy(duration: 0.3)) {
+            selected = option
+        }
+        if correct {
+            score += 1
+            SoundEffects.play(.correct)
+        } else {
+            missed.append(question)
+            SoundEffects.play(.wrong)
+            withAnimation(.linear(duration: 0.4)) { wrongShakes += 1 }
+        }
+        guard question.tracksProgress else { return }
+        if correct {
+            learned.markLearned(question.learnedID)
+        }
+        reviews.review(question.learnedID, correct: correct)
+    }
+
+    private func advance() {
+        wrongShakes = 0
+        withAnimation(.snappy(duration: 0.4)) {
+            if index + 1 == questions.count {
+                finished = true
+            } else {
+                index += 1
+                SoundEffects.play(.swish)
+                selected = nil
+                writing = WritingProgress()
+            }
+        }
+        // A perfect first run earns confetti.
+        if finished && !isRetry && score == questions.count {
+            SoundEffects.play(.celebrate)
+            if !reduceMotion { confettiBurst += 1 }
+        }
+        if finished && !isRetry {
+            onFinish?(score, questions.count)
+        }
+    }
+}
+
+#Preview {
+    NavigationStack {
+        QuizView { QuizBuilder.makeVocabularyQuiz(from: VocabularyLoader.load(level: "N5")) }
+            .environmentObject(LearnedStore())
+            .environmentObject(ReviewStore())
+    }
+}

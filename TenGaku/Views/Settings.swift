@@ -10,6 +10,10 @@ struct SettingsView: View {
     @AppStorage("selectedAppearance") private var selectedAppearance: AppearanceMode = .system
     @AppStorage("showFurigana") private var showFurigana = true
     @AppStorage(SoundEffects.enabledKey) private var soundEffectsEnabled = true
+<<<<<<< HEAD
+=======
+    @AppStorage(ReviewStore.retentionKey) private var reviewRetention = 90
+>>>>>>> bbd6fdd (v1.3)
     @AppStorage("reminderEnabled") private var reminderEnabled = false
     @AppStorage("reminderHour") private var reminderHour = 19
     @AppStorage("reminderMinute") private var reminderMinute = 0
@@ -87,6 +91,24 @@ struct SettingsView: View {
 
                         Toggle("", isOn: $showFurigana)
                             .toggleSound(showFurigana)
+<<<<<<< HEAD
+                            .labelsHidden()
+                            .tint(.primary)
+                    }
+
+                    Divider()
+
+                    HStack {
+                        Text("Sound effects")
+                            .font(.body)
+                            .foregroundColor(.primary)
+
+                        Spacer()
+
+                        Toggle("", isOn: $soundEffectsEnabled)
+                            .toggleSound(soundEffectsEnabled)
+=======
+>>>>>>> bbd6fdd (v1.3)
                             .labelsHidden()
                             .tint(.primary)
                     }
@@ -104,6 +126,31 @@ struct SettingsView: View {
                             .toggleSound(soundEffectsEnabled)
                             .labelsHidden()
                             .tint(.primary)
+                    }
+
+                    Divider()
+
+                    VStack(alignment: .leading, spacing: 4) {
+                        HStack {
+                            Text("Review retention")
+                                .font(.body)
+                                .foregroundColor(.primary)
+
+                            Spacer()
+
+                            Picker("Review retention", selection: $reviewRetention) {
+                                Text("80%").tag(80)
+                                Text("85%").tag(85)
+                                Text("90%").tag(90)
+                                Text("95%").tag(95)
+                            }
+                            .pickerStyle(.menu)
+                            .selectSound(on: reviewRetention)
+                        }
+
+                        Text("How much you aim to remember. Higher means more frequent reviews.")
+                            .font(.caption)
+                            .foregroundColor(.secondary)
                     }
 
                     Divider()

@@ -94,6 +94,114 @@ struct HomeView: View {
                     }
                     .buttonStyle(.pressable)
                     .tapSound(.press)
+<<<<<<< HEAD
+=======
+
+                    NavigationLink {
+                        ReadingView()
+                    } label: {
+                        HStack(spacing: 12) {
+                            Text("読む")
+                                .font(.title3.weight(.semibold))
+                                .foregroundColor(.primary)
+                                .frame(width: 48, height: 48)
+                                .background(Color.primary.opacity(0.06), in: RoundedRectangle(cornerRadius: 6))
+
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text("Reading")
+                                    .font(.subheadline.weight(.medium))
+                                    .foregroundColor(.primary)
+                                Text("Graded passages with furigana and questions")
+                                    .font(.caption)
+                                    .foregroundColor(.secondary)
+                            }
+
+                            Spacer()
+
+                            Image(systemName: "chevron.right")
+                                .font(.caption.weight(.semibold))
+                                .foregroundColor(.secondary)
+                        }
+                        .padding(12)
+                        .overlay(
+                            RoundedRectangle(cornerRadius: 6)
+                                .stroke(Color.primary.opacity(0.2), lineWidth: 1)
+                        )
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.pressable)
+                    .tapSound(.press)
+
+                    NavigationLink {
+                        SentenceBuildingView()
+                    } label: {
+                        HStack(spacing: 12) {
+                            Text("文")
+                                .font(.title3.weight(.semibold))
+                                .foregroundColor(.primary)
+                                .frame(width: 48, height: 48)
+                                .background(Color.primary.opacity(0.06), in: RoundedRectangle(cornerRadius: 6))
+
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text("Sentences")
+                                    .font(.subheadline.weight(.medium))
+                                    .foregroundColor(.primary)
+                                Text("Word order and particle drills")
+                                    .font(.caption)
+                                    .foregroundColor(.secondary)
+                            }
+
+                            Spacer()
+
+                            Image(systemName: "chevron.right")
+                                .font(.caption.weight(.semibold))
+                                .foregroundColor(.secondary)
+                        }
+                        .padding(12)
+                        .overlay(
+                            RoundedRectangle(cornerRadius: 6)
+                                .stroke(Color.primary.opacity(0.2), lineWidth: 1)
+                        )
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.pressable)
+                    .tapSound(.press)
+
+                    NavigationLink {
+                        ConjugationView()
+                    } label: {
+                        HStack(spacing: 12) {
+                            Text("活用")
+                                .font(.title3.weight(.semibold))
+                                .foregroundColor(.primary)
+                                .frame(width: 48, height: 48)
+                                .background(Color.primary.opacity(0.06), in: RoundedRectangle(cornerRadius: 6))
+
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text("Conjugation")
+                                    .font(.subheadline.weight(.medium))
+                                    .foregroundColor(.primary)
+                                Text("て, ない, past, potential and more")
+                                    .font(.caption)
+                                    .foregroundColor(.secondary)
+                            }
+
+                            Spacer()
+
+                            Image(systemName: "chevron.right")
+                                .font(.caption.weight(.semibold))
+                                .foregroundColor(.secondary)
+                        }
+                        .padding(12)
+                        .overlay(
+                            RoundedRectangle(cornerRadius: 6)
+                                .stroke(Color.primary.opacity(0.2), lineWidth: 1)
+                        )
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.pressable)
+                    .tapSound(.press)
+>>>>>>> bbd6fdd (v1.3)
 
                     if let wordOfDay {
                         Text("Word of the day")
@@ -235,14 +343,7 @@ struct HomeView: View {
 
     private var reviewButton: some View {
         NavigationLink {
-            QuizView {
-                QuizBuilder.makeReviewQuiz(
-                    dueIDs: reviews.dueIDs,
-                    vocabulary: VocabularyLoader.loadAll(),
-                    kanji: KanjiLoader.loadAll(),
-                    grammar: GrammarLoader.loadAll()
-                )
-            }
+            ReviewSessionView()
         } label: {
             HStack(spacing: 8) {
                 Image("icon-review")

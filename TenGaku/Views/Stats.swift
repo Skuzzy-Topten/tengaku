@@ -144,8 +144,8 @@ struct StatsView: View {
 
     private var boxCounts: [Int] {
         var counts = Array(repeating: 0, count: 6)
-        for item in reviews.items.values where item.box >= 0 && item.box < counts.count {
-            counts[item.box] += 1
+        for item in reviews.items.values {
+            counts[min(max(item.stage, 0), counts.count - 1)] += 1
         }
         return counts
     }
@@ -278,7 +278,7 @@ struct StatsView: View {
 
     /// Leitner box → the review interval that box represents.
     private func boxLabel(_ box: Int) -> String {
-        ["New", "1d", "3d", "7d", "16d", "30d"][min(box, 5)]
+        ["Learn", "1–2d", "3–6d", "1–2w", "2–6w", "6w+"][min(box, 5)]
     }
 }
 

@@ -68,6 +68,48 @@ TenGaku is an iOS app for learning Japanese from **JLPT N5 to N1**: vocabulary, 
   - A progress card shows "X of Y unlocked" and when the next unlock comes
   - **Unlock with a quick test**: 10 questions from the level; 8 or more right opens every conversation in it
 
+<<<<<<< HEAD
+=======
+## 7b. Conjugation drills
+- **Conjugation** card on Home (活用)
+- **Verbs**: ます, ない, て, past (た), past negative, potential, passive, causative, volitional, ば-conditional, command
+- **Adjectives** (い and な): negative, past, past negative, て-form, adverb — including いい → よくない
+- Setup: level, verbs / adjectives / both, which forms to drill, and a live **cheat sheet** (書く, 食べる, する, 来る, 高い, いい, 静か)
+- **Choose** mode with realistic wrong options (帰て, 食べって, きれいくない…) or **Type** mode in hiragana (kana and kanji both accepted)
+- After each answer: the correct form, its reading, the rule ("う-verb ending in く: く → いて") and audio
+- Verb groups detected automatically, with a built-in list of う-verb exceptions (帰る, 入る, 走る, 知る, 切る…) and irregulars (する, 来る, 行く, ある, くださる…)
+- Optional `"group"` field in vocabulary data to override a verb's group
+- Mistakes go into reviews (each word + form is tracked separately); drills don't count toward learned goals
+
+## 7c. Reading practice
+- **読む Reading** card on Home
+- Graded passages per level, loaded from `n5_reading.json` … `n1_reading.json` (4 sample N5 passages included; format in `Data/Reading/READING_FORMAT.txt`)
+- **Level** and **Topic** filters; cards show length, question count and a ✓ when done
+- **Passage page**:
+  - Text with **furigana** above each kanji (toggle), flowing as a paragraph
+  - **Tap any word** for a lookup card: dictionary form, reading, meaning, level, audio and **bookmark**
+  - Words you've already learned get a faint green underline
+  - **Translation** toggle shows English under each sentence
+  - **Listen** reads the passage aloud, highlighting each sentence
+- **Comprehension questions** (JLPT style) with shuffled options, sounds and haptics
+  - After answering: an explanation and **"Show where it says this"**, which scrolls up and highlights the sentence
+  - Score card, confetti for a perfect score, and **Try again**
+- Finishing the questions marks the passage done (counts toward your streak)
+
+## 7d. Sentence building
+- **文 Sentences** card on Home, with a Level picker
+- **Word order**: see the English, then **drag or tap** the pieces (私は, 毎朝, コーヒーを, 飲みます。) into order
+  - Drag to reorder inside the answer, drag back out or tap to remove
+  - Furigana on every piece, Clear / Check, audio after checking
+  - Other natural word orders are accepted (毎朝私は… as well as 私は毎朝…)
+  - Shake on a wrong answer, the correct sentence shown, score and confetti at the end
+- **Particles**: fill the blank in 図書館（　）本を読みます with は / が / を / に / で / へ / と / も
+  - Choose which particles to drill, with a cheat sheet of their uses
+  - Only one correct option is ever shown (へ and に are never both offered when both fit)
+  - After answering: the full sentence, why that particle is used, and audio
+- Data in `Data/Sentences/n5_sentences.json` … `n1_sentences.json` (20 sample N5 sentences included)
+
+>>>>>>> bbd6fdd (v1.3)
 ## 8. Quizzes & study
 - **Question types**: Japanese → English, English → Japanese, **listening** (hear and choose the meaning), **fill in the blank** (grammar) and **writing** (kanji)
 - Quizzes for vocabulary, grammar, kanji, kana, reviews, today's session and conversation unlock tests
@@ -76,9 +118,23 @@ TenGaku is an iOS app for learning Japanese from **JLPT N5 to N1**: vocabulary, 
 - Confetti for a perfect first try
 - Right answers mark the item as learned
 
+<<<<<<< HEAD
 ## 9. Spaced review
 - Every studied item goes into a **review queue**
 - Reviews are spaced out at **0, 1, 3, 7, 16 and 30 days**; a wrong answer sends the item back to the start
+=======
+## 9. Spaced review (FSRS)
+- Every studied item goes into a **review queue**, scheduled with **FSRS**, the modern algorithm used by Anki
+- **Review screen** with a **Flashcards / Quiz** switch (the choice is remembered)
+- **Flashcards**: see the front, tap to flip (with audio), then rate **Again · Hard · Good · Easy**; each button shows when the card comes back
+  - Swipe right for Good, left for Again
+  - Again cards come back later in the same session
+  - Summary of your ratings at the end, with confetti
+- Quiz answers count as Good (right) or Again (wrong)
+- Intervals grow beyond a month for well-known items, up to years
+- **Review retention** setting (80–95%) in Settings
+- Existing review progress converts automatically
+>>>>>>> bbd6fdd (v1.3)
 - The due count appears on Home and the Progress page
 
 ## 10. Calendar, goals & streaks

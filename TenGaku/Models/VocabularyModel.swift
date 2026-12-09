@@ -9,6 +9,8 @@ struct VocabularyItem: Codable, Identifiable {
     let english: String
     let type: String
     let tier: String
+    /// Optional verb group override: "godan", "ichidan", "suru" or "kuru".
+    var group: String? = nil
 }
 
 struct VocabularyData: Codable {
