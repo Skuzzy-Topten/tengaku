@@ -465,7 +465,7 @@ struct FlashcardReviewView: View {
     }
 
     /// "10m", "3d", "2mo", "1.5y".
-    static func shortInterval(_ date: Date) -> String {
+    nonisolated static func shortInterval(_ date: Date) -> String {
         let seconds = date.timeIntervalSinceNow
         if seconds < 3_600 { return "\(max(Int(seconds / 60), 1))m" }
         if seconds < 86_400 { return "\(Int(seconds / 3_600))h" }

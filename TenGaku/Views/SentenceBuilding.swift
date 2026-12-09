@@ -272,7 +272,7 @@ struct WordOrderView: View {
                         .onTapGesture { remove(id) }
                         .draggable(String(id)) { chipLabel(piece, state: .normal) }
                         .dropDestination(for: String.self) { items, _ in
-                            move(items, before: id)
+                            return move(items, before: id)
                         }
                 }
             }

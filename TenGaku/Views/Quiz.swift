@@ -143,10 +143,7 @@ struct QuizView: View {
                 }
                 .buttonStyle(.pressable)
                 .transition(.move(edge: .bottom).combined(with: .opacity))
-<<<<<<< HEAD
-=======
                 .id(nextButtonID)
->>>>>>> bbd6fdd (v1.3)
             }
         }
         .padding()
@@ -593,13 +590,10 @@ struct QuizView: View {
         withAnimation(.snappy(duration: 0.3)) {
             selected = option
         }
-<<<<<<< HEAD
-=======
         if let speech = question.answerSpeech {
             // Let the result sound play first, then read the correct form.
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.45) { Speaker.speak(speech) }
         }
->>>>>>> bbd6fdd (v1.3)
         if correct {
             score += 1
             SoundEffects.play(.correct)
@@ -624,10 +618,7 @@ struct QuizView: View {
                 index += 1
                 SoundEffects.play(.swish)
                 selected = nil
-<<<<<<< HEAD
-=======
                 typed = ""
->>>>>>> bbd6fdd (v1.3)
                 writing = WritingProgress()
             }
         }

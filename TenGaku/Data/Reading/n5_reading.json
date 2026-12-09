@@ -120,6 +120,673 @@
           "options": ["駅", "家", "学校", "公園"], "answer": 0, "sentence": 3,
           "explanation": "駅まで means \"as far as the station\"." }
       ]
+    },
+    {
+      "id": "n5-r005",
+      "title": "My family",
+      "title_japanese": "私の家族",
+      "topic": "Family",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "私", "r": "わたし"},
+            {"t": "の"},
+            {"t": "家族", "r": "かぞく"},
+            {"t": "は"},
+            {"t": "四人", "r": "よにん"},
+            {"t": "です", "m": "am / is (polite)"},
+            {"t": "。"}
+          ],
+          "english": "There are four people in my family."
+        },
+        {
+          "tokens": [
+            {"t": "父", "r": "ちち"},
+            {"t": "と"},
+            {"t": "母", "r": "はは"},
+            {"t": "と"},
+            {"t": "兄", "r": "あに"},
+            {"t": "と"},
+            {"t": "私", "r": "わたし"},
+            {"t": "です", "m": "am / is (polite)"},
+            {"t": "。"}
+          ],
+          "english": "They are my father, mother, older brother, and me."
+        },
+        {
+          "tokens": [
+            {"t": "父", "r": "ちち"},
+            {"t": "は"},
+            {"t": "会社", "r": "かいしゃ"},
+            {"t": "で"},
+            {"t": "働きます", "r": "はたらきます", "l": "働く"},
+            {"t": "。"}
+          ],
+          "english": "My father works at a company."
+        },
+        {
+          "tokens": [
+            {"t": "母", "r": "はは"},
+            {"t": "は"},
+            {"t": "家", "r": "いえ"},
+            {"t": "で"},
+            {"t": "料理", "r": "りょうり"},
+            {"t": "を"},
+            {"t": "します", "l": "する"},
+            {"t": "。"}
+          ],
+          "english": "My mother cooks at home."
+        },
+        {
+          "tokens": [
+            {"t": "兄", "r": "あに"},
+            {"t": "は"},
+            {"t": "大学", "r": "だいがく"},
+            {"t": "の"},
+            {"t": "学生", "r": "がくせい"},
+            {"t": "です", "m": "is (polite)"},
+            {"t": "。"}
+          ],
+          "english": "My older brother is a university student."
+        },
+        {
+          "tokens": [
+            {"t": "日曜日", "r": "にちようび"},
+            {"t": "は"},
+            {"t": "家族", "r": "かぞく"},
+            {"t": "で"},
+            {"t": "ご飯", "r": "ごはん"},
+            {"t": "を"},
+            {"t": "食べます", "r": "たべます", "l": "食べる"},
+            {"t": "。"}
+          ],
+          "english": "On Sundays, my family eats together."
+        }
+      ],
+      "questions": [
+        {
+          "question": "私の家族は何人ですか。",
+          "question_reading": "わたしのかぞくはなんにんですか。",
+          "question_english": "How many people are in my family?",
+          "options": ["三人", "四人", "五人", "六人"],
+          "answer": 1,
+          "sentence": 0
+        },
+        {
+          "question": "父はどこで働きますか。",
+          "question_reading": "ちちはどこではたらきますか。",
+          "question_english": "Where does my father work?",
+          "options": ["学校", "病院", "会社", "家"],
+          "answer": 2,
+          "sentence": 2
+        },
+        {
+          "question": "日曜日に家族は何をしますか。",
+          "question_reading": "にちようびにかぞくはなにをしますか。",
+          "question_english": "What does the family do on Sundays?",
+          "options": [
+            "映画を見ます",
+            "ご飯を食べます",
+            "公園へ行きます",
+            "買い物をします"
+          ],
+          "answer": 1,
+          "sentence": 5
+        }
+      ]
+    },
+    {
+      "id": "n5-r006",
+      "title": "At the supermarket",
+      "title_japanese": "スーパーで",
+      "topic": "Shopping",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "今日", "r": "きょう"},
+            {"t": "は"},
+            {"t": "母", "r": "はは"},
+            {"t": "と"},
+            {"t": "スーパー", "m": "supermarket"},
+            {"t": "へ"},
+            {"t": "行きます", "r": "いきます", "l": "行く"},
+            {"t": "。"}
+          ],
+          "english": "Today I am going to the supermarket with my mother."
+        },
+        {
+          "tokens": [
+            {"t": "スーパー", "m": "supermarket"},
+            {"t": "で"},
+            {"t": "野菜", "r": "やさい"},
+            {"t": "と"},
+            {"t": "果物", "r": "くだもの"},
+            {"t": "を"},
+            {"t": "買います", "r": "かいます", "l": "買う"},
+            {"t": "。"}
+          ],
+          "english": "We buy vegetables and fruit at the supermarket."
+        },
+        {
+          "tokens": [
+            {"t": "りんご", "m": "apple"},
+            {"t": "は"},
+            {"t": "一つ", "r": "ひとつ"},
+            {"t": "百円", "r": "ひゃくえん"},
+            {"t": "です", "m": "is (polite)"},
+            {"t": "。"}
+          ],
+          "english": "One apple costs 100 yen."
+        },
+        {
+          "tokens": [
+            {"t": "私", "r": "わたし"},
+            {"t": "は"},
+            {"t": "りんご", "m": "apple"},
+            {"t": "を"},
+            {"t": "三つ", "r": "みっつ"},
+            {"t": "買いました", "r": "かいました", "l": "買う"},
+            {"t": "。"}
+          ],
+          "english": "I bought three apples."
+        },
+        {
+          "tokens": [
+            {"t": "母", "r": "はは"},
+            {"t": "は"},
+            {"t": "牛乳", "r": "ぎゅうにゅう"},
+            {"t": "と"},
+            {"t": "パン", "m": "bread"},
+            {"t": "を"},
+            {"t": "買いました", "r": "かいました", "l": "買う"},
+            {"t": "。"}
+          ],
+          "english": "My mother bought milk and bread."
+        },
+        {
+          "tokens": [
+            {"t": "全部", "r": "ぜんぶ"},
+            {"t": "で"},
+            {"t": "千円", "r": "せんえん"},
+            {"t": "でした", "m": "was (polite)"},
+            {"t": "。"}
+          ],
+          "english": "The total was 1,000 yen."
+        }
+      ],
+      "questions": [
+        {
+          "question": "だれとスーパーへ行きますか。",
+          "question_reading": "だれとスーパーへいきますか。",
+          "question_english": "Who does the speaker go to the supermarket with?",
+          "options": ["父", "母", "兄", "友達"],
+          "answer": 1,
+          "sentence": 0
+        },
+        {
+          "question": "りんごをいくつ買いましたか。",
+          "question_reading": "りんごをいくつかいましたか。",
+          "question_english": "How many apples did the speaker buy?",
+          "options": ["一つ", "二つ", "三つ", "四つ"],
+          "answer": 2,
+          "sentence": 3
+        },
+        {
+          "question": "全部でいくらでしたか。",
+          "question_reading": "ぜんぶでいくらでしたか。",
+          "question_english": "How much was everything in total?",
+          "options": ["五百円", "八百円", "千円", "千五百円"],
+          "answer": 2,
+          "sentence": 5
+        }
+      ]
+    },
+    {
+      "id": "n5-r007",
+      "title": "My Japanese teacher",
+      "title_japanese": "私の日本語の先生",
+      "topic": "School",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "私", "r": "わたし"},
+            {"t": "は"},
+            {"t": "日本語", "r": "にほんご"},
+            {"t": "を"},
+            {"t": "勉強しています", "r": "べんきょうしています", "l": "勉強する"},
+            {"t": "。"}
+          ],
+          "english": "I am studying Japanese."
+        },
+        {
+          "tokens": [
+            {"t": "先生", "r": "せんせい"},
+            {"t": "は"},
+            {"t": "とても"},
+            {"t": "親切", "r": "しんせつ"},
+            {"t": "です", "m": "is (polite)"},
+            {"t": "。"}
+          ],
+          "english": "My teacher is very kind."
+        },
+        {
+          "tokens": [
+            {"t": "毎日", "r": "まいにち"},
+            {"t": "新しい", "r": "あたらしい"},
+            {"t": "言葉", "r": "ことば"},
+            {"t": "を"},
+            {"t": "教えます", "r": "おしえます", "l": "教える"},
+            {"t": "。"}
+          ],
+          "english": "Every day, the teacher teaches new words."
+        },
+        {
+          "tokens": [
+            {"t": "授業", "r": "じゅぎょう"},
+            {"t": "は"},
+            {"t": "月曜日", "r": "げつようび"},
+            {"t": "から"},
+            {"t": "金曜日", "r": "きんようび"},
+            {"t": "まで"},
+            {"t": "あります", "l": "ある"},
+            {"t": "。"}
+          ],
+          "english": "Classes are held from Monday to Friday."
+        },
+        {
+          "tokens": [
+            {"t": "授業", "r": "じゅぎょう"},
+            {"t": "の"},
+            {"t": "後", "r": "あと"},
+            {"t": "で"},
+            {"t": "友達", "r": "ともだち"},
+            {"t": "と"},
+            {"t": "日本語", "r": "にほんご"},
+            {"t": "を"},
+            {"t": "話します", "r": "はなします", "l": "話す"},
+            {"t": "。"}
+          ],
+          "english": "After class, I speak Japanese with my friends."
+        },
+        {
+          "tokens": [
+            {"t": "日本語", "r": "にほんご"},
+            {"t": "は"},
+            {"t": "少し", "r": "すこし"},
+            {"t": "難しい", "r": "むずかしい"},
+            {"t": "ですが"},
+            {"t": "、"},
+            {"t": "とても"},
+            {"t": "楽しい", "r": "たのしい"},
+            {"t": "です", "m": "is (polite)"},
+            {"t": "。"}
+          ],
+          "english": "Japanese is a little difficult, but very fun."
+        }
+      ],
+      "questions": [
+        {
+          "question": "先生はどんな人ですか。",
+          "question_reading": "せんせいはどんなひとですか。",
+          "question_english": "What kind of person is the teacher?",
+          "options": ["親切な人", "厳しい人", "忙しい人", "静かな人"],
+          "answer": 0,
+          "sentence": 1
+        },
+        {
+          "question": "授業はいつありますか。",
+          "question_reading": "じゅぎょうはいつありますか。",
+          "question_english": "When are the classes held?",
+          "options": [
+            "土曜日と日曜日",
+            "月曜日から金曜日",
+            "月曜日だけ",
+            "日曜日だけ"
+          ],
+          "answer": 1,
+          "sentence": 3
+        },
+        {
+          "question": "授業の後で何をしますか。",
+          "question_reading": "じゅぎょうのあとでなにをしますか。",
+          "question_english": "What does the speaker do after class?",
+          "options": [
+            "家へ帰ります",
+            "本を読みます",
+            "友達と日本語を話します",
+            "先生と昼ご飯を食べます"
+          ],
+          "answer": 2,
+          "sentence": 4
+        }
+      ]
+    },
+    {
+      "id": "n5-r008",
+      "title": "A trip to Kyoto",
+      "title_japanese": "京都への旅行",
+      "topic": "Travel",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "先週", "r": "せんしゅう"},
+            {"t": "、"},
+            {"t": "家族", "r": "かぞく"},
+            {"t": "と"},
+            {"t": "京都", "r": "きょうと"},
+            {"t": "へ"},
+            {"t": "行きました", "r": "いきました", "l": "行く"},
+            {"t": "。"}
+          ],
+          "english": "Last week, I went to Kyoto with my family."
+        },
+        {
+          "tokens": [
+            {"t": "新幹線", "r": "しんかんせん"},
+            {"t": "で"},
+            {"t": "二時間", "r": "にじかん"},
+            {"t": "かかりました", "l": "かかる"},
+            {"t": "。"}
+          ],
+          "english": "It took two hours by bullet train."
+        },
+        {
+          "tokens": [
+            {"t": "京都", "r": "きょうと"},
+            {"t": "は"},
+            {"t": "とても"},
+            {"t": "きれいな"},
+            {"t": "町", "r": "まち"},
+            {"t": "です", "m": "is (polite)"},
+            {"t": "。"}
+          ],
+          "english": "Kyoto is a very beautiful city."
+        },
+        {
+          "tokens": [
+            {"t": "古い", "r": "ふるい"},
+            {"t": "お寺", "r": "おてら"},
+            {"t": "を"},
+            {"t": "見ました", "r": "みました", "l": "見る"},
+            {"t": "。"}
+          ],
+          "english": "I saw an old temple."
+        },
+        {
+          "tokens": [
+            {"t": "昼", "r": "ひる"},
+            {"t": "に"},
+            {"t": "有名な", "r": "ゆうめいな"},
+            {"t": "店", "r": "みせ"},
+            {"t": "で"},
+            {"t": "そば", "m": "soba noodles"},
+            {"t": "を"},
+            {"t": "食べました", "r": "たべました", "l": "食べる"},
+            {"t": "。"}
+          ],
+          "english": "At noon, I ate soba at a famous restaurant."
+        },
+        {
+          "tokens": [
+            {"t": "また"},
+            {"t": "京都", "r": "きょうと"},
+            {"t": "へ"},
+            {"t": "行きたい", "r": "いきたい", "l": "行く"},
+            {"t": "です", "m": "want to (polite)"},
+            {"t": "。"}
+          ],
+          "english": "I want to go to Kyoto again."
+        }
+      ],
+      "questions": [
+        {
+          "question": "いつ京都へ行きましたか。",
+          "question_reading": "いつきょうとへいきましたか。",
+          "question_english": "When did the speaker go to Kyoto?",
+          "options": ["昨日", "先週", "先月", "今日"],
+          "answer": 1,
+          "sentence": 0
+        },
+        {
+          "question": "京都まで何で行きましたか。",
+          "question_reading": "きょうとまでなにでいきましたか。",
+          "question_english": "How did the speaker travel to Kyoto?",
+          "options": ["バス", "飛行機", "新幹線", "電車"],
+          "answer": 2,
+          "sentence": 1
+        },
+        {
+          "question": "昼に何を食べましたか。",
+          "question_reading": "ひるになにをたべましたか。",
+          "question_english": "What did the speaker eat at noon?",
+          "options": ["ラーメン", "すし", "そば", "うどん"],
+          "answer": 2,
+          "sentence": 4
+        }
+      ]
+    },
+    {
+      "id": "n5-r009",
+      "title": "At the restaurant",
+      "title_japanese": "レストランで",
+      "topic": "Food",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "昨日", "r": "きのう"},
+            {"t": "、"},
+            {"t": "友達", "r": "ともだち"},
+            {"t": "と"},
+            {"t": "レストラン", "m": "restaurant"},
+            {"t": "へ"},
+            {"t": "行きました", "r": "いきました", "l": "行く"},
+            {"t": "。"}
+          ],
+          "english": "Yesterday, I went to a restaurant with my friend."
+        },
+        {
+          "tokens": [
+            {"t": "レストラン", "m": "restaurant"},
+            {"t": "は"},
+            {"t": "駅", "r": "えき"},
+            {"t": "の"},
+            {"t": "近く", "r": "ちかく"},
+            {"t": "に"},
+            {"t": "あります", "l": "ある"},
+            {"t": "。"}
+          ],
+          "english": "The restaurant is near the station."
+        },
+        {
+          "tokens": [
+            {"t": "私", "r": "わたし"},
+            {"t": "は"},
+            {"t": "カレー", "m": "curry"},
+            {"t": "を"},
+            {"t": "食べました", "r": "たべました", "l": "食べる"},
+            {"t": "。"}
+          ],
+          "english": "I ate curry."
+        },
+        {
+          "tokens": [
+            {"t": "友達", "r": "ともだち"},
+            {"t": "は"},
+            {"t": "ハンバーガー", "m": "hamburger"},
+            {"t": "を"},
+            {"t": "食べました", "r": "たべました", "l": "食べる"},
+            {"t": "。"}
+          ],
+          "english": "My friend ate a hamburger."
+        },
+        {
+          "tokens": [
+            {"t": "カレー", "m": "curry"},
+            {"t": "は"},
+            {"t": "少し", "r": "すこし"},
+            {"t": "辛かった", "r": "からかった", "l": "辛い"},
+            {"t": "ですが"},
+            {"t": "、"},
+            {"t": "おいしかった", "r": "おいしかった", "l": "おいしい"},
+            {"t": "です", "m": "(polite ending)"},
+            {"t": "。"}
+          ],
+          "english": "The curry was a little spicy, but delicious."
+        },
+        {
+          "tokens": [
+            {"t": "二人", "r": "ふたり"},
+            {"t": "で"},
+            {"t": "三千円", "r": "さんぜんえん"},
+            {"t": "払いました", "r": "はらいました", "l": "払う"},
+            {"t": "。"}
+          ],
+          "english": "The two of us paid 3,000 yen."
+        }
+      ],
+      "questions": [
+        {
+          "question": "だれとレストランへ行きましたか。",
+          "question_reading": "だれとレストランへいきましたか。",
+          "question_english": "Who did the speaker go to the restaurant with?",
+          "options": ["家族", "先生", "友達", "兄"],
+          "answer": 2,
+          "sentence": 0
+        },
+        {
+          "question": "友達は何を食べましたか。",
+          "question_reading": "ともだちはなにをたべましたか。",
+          "question_english": "What did the friend eat?",
+          "options": ["カレー", "ハンバーガー", "ラーメン", "そば"],
+          "answer": 1,
+          "sentence": 3
+        },
+        {
+          "question": "カレーはどうでしたか。",
+          "question_reading": "カレーはどうでしたか。",
+          "question_english": "How was the curry?",
+          "options": [
+            "辛くておいしかった",
+            "甘くておいしかった",
+            "辛くてまずかった",
+            "冷たくてまずかった"
+          ],
+          "answer": 0,
+          "sentence": 4
+        }
+      ]
+    },
+    {
+      "id": "n5-r010",
+      "title": "My weekend plans",
+      "title_japanese": "週末の予定",
+      "topic": "Free time",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "今週", "r": "こんしゅう"},
+            {"t": "の"},
+            {"t": "土曜日", "r": "どようび"},
+            {"t": "は"},
+            {"t": "休み", "r": "やすみ"},
+            {"t": "です", "m": "is (polite)"},
+            {"t": "。"}
+          ],
+          "english": "This Saturday is a day off."
+        },
+        {
+          "tokens": [
+            {"t": "朝", "r": "あさ"},
+            {"t": "は"},
+            {"t": "遅く", "r": "おそく"},
+            {"t": "起きます", "r": "おきます", "l": "起きる"},
+            {"t": "。"}
+          ],
+          "english": "I will wake up late in the morning."
+        },
+        {
+          "tokens": [
+            {"t": "それから"},
+            {"t": "友達", "r": "ともだち"},
+            {"t": "と"},
+            {"t": "映画", "r": "えいが"},
+            {"t": "を"},
+            {"t": "見ます", "r": "みます", "l": "見る"},
+            {"t": "。"}
+          ],
+          "english": "After that, I will watch a movie with my friend."
+        },
+        {
+          "tokens": [
+            {"t": "映画", "r": "えいが"},
+            {"t": "の"},
+            {"t": "後", "r": "あと"},
+            {"t": "で"},
+            {"t": "喫茶店", "r": "きっさてん"},
+            {"t": "へ"},
+            {"t": "行きます", "r": "いきます", "l": "行く"},
+            {"t": "。"}
+          ],
+          "english": "After the movie, we will go to a café."
+        },
+        {
+          "tokens": [
+            {"t": "喫茶店", "r": "きっさてん"},
+            {"t": "で"},
+            {"t": "ケーキ", "m": "cake"},
+            {"t": "と"},
+            {"t": "コーヒー"},
+            {"t": "を"},
+            {"t": "飲みます", "r": "のみます", "l": "飲む"},
+            {"t": "。"}
+          ],
+          "english": "At the café, I will have cake and coffee."
+        },
+        {
+          "tokens": [
+            {"t": "日曜日", "r": "にちようび"},
+            {"t": "は"},
+            {"t": "家", "r": "いえ"},
+            {"t": "で"},
+            {"t": "本", "r": "ほん"},
+            {"t": "を"},
+            {"t": "読みます", "r": "よみます", "l": "読む"},
+            {"t": "。"}
+          ],
+          "english": "On Sunday, I will read a book at home."
+        }
+      ],
+      "questions": [
+        {
+          "question": "土曜日は何の日ですか。",
+          "question_reading": "どようびはなんのひですか。",
+          "question_english": "What kind of day is Saturday?",
+          "options": ["学校の日", "仕事の日", "休みの日", "試験の日"],
+          "answer": 2,
+          "sentence": 0
+        },
+        {
+          "question": "映画の後でどこへ行きますか。",
+          "question_reading": "えいがのあとでどこへいきますか。",
+          "question_english": "Where will the speaker go after the movie?",
+          "options": ["図書館", "喫茶店", "学校", "公園"],
+          "answer": 1,
+          "sentence": 3
+        },
+        {
+          "question": "日曜日に何をしますか。",
+          "question_reading": "にちようびになにをしますか。",
+          "question_english": "What will the speaker do on Sunday?",
+          "options": [
+            "映画を見ます",
+            "友達と遊びます",
+            "本を読みます",
+            "買い物をします"
+          ],
+          "answer": 2,
+          "sentence": 5
+        }
+      ]
     }
   ]
 }

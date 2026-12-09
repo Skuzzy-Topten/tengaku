@@ -94,8 +94,6 @@ struct HomeView: View {
                     }
                     .buttonStyle(.pressable)
                     .tapSound(.press)
-<<<<<<< HEAD
-=======
 
                     NavigationLink {
                         ReadingView()
@@ -201,7 +199,6 @@ struct HomeView: View {
                     }
                     .buttonStyle(.pressable)
                     .tapSound(.press)
->>>>>>> bbd6fdd (v1.3)
 
                     if let wordOfDay {
                         Text("Word of the day")

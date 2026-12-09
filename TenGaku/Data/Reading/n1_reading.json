@@ -1,0 +1,1448 @@
+{
+  "level": "N1",
+  "type": "reading",
+  "description": "Advanced JLPT N1 reading passages featuring complex arguments, abstract topics, sophisticated vocabulary, and comprehension questions.",
+  "count": 10,
+  "passages": [
+    {
+      "id": "n1-r001",
+      "title": "The Meaning of Progress",
+      "title_japanese": "進歩の意味",
+      "topic": "Society and Philosophy",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "技術", "r": "ぎじゅつ", "m": "technology", "l": "技術"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "進歩", "r": "しんぽ", "m": "progress", "l": "進歩"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "必ずしも", "r": "かならずしも", "m": "not necessarily", "l": "必ずしも"},
+            {"t": "人間", "r": "にんげん", "m": "human beings", "l": "人間"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "幸福", "r": "こうふく", "m": "happiness", "l": "幸福"},
+            {"t": "に", "r": "に", "m": "to", "l": "に"},
+            {"t": "直結する", "r": "ちょっけつする", "m": "to be directly connected", "l": "直結する"},
+            {"t": "わけではない", "r": "わけではない", "m": "does not necessarily mean", "l": "わけではない"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "Technological progress does not necessarily translate directly into human happiness."
+        },
+        {
+          "tokens": [
+            {"t": "生活", "r": "せいかつ", "m": "daily life", "l": "生活"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "便利", "r": "べんり", "m": "convenient", "l": "便利"},
+            {"t": "になる", "r": "になる", "m": "to become", "l": "なる"},
+            {"t": "一方", "r": "いっぽう", "m": "on the other hand", "l": "一方"},
+            {"t": "で", "r": "で", "m": "at the same time", "l": "で"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "新たな", "r": "あらたな", "m": "new", "l": "新た"},
+            {"t": "不安", "r": "ふあん", "m": "anxiety", "l": "不安"},
+            {"t": "や", "r": "や", "m": "and", "l": "や"},
+            {"t": "負担", "r": "ふたん", "m": "burden", "l": "負担"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "生じる", "r": "しょうじる", "m": "to arise", "l": "生じる"},
+            {"t": "こと", "r": "こと", "m": "the fact that", "l": "こと"},
+            {"t": "も", "r": "も", "m": "also", "l": "も"},
+            {"t": "ある", "r": "ある", "m": "to exist", "l": "ある"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "While daily life becomes more convenient, new anxieties and burdens can also arise."
+        },
+        {
+          "tokens": [
+            {"t": "例えば", "r": "たとえば", "m": "for example", "l": "例えば"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "情報", "r": "じょうほう", "m": "information", "l": "情報"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "瞬時に", "r": "しゅんじに", "m": "instantly", "l": "瞬時に"},
+            {"t": "得られる", "r": "えられる", "m": "can obtain", "l": "得る"},
+            {"t": "環境", "r": "かんきょう", "m": "environment", "l": "環境"},
+            {"t": "では", "r": "では", "m": "in", "l": "では"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "情報", "r": "じょうほう", "m": "information", "l": "情報"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "取捨選択", "r": "しゅしゃせんたく", "m": "selection and rejection", "l": "取捨選択"},
+            {"t": "そのもの", "r": "そのもの", "m": "the act itself", "l": "そのもの"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "負担", "r": "ふたん", "m": "burden", "l": "負担"},
+            {"t": "となる", "r": "となる", "m": "to become", "l": "なる"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "For example, in an environment where information can be obtained instantly, the act of selecting and rejecting information itself becomes a burden."
+        },
+        {
+          "tokens": [
+            {"t": "したがって", "r": "したがって", "m": "therefore", "l": "したがって"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "進歩", "r": "しんぽ", "m": "progress", "l": "進歩"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "評価する", "r": "ひょうかする", "m": "to evaluate", "l": "評価する"},
+            {"t": "際", "r": "さい", "m": "when", "l": "際"},
+            {"t": "には", "r": "には", "m": "in the case of", "l": "には"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "利便性", "r": "りべんせい", "m": "convenience", "l": "利便性"},
+            {"t": "だけでなく", "r": "だけでなく", "m": "not only", "l": "だけでなく"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "人間", "r": "にんげん", "m": "human beings", "l": "人間"},
+            {"t": "に", "r": "に", "m": "to", "l": "に"},
+            {"t": "及ぼす", "r": "およぼす", "m": "to exert; to have an effect on", "l": "及ぼす"},
+            {"t": "影響", "r": "えいきょう", "m": "influence", "l": "影響"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "多角的に", "r": "たかくてきに", "m": "from multiple perspectives", "l": "多角的"},
+            {"t": "検討する", "r": "けんとうする", "m": "to examine", "l": "検討する"},
+            {"t": "必要", "r": "ひつよう", "m": "necessary", "l": "必要"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "ある", "r": "ある", "m": "there is", "l": "ある"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "Therefore, when evaluating progress, it is necessary to examine not only convenience but also its effects on human beings from multiple perspectives."
+        }
+      ],
+      "questions": [
+        {
+          "question": "筆者によると、技術の進歩について何が言えるか。",
+          "question_reading": "ひっしゃによると、ぎじゅつのしんぽについてなにがいえるか。",
+          "question_english": "According to the author, what can be said about technological progress?",
+          "options": [
+            "人間の幸福に必ずつながる。",
+            "便利さと同時に新たな問題を生むこともある。",
+            "情報を得る機会を減らしている。",
+            "人間の負担をすべて解消する。"
+          ],
+          "answer": 1,
+          "explanation": "技術の進歩は生活を便利にする一方で、不安や負担を生むこともあると述べている。"
+        },
+        {
+          "question": "情報が簡単に得られる環境で、新たな負担となるものは何か。",
+          "question_reading": "じょうほうがかんたんにえられるかんきょうで、あらたなふたんとなるものはなにか。",
+          "question_english": "What becomes a new burden in an environment where information is easily available?",
+          "options": [
+            "情報を保存すること",
+            "情報を取捨選択すること",
+            "情報を作り出すこと",
+            "情報を隠すこと"
+          ],
+          "answer": 1,
+          "explanation": "情報の取捨選択そのものが負担になると説明されている。"
+        },
+        {
+          "question": "筆者が進歩を評価する際に必要だと考えていることは何か。",
+          "question_reading": "ひっしゃがしんぽをひょうかするさいにひつようだとかんがえていることはなにか。",
+          "question_english": "What does the author consider necessary when evaluating progress?",
+          "options": [
+            "経済的な利益だけを見ること",
+            "新しい技術をすべて受け入れること",
+            "多角的な視点から影響を検討すること",
+            "利便性を最優先すること"
+          ],
+          "answer": 2,
+          "explanation": "利便性だけでなく、人間に及ぼす影響を多角的に検討する必要がある。"
+        }
+      ]
+    },
+    {
+      "id": "n1-r002",
+      "title": "The Limits of Objectivity",
+      "title_japanese": "客観性の限界",
+      "topic": "Critical Thinking",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "私たち", "r": "わたしたち", "m": "we", "l": "私たち"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "しばしば", "r": "しばしば", "m": "often", "l": "しばしば"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "客観的", "r": "きゃっかんてき", "m": "objective", "l": "客観的"},
+            {"t": "な", "r": "な", "m": "adjectival particle", "l": "な"},
+            {"t": "判断", "r": "はんだん", "m": "judgment", "l": "判断"},
+            {"t": "こそ", "r": "こそ", "m": "precisely", "l": "こそ"},
+            {"t": "信頼", "r": "しんらい", "m": "trust", "l": "信頼"},
+            {"t": "に", "r": "に", "m": "to", "l": "に"},
+            {"t": "値する", "r": "あたいする", "m": "to be worthy of", "l": "値する"},
+            {"t": "と", "r": "と", "m": "that", "l": "と"},
+            {"t": "考えがちだ", "r": "かんがえがちだ", "m": "tend to think", "l": "考えがち"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "We often tend to believe that objective judgments are precisely the ones worthy of trust."
+        },
+        {
+          "tokens": [
+            {"t": "しかし", "r": "しかし", "m": "however", "l": "しかし"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "何を", "r": "なにを", "m": "what", "l": "何"},
+            {"t": "事実", "r": "じじつ", "m": "fact", "l": "事実"},
+            {"t": "として", "r": "として", "m": "as", "l": "として"},
+            {"t": "扱う", "r": "あつかう", "m": "to treat", "l": "扱う"},
+            {"t": "か", "r": "か", "m": "whether", "l": "か"},
+            {"t": "という", "r": "という", "m": "the question of", "l": "という"},
+            {"t": "選択", "r": "せんたく", "m": "choice", "l": "選択"},
+            {"t": "自体", "r": "じたい", "m": "itself", "l": "自体"},
+            {"t": "に", "r": "に", "m": "in", "l": "に"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "判断する", "r": "はんだんする", "m": "to judge", "l": "判断する"},
+            {"t": "側", "r": "がわ", "m": "the side; the person", "l": "側"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "価値観", "r": "かちかん", "m": "values", "l": "価値観"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "反映される", "r": "はんえいされる", "m": "are reflected", "l": "反映される"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "However, the choice of what to treat as a fact itself reflects the values of the person making the judgment."
+        },
+        {
+          "tokens": [
+            {"t": "つまり", "r": "つまり", "m": "in other words", "l": "つまり"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "客観性", "r": "きゃっかんせい", "m": "objectivity", "l": "客観性"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "完全に", "r": "かんぜんに", "m": "completely", "l": "完全に"},
+            {"t": "排除する", "r": "はいじょする", "m": "to eliminate", "l": "排除する"},
+            {"t": "こと", "r": "こと", "m": "the act of", "l": "こと"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "困難", "r": "こんなん", "m": "difficult", "l": "困難"},
+            {"t": "である", "r": "である", "m": "to be", "l": "である"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "In other words, it is difficult to eliminate subjectivity completely."
+        },
+        {
+          "tokens": [
+            {"t": "重要", "r": "じゅうよう", "m": "important", "l": "重要"},
+            {"t": "なのは", "r": "なのは", "m": "what is important is", "l": "なの"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "自分", "r": "じぶん", "m": "oneself", "l": "自分"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "立場", "r": "たちば", "m": "position; standpoint", "l": "立場"},
+            {"t": "や", "r": "や", "m": "and", "l": "や"},
+            {"t": "前提", "r": "ぜんてい", "m": "assumptions", "l": "前提"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "自覚したうえで", "r": "じかくしたうえで", "m": "after being aware of", "l": "自覚する"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "異なる", "r": "ことなる", "m": "different", "l": "異なる"},
+            {"t": "見解", "r": "けんかい", "m": "opinions", "l": "見解"},
+            {"t": "に", "r": "に", "m": "to", "l": "に"},
+            {"t": "耳を傾ける", "r": "みみをかたむける", "m": "to listen carefully", "l": "耳を傾ける"},
+            {"t": "姿勢", "r": "しせい", "m": "attitude", "l": "姿勢"},
+            {"t": "である", "r": "である", "m": "to be", "l": "である"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "What matters is being aware of one's own standpoint and assumptions, while remaining willing to listen to different perspectives."
+        }
+      ],
+      "questions": [
+        {
+          "question": "筆者が最初に述べている、一般的な考え方は何か。",
+          "question_reading": "ひっしゃがさいしょにのべている、いっぱんてきなかんがえかたはなにか。",
+          "question_english": "What common belief does the author mention at the beginning?",
+          "options": [
+            "主観的な判断ほど信頼できる。",
+            "客観的な判断は信頼に値する。",
+            "事実には価値観が含まれない。",
+            "異なる意見は避けるべきだ。"
+          ],
+          "answer": 1,
+          "explanation": "冒頭では、客観的な判断こそ信頼できると考えがちなことが述べられている。"
+        },
+        {
+          "question": "何を事実として扱うかという選択には、何が反映されるか。",
+          "question_reading": "なにをじじつとしてあつかうかというせんたくには、なにがはんえいされるか。",
+          "question_english": "What is reflected in the choice of what to treat as fact?",
+          "options": [
+            "判断する側の価値観",
+            "社会全体の合意",
+            "科学的な証明だけ",
+            "過去の統計の正確さ"
+          ],
+          "answer": 0,
+          "explanation": "事実の選択自体に、判断する側の価値観が反映されると説明されている。"
+        },
+        {
+          "question": "筆者が重要だと考える態度はどれか。",
+          "question_reading": "ひっしゃがじゅうようだとかんがえるたいどはどれか。",
+          "question_english": "Which attitude does the author consider important?",
+          "options": [
+            "自分の判断を常に正しいと考えること",
+            "主観を完全に排除しようとすること",
+            "自分の前提を自覚し、異なる意見を聞くこと",
+            "価値観の違いを議論から取り除くこと"
+          ],
+          "answer": 2,
+          "explanation": "自分の立場や前提を自覚し、異なる見解に耳を傾ける姿勢が重要だと述べている。"
+        }
+      ]
+    },
+    {
+      "id": "n1-r003",
+      "title": "The Changing Nature of Work",
+      "title_japanese": "仕事のあり方の変化",
+      "topic": "Work and Economy",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "かつて", "r": "かつて", "m": "formerly", "l": "かつて"},
+            {"t": "仕事", "r": "しごと", "m": "work", "l": "仕事"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "評価", "r": "ひょうか", "m": "evaluation", "l": "評価"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "勤務時間", "r": "きんむじかん", "m": "working hours", "l": "勤務時間"},
+            {"t": "や", "r": "や", "m": "and", "l": "や"},
+            {"t": "職場", "r": "しょくば", "m": "workplace", "l": "職場"},
+            {"t": "での", "r": "での", "m": "at", "l": "での"},
+            {"t": "存在感", "r": "そんざいかん", "m": "presence", "l": "存在感"},
+            {"t": "に", "r": "に", "m": "on", "l": "に"},
+            {"t": "左右される", "r": "さゆうされる", "m": "to be influenced", "l": "左右される"},
+            {"t": "傾向", "r": "けいこう", "m": "tendency", "l": "傾向"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "強かった", "r": "つよかった", "m": "was strong", "l": "強い"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "In the past, evaluations of work tended to be strongly influenced by working hours and one's visibility in the workplace."
+        },
+        {
+          "tokens": [
+            {"t": "ところが", "r": "ところが", "m": "however", "l": "ところが"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "働き方", "r": "はたらきかた", "m": "working style", "l": "働き方"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "多様化", "r": "たようか", "m": "diversification", "l": "多様化"},
+            {"t": "に", "r": "に", "m": "with", "l": "に"},
+            {"t": "伴い", "r": "ともない", "m": "along with", "l": "伴う"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "成果", "r": "せいか", "m": "results", "l": "成果"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "どのように", "r": "どのように", "m": "in what way", "l": "どのように"},
+            {"t": "測る", "r": "はかる", "m": "to measure", "l": "測る"},
+            {"t": "か", "r": "か", "m": "whether", "l": "か"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "企業", "r": "きぎょう", "m": "companies", "l": "企業"},
+            {"t": "にとって", "r": "にとって", "m": "for", "l": "にとって"},
+            {"t": "重要", "r": "じゅうよう", "m": "important", "l": "重要"},
+            {"t": "な", "r": "な", "m": "adjectival particle", "l": "な"},
+            {"t": "課題", "r": "かだい", "m": "challenge", "l": "課題"},
+            {"t": "となった", "r": "となった", "m": "became", "l": "なる"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "However, as working styles diversified, how to measure results became an important challenge for companies."
+        },
+        {
+          "tokens": [
+            {"t": "単に", "r": "たんに", "m": "simply", "l": "単に"},
+            {"t": "長時間", "r": "ちょうじかん", "m": "long hours", "l": "長時間"},
+            {"t": "働いた", "r": "はたらいた", "m": "worked", "l": "働く"},
+            {"t": "という", "r": "という", "m": "the fact that", "l": "という"},
+            {"t": "事実", "r": "じじつ", "m": "fact", "l": "事実"},
+            {"t": "だけ", "r": "だけ", "m": "only", "l": "だけ"},
+            {"t": "では", "r": "では", "m": "by", "l": "では"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "仕事", "r": "しごと", "m": "work", "l": "仕事"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "質", "r": "しつ", "m": "quality", "l": "質"},
+            {"t": "や", "r": "や", "m": "and", "l": "や"},
+            {"t": "貢献度", "r": "こうけんど", "m": "level of contribution", "l": "貢献度"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "十分に", "r": "じゅうぶんに", "m": "sufficiently", "l": "十分"},
+            {"t": "把握できない", "r": "はあくできない", "m": "cannot grasp", "l": "把握する"},
+            {"t": "からだ", "r": "からだ", "m": "because", "l": "からだ"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "This is because the quality of work and the level of contribution cannot be adequately understood simply from the fact that someone worked long hours."
+        },
+        {
+          "tokens": [
+            {"t": "今後", "r": "こんご", "m": "from now on", "l": "今後"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "個人", "r": "こじん", "m": "individuals", "l": "個人"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "成果", "r": "せいか", "m": "results", "l": "成果"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "適切に", "r": "てきせつに", "m": "appropriately", "l": "適切"},
+            {"t": "評価する", "r": "ひょうかする", "m": "to evaluate", "l": "評価する"},
+            {"t": "仕組み", "r": "しくみ", "m": "system", "l": "仕組み"},
+            {"t": "と", "r": "と", "m": "and", "l": "と"},
+            {"t": "同時に", "r": "どうじに", "m": "at the same time", "l": "同時に"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "成果", "r": "せいか", "m": "results", "l": "成果"},
+            {"t": "に至る", "r": "にいたる", "m": "leading to", "l": "至る"},
+            {"t": "過程", "r": "かてい", "m": "process", "l": "過程"},
+            {"t": "にも", "r": "にも", "m": "also in", "l": "にも"},
+            {"t": "目を向ける", "r": "めをむける", "m": "to pay attention to", "l": "目を向ける"},
+            {"t": "必要", "r": "ひつよう", "m": "necessary", "l": "必要"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "ある", "r": "ある", "m": "there is", "l": "ある"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "From now on, it will be necessary to establish systems that appropriately evaluate individual results while also paying attention to the process that leads to those results."
+        }
+      ],
+      "questions": [
+        {
+          "question": "以前の仕事の評価は何に左右される傾向があったか。",
+          "question_reading": "いぜんのしごとのひょうかはなににさゆうされるけいこうがあったか。",
+          "question_english": "What tended to influence work evaluations in the past?",
+          "options": [
+            "勤務時間や職場での存在感",
+            "個人の創造性だけ",
+            "仕事の過程と成果の両方",
+            "働く場所の自由度"
+          ],
+          "answer": 0,
+          "explanation": "以前は勤務時間や職場での存在感に左右される傾向が強かった。"
+        },
+        {
+          "question": "企業にとって重要な課題となったことは何か。",
+          "question_reading": "きぎょうにとってじゅうようなかだいとなったことはなにか。",
+          "question_english": "What became an important challenge for companies?",
+          "options": [
+            "勤務時間を一律に短縮すること",
+            "成果をどのように測るかということ",
+            "すべての社員を同じ場所で働かせること",
+            "職場での存在感を高めること"
+          ],
+          "answer": 1,
+          "explanation": "働き方の多様化に伴い、成果の測定方法が重要な課題になった。"
+        },
+        {
+          "question": "筆者が今後必要だと考える評価のあり方はどれか。",
+          "question_reading": "ひっしゃがこんごひつようだとかんがえるひょうかのありかたはどれか。",
+          "question_english": "What kind of evaluation does the author consider necessary in the future?",
+          "options": [
+            "勤務時間だけを基準にする評価",
+            "結果だけを見て過程を無視する評価",
+            "成果とそこに至る過程の両方を見る評価",
+            "職場での発言回数を重視する評価"
+          ],
+          "answer": 2,
+          "explanation": "成果だけでなく、成果に至る過程にも目を向ける必要があると述べている。"
+        }
+      ]
+    },
+    {
+      "id": "n1-r004",
+      "title": "Preserving Cultural Heritage",
+      "title_japanese": "文化遺産を守るということ",
+      "topic": "Culture and History",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "文化遺産", "r": "ぶんかいさん", "m": "cultural heritage", "l": "文化遺産"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "保存", "r": "ほぞん", "m": "preservation", "l": "保存"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "古い", "r": "ふるい", "m": "old", "l": "古い"},
+            {"t": "建物", "r": "たてもの", "m": "buildings", "l": "建物"},
+            {"t": "や", "r": "や", "m": "and", "l": "や"},
+            {"t": "美術品", "r": "びじゅつひん", "m": "works of art", "l": "美術品"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "残す", "r": "のこす", "m": "to preserve", "l": "残す"},
+            {"t": "こと", "r": "こと", "m": "the act of", "l": "こと"},
+            {"t": "だけ", "r": "だけ", "m": "only", "l": "だけ"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "意味する", "r": "いみする", "m": "to mean", "l": "意味する"},
+            {"t": "のではない", "r": "のではない", "m": "does not mean", "l": "のではない"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "Preserving cultural heritage does not simply mean keeping old buildings and works of art."
+        },
+        {
+          "tokens": [
+            {"t": "それら", "r": "それら", "m": "those things", "l": "それら"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "生まれた", "r": "うまれた", "m": "were created", "l": "生まれる"},
+            {"t": "背景", "r": "はいけい", "m": "background", "l": "背景"},
+            {"t": "や", "r": "や", "m": "and", "l": "や"},
+            {"t": "当時", "r": "とうじ", "m": "the period; that time", "l": "当時"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "人々", "r": "ひとびと", "m": "people", "l": "人々"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "価値観", "r": "かちかん", "m": "values", "l": "価値観"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "理解する", "r": "りかいする", "m": "to understand", "l": "理解する"},
+            {"t": "こと", "r": "こと", "m": "the act of", "l": "こと"},
+            {"t": "も", "r": "も", "m": "also", "l": "も"},
+            {"t": "含まれる", "r": "ふくまれる", "m": "is included", "l": "含まれる"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "It also includes understanding the circumstances in which they were created and the values of the people who lived at that time."
+        },
+        {
+          "tokens": [
+            {"t": "ところが", "r": "ところが", "m": "however", "l": "ところが"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "観光", "r": "かんこう", "m": "tourism", "l": "観光"},
+            {"t": "資源", "r": "しげん", "m": "resource", "l": "資源"},
+            {"t": "として", "r": "として", "m": "as", "l": "として"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "価値", "r": "かち", "m": "value", "l": "価値"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "重視される", "r": "じゅうしされる", "m": "is emphasized", "l": "重視する"},
+            {"t": "あまり", "r": "あまり", "m": "so much that", "l": "あまり"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "地域", "r": "ちいき", "m": "region", "l": "地域"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "暮らし", "r": "くらし", "m": "daily life", "l": "暮らし"},
+            {"t": "や", "r": "や", "m": "and", "l": "や"},
+            {"t": "伝統", "r": "でんとう", "m": "traditions", "l": "伝統"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "観光客", "r": "かんこうきゃく", "m": "tourists", "l": "観光客"},
+            {"t": "向け", "r": "むけ", "m": "intended for", "l": "向け"},
+            {"t": "に", "r": "に", "m": "for", "l": "に"},
+            {"t": "変えられてしまう", "r": "かえられてしまう", "m": "end up being changed", "l": "変える"},
+            {"t": "場合", "r": "ばあい", "m": "cases", "l": "場合"},
+            {"t": "も", "r": "も", "m": "also", "l": "も"},
+            {"t": "ある", "r": "ある", "m": "exist", "l": "ある"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "However, when tourism value is emphasized too heavily, local lifestyles and traditions may end up being altered to suit tourists."
+        },
+        {
+          "tokens": [
+            {"t": "遺産", "r": "いさん", "m": "heritage", "l": "遺産"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "未来", "r": "みらい", "m": "the future", "l": "未来"},
+            {"t": "へ", "r": "へ", "m": "toward", "l": "へ"},
+            {"t": "引き継ぐ", "r": "ひきつぐ", "m": "to pass down", "l": "引き継ぐ"},
+            {"t": "ためには", "r": "ためには", "m": "in order to", "l": "ため"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "見た目", "r": "みため", "m": "appearance", "l": "見た目"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "保つ", "r": "たもつ", "m": "to maintain", "l": "保つ"},
+            {"t": "だけでなく", "r": "だけでなく", "m": "not only", "l": "だけでなく"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "地域社会", "r": "ちいきしゃかい", "m": "local community", "l": "地域社会"},
+            {"t": "との", "r": "との", "m": "with", "l": "との"},
+            {"t": "関係", "r": "かんけい", "m": "relationship", "l": "関係"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "維持する", "r": "いじする", "m": "to maintain", "l": "維持する"},
+            {"t": "こと", "r": "こと", "m": "the act of", "l": "こと"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "欠かせない", "r": "かかせない", "m": "indispensable", "l": "欠かせない"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "To pass heritage on to the future, it is essential not only to preserve its appearance but also to maintain its relationship with the local community."
+        }
+      ],
+      "questions": [
+        {
+          "question": "筆者によると、文化遺産の保存には何が含まれるか。",
+          "question_reading": "ひっしゃによると、ぶんかいさんのほぞんにはなにがふくまれるか。",
+          "question_english": "According to the author, what does preserving cultural heritage involve?",
+          "options": [
+            "建物を新しく建て直すこと",
+            "観光客を増やすこと",
+            "創造された背景や当時の価値観を理解すること",
+            "古いものをすべて元の状態に戻すこと"
+          ],
+          "answer": 2,
+          "explanation": "文化遺産が生まれた背景や、当時の人々の価値観を理解することも保存に含まれる。"
+        },
+        {
+          "question": "観光資源としての価値が重視されすぎると、何が起こる可能性があるか。",
+          "question_reading": "かんこうしげんとしてのかちがじゅうしされすぎると、なにがおこるかのうせいがあるか。",
+          "question_english": "What may happen when tourism value is emphasized too much?",
+          "options": [
+            "地域の伝統が観光客向けに変えられる。",
+            "文化遺産の歴史が完全に解明される。",
+            "地域社会の人口が必ず増加する。",
+            "観光客が地域からいなくなる。"
+          ],
+          "answer": 0,
+          "explanation": "地域の暮らしや伝統が観光客向けに変えられてしまう場合がある。"
+        },
+        {
+          "question": "筆者が遺産を未来へ引き継ぐために欠かせないと考えることは何か。",
+          "question_reading": "ひっしゃがいさんをみらいへひきつぐためにかかせないとかんがえることはなにか。",
+          "question_english": "What does the author consider essential for passing heritage on to the future?",
+          "options": [
+            "観光収入を最大化すること",
+            "地域社会との関係を維持すること",
+            "外観を現代風に変えること",
+            "地域住民の生活を観光に合わせること"
+          ],
+          "answer": 1,
+          "explanation": "見た目だけでなく、地域社会との関係を維持することが欠かせないと述べている。"
+        }
+      ]
+    },
+    {
+      "id": "n1-r005",
+      "title": "The Value of Silence",
+      "title_japanese": "沈黙の価値",
+      "topic": "Communication",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "会話", "r": "かいわ", "m": "conversation", "l": "会話"},
+            {"t": "において", "r": "において", "m": "in", "l": "において"},
+            {"t": "沈黙", "r": "ちんもく", "m": "silence", "l": "沈黙"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "しばしば", "r": "しばしば", "m": "often", "l": "しばしば"},
+            {"t": "気まずさ", "r": "きまずさ", "m": "awkwardness", "l": "気まずさ"},
+            {"t": "や", "r": "や", "m": "and", "l": "や"},
+            {"t": "関心", "r": "かんしん", "m": "interest", "l": "関心"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "欠如", "r": "けつじょ", "m": "lack", "l": "欠如"},
+            {"t": "と", "r": "と", "m": "as", "l": "と"},
+            {"t": "結び付けられる", "r": "むすびつけられる", "m": "is associated with", "l": "結び付ける"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "In conversation, silence is often associated with awkwardness or a lack of interest."
+        },
+        {
+          "tokens": [
+            {"t": "だが", "r": "だが", "m": "however", "l": "だが"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "言葉", "r": "ことば", "m": "words", "l": "言葉"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "交わさない", "r": "かわさない", "m": "not exchange", "l": "交わす"},
+            {"t": "時間", "r": "じかん", "m": "time", "l": "時間"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "必ずしも", "r": "かならずしも", "m": "not necessarily", "l": "必ずしも"},
+            {"t": "意味", "r": "いみ", "m": "meaning", "l": "意味"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "ない", "r": "ない", "m": "without", "l": "ない"},
+            {"t": "時間", "r": "じかん", "m": "time", "l": "時間"},
+            {"t": "だ", "r": "だ", "m": "is", "l": "だ"},
+            {"t": "とは限らない", "r": "とはかぎらない", "m": "is not necessarily", "l": "とは限らない"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "However, a period without exchanging words is not necessarily meaningless."
+        },
+        {
+          "tokens": [
+            {"t": "相手", "r": "あいて", "m": "the other person", "l": "相手"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "発言", "r": "はつげん", "m": "remarks", "l": "発言"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "受け止める", "r": "うけとめる", "m": "to take in; to absorb", "l": "受け止める"},
+            {"t": "ため", "r": "ため", "m": "in order to", "l": "ため"},
+            {"t": "に", "r": "に", "m": "for", "l": "に"},
+            {"t": "あえて", "r": "あえて", "m": "deliberately", "l": "あえて"},
+            {"t": "沈黙する", "r": "ちんもくする", "m": "to remain silent", "l": "沈黙する"},
+            {"t": "こと", "r": "こと", "m": "the act of", "l": "こと"},
+            {"t": "も", "r": "も", "m": "also", "l": "も"},
+            {"t": "ある", "r": "ある", "m": "there are", "l": "ある"},
+            {"t": "からだ", "r": "からだ", "m": "because", "l": "からだ"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "This is because people sometimes deliberately remain silent in order to absorb what the other person has said."
+        },
+        {
+          "tokens": [
+            {"t": "沈黙", "r": "ちんもく", "m": "silence", "l": "沈黙"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "避ける", "r": "さける", "m": "to avoid", "l": "避ける"},
+            {"t": "こと", "r": "こと", "m": "the act of", "l": "こと"},
+            {"t": "ばかり", "r": "ばかり", "m": "only", "l": "ばかり"},
+            {"t": "に", "r": "に", "m": "to", "l": "に"},
+            {"t": "気を取られる", "r": "きをとられる", "m": "to be distracted by", "l": "気を取られる"},
+            {"t": "と", "r": "と", "m": "if", "l": "と"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "相手", "r": "あいて", "m": "the other person", "l": "相手"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "気持ち", "r": "きもち", "m": "feelings", "l": "気持ち"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "理解する", "r": "りかいする", "m": "to understand", "l": "理解する"},
+            {"t": "機会", "r": "きかい", "m": "opportunity", "l": "機会"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "失いかねない", "r": "うしないかねない", "m": "may end up losing", "l": "失う"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "If we become too preoccupied with avoiding silence, we may lose opportunities to understand the other person's feelings."
+        }
+      ],
+      "questions": [
+        {
+          "question": "一般的に、会話の中の沈黙はどのように受け取られがちか。",
+          "question_reading": "いっぱんてきに、かいわのなかのちんもくはどのようにうけとられがちか。",
+          "question_english": "How is silence in conversation generally perceived?",
+          "options": [
+            "相手への深い理解",
+            "気まずさや関心の欠如",
+            "信頼関係の証明",
+            "積極的な賛成"
+          ],
+          "answer": 1,
+          "explanation": "沈黙は気まずさや関心の欠如と結び付けられることが多いと述べている。"
+        },
+        {
+          "question": "人があえて沈黙するのはなぜか。",
+          "question_reading": "ひとがあえてちんもくするのはなぜか。",
+          "question_english": "Why might someone deliberately remain silent?",
+          "options": [
+            "会話を終わらせたいから",
+            "相手の発言を受け止めるため",
+            "相手に関心がないから",
+            "自分の意見を隠すため"
+          ],
+          "answer": 1,
+          "explanation": "相手の発言を受け止めるために、あえて沈黙することもある。"
+        },
+        {
+          "question": "筆者が最後に警告していることは何か。",
+          "question_reading": "ひっしゃがさいごにけいこくしていることはなにか。",
+          "question_english": "What does the author warn about at the end?",
+          "options": [
+            "沈黙を避けることに集中しすぎると、相手を理解する機会を失う可能性がある。",
+            "会話では常に自分の意見を述べるべきだ。",
+            "沈黙はどのような場合でも望ましい。",
+            "相手の発言にすぐ返答しなければならない。"
+          ],
+          "answer": 0,
+          "explanation": "沈黙を避けることばかりに気を取られると、相手の気持ちを理解する機会を失いかねない。"
+        }
+      ]
+    },
+    {
+      "id": "n1-r006",
+      "title": "The Responsibility of Scientific Research",
+      "title_japanese": "科学研究の責任",
+      "topic": "Science and Ethics",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "科学研究", "r": "かがくけんきゅう", "m": "scientific research", "l": "科学研究"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "未知", "r": "みち", "m": "the unknown", "l": "未知"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "現象", "r": "げんしょう", "m": "phenomena", "l": "現象"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "解明する", "r": "かいめいする", "m": "to elucidate", "l": "解明する"},
+            {"t": "という", "r": "という", "m": "the act of", "l": "という"},
+            {"t": "知的", "r": "ちてき", "m": "intellectual", "l": "知的"},
+            {"t": "な", "r": "な", "m": "adjectival particle", "l": "な"},
+            {"t": "営み", "r": "いとなみ", "m": "endeavor", "l": "営み"},
+            {"t": "である", "r": "である", "m": "to be", "l": "である"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "Scientific research is an intellectual endeavor aimed at elucidating unknown phenomena."
+        },
+        {
+          "tokens": [
+            {"t": "その", "r": "その", "m": "that", "l": "その"},
+            {"t": "成果", "r": "せいか", "m": "results", "l": "成果"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "医療", "r": "いりょう", "m": "medicine", "l": "医療"},
+            {"t": "や", "r": "や", "m": "and", "l": "や"},
+            {"t": "産業", "r": "さんぎょう", "m": "industry", "l": "産業"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "発展", "r": "はってん", "m": "development", "l": "発展"},
+            {"t": "に", "r": "に", "m": "to", "l": "に"},
+            {"t": "寄与する", "r": "きよする", "m": "to contribute", "l": "寄与する"},
+            {"t": "一方", "r": "いっぽう", "m": "on the other hand", "l": "一方"},
+            {"t": "で", "r": "で", "m": "while", "l": "で"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "予期せぬ", "r": "よきせぬ", "m": "unforeseen", "l": "予期せぬ"},
+            {"t": "影響", "r": "えいきょう", "m": "effects", "l": "影響"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "及ぼす", "r": "およぼす", "m": "to exert", "l": "及ぼす"},
+            {"t": "可能性", "r": "かのうせい", "m": "possibility", "l": "可能性"},
+            {"t": "も", "r": "も", "m": "also", "l": "も"},
+            {"t": "否定できない", "r": "ひていできない", "m": "cannot be denied", "l": "否定する"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "While its results contribute to the development of medicine and industry, the possibility of unforeseen effects cannot be denied."
+        },
+        {
+          "tokens": [
+            {"t": "そのため", "r": "そのため", "m": "for that reason", "l": "そのため"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "研究者", "r": "けんきゅうしゃ", "m": "researchers", "l": "研究者"},
+            {"t": "には", "r": "には", "m": "to", "l": "には"},
+            {"t": "専門", "r": "せんもん", "m": "specialized", "l": "専門"},
+            {"t": "分野", "r": "ぶんや", "m": "field", "l": "分野"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "知識", "r": "ちしき", "m": "knowledge", "l": "知識"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "深める", "r": "ふかめる", "m": "to deepen", "l": "深める"},
+            {"t": "だけでなく", "r": "だけでなく", "m": "not only", "l": "だけでなく"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "研究", "r": "けんきゅう", "m": "research", "l": "研究"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "社会", "r": "しゃかい", "m": "society", "l": "社会"},
+            {"t": "に", "r": "に", "m": "to", "l": "に"},
+            {"t": "与える", "r": "あたえる", "m": "to give; to cause", "l": "与える"},
+            {"t": "影響", "r": "えいきょう", "m": "impact", "l": "影響"},
+            {"t": "について", "r": "について", "m": "about", "l": "について"},
+            {"t": "も", "r": "も", "m": "also", "l": "も"},
+            {"t": "考慮する", "r": "こうりょする", "m": "to consider", "l": "考慮する"},
+            {"t": "責任", "r": "せきにん", "m": "responsibility", "l": "責任"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "ある", "r": "ある", "m": "there is", "l": "ある"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "Therefore, researchers have a responsibility not only to deepen their specialized knowledge but also to consider the effects their research has on society."
+        },
+        {
+          "tokens": [
+            {"t": "研究", "r": "けんきゅう", "m": "research", "l": "研究"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "自由", "r": "じゆう", "m": "freedom", "l": "自由"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "尊重する", "r": "そんちょうする", "m": "to respect", "l": "尊重する"},
+            {"t": "こと", "r": "こと", "m": "the act of", "l": "こと"},
+            {"t": "と", "r": "と", "m": "and", "l": "と"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "その", "r": "その", "m": "its", "l": "その"},
+            {"t": "成果", "r": "せいか", "m": "results", "l": "成果"},
+            {"t": "に", "r": "に", "m": "for", "l": "に"},
+            {"t": "伴う", "r": "ともなう", "m": "to accompany", "l": "伴う"},
+            {"t": "責任", "r": "せきにん", "m": "responsibility", "l": "責任"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "果たす", "r": "はたす", "m": "to fulfill", "l": "果たす"},
+            {"t": "こと", "r": "こと", "m": "the act of", "l": "こと"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "両立", "r": "りょうりつ", "m": "coexistence", "l": "両立"},
+            {"t": "しなければならない", "r": "しなければならない", "m": "must be achieved", "l": "両立する"},
+            {"t": "課題", "r": "かだい", "m": "challenge", "l": "課題"},
+            {"t": "である", "r": "である", "m": "to be", "l": "である"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "Respecting research freedom and fulfilling the responsibilities that accompany its results are challenges that must be addressed together."
+        }
+      ],
+      "questions": [
+        {
+          "question": "科学研究の成果について、筆者はどのように述べているか。",
+          "question_reading": "かがくけんきゅうのせいかについて、ひっしゃはどのようにのべているか。",
+          "question_english": "What does the author say about the results of scientific research?",
+          "options": [
+            "社会に悪影響しか与えない。",
+            "医療や産業に貢献する一方、予期せぬ影響もあり得る。",
+            "必ずしも実用化されるとは限らないため価値がない。",
+            "研究者個人にしか利益をもたらさない。"
+          ],
+          "answer": 1,
+          "explanation": "研究成果は発展に寄与する一方、予期せぬ影響を及ぼす可能性もある。"
+        },
+        {
+          "question": "研究者に求められる責任は何か。",
+          "question_reading": "けんきゅうしゃにもとめられるせきにんはなにか。",
+          "question_english": "What responsibility is expected of researchers?",
+          "options": [
+            "専門知識を深めることだけに集中すること",
+            "研究の成果をすべて公開すること",
+            "研究が社会に与える影響も考慮すること",
+            "社会の要望に必ず従うこと"
+          ],
+          "answer": 2,
+          "explanation": "専門知識だけでなく、研究が社会に与える影響についても考慮する責任がある。"
+        },
+        {
+          "question": "筆者が両立させる必要があると考えているものは何か。",
+          "question_reading": "ひっしゃがりょうりつさせるひつようがあるとかんがえているものはなにか。",
+          "question_english": "What does the author believe must be balanced?",
+          "options": [
+            "研究の自由と研究成果に伴う責任",
+            "研究費と研究者の収入",
+            "専門知識と一般常識",
+            "企業の利益と大学の利益"
+          ],
+          "answer": 0,
+          "explanation": "研究の自由を尊重することと、その成果に伴う責任を果たすことの両立が課題だと述べている。"
+        }
+      ]
+    },
+    {
+      "id": "n1-r007",
+      "title": "The Problem with Excessive Efficiency",
+      "title_japanese": "効率を追求しすぎることの問題",
+      "topic": "Modern Society",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "効率", "r": "こうりつ", "m": "efficiency", "l": "効率"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "追求する", "r": "ついきゅうする", "m": "to pursue", "l": "追求する"},
+            {"t": "こと", "r": "こと", "m": "the act of", "l": "こと"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "限られた", "r": "かぎられた", "m": "limited", "l": "限る"},
+            {"t": "時間", "r": "じかん", "m": "time", "l": "時間"},
+            {"t": "や", "r": "や", "m": "and", "l": "や"},
+            {"t": "資源", "r": "しげん", "m": "resources", "l": "資源"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "有効", "r": "ゆうこう", "m": "effective", "l": "有効"},
+            {"t": "に", "r": "に", "m": "in", "l": "に"},
+            {"t": "活用する", "r": "かつようする", "m": "to make use of", "l": "活用する"},
+            {"t": "うえで", "r": "うえで", "m": "in doing so", "l": "うえで"},
+            {"t": "欠かせない", "r": "かかせない", "m": "essential", "l": "欠かせない"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "Pursuing efficiency is essential for making effective use of limited time and resources."
+        },
+        {
+          "tokens": [
+            {"t": "しかし", "r": "しかし", "m": "however", "l": "しかし"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "あらゆる", "r": "あらゆる", "m": "every; all kinds of", "l": "あらゆる"},
+            {"t": "行動", "r": "こうどう", "m": "action", "l": "行動"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "効率", "r": "こうりつ", "m": "efficiency", "l": "効率"},
+            {"t": "だけ", "r": "だけ", "m": "only", "l": "だけ"},
+            {"t": "で", "r": "で", "m": "by", "l": "で"},
+            {"t": "測ろう", "r": "はかろう", "m": "try to measure", "l": "測る"},
+            {"t": "とすると", "r": "とすると", "m": "if one tries to", "l": "とする"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "本来", "r": "ほんらい", "m": "originally; inherently", "l": "本来"},
+            {"t": "そこに", "r": "そこに", "m": "there", "l": "そこ"},
+            {"t": "あった", "r": "あった", "m": "that existed", "l": "ある"},
+            {"t": "価値", "r": "かち", "m": "value", "l": "価値"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "見落とす", "r": "みおとす", "m": "to overlook", "l": "見落とす"},
+            {"t": "おそれ", "r": "おそれ", "m": "risk", "l": "おそれ"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "ある", "r": "ある", "m": "there is", "l": "ある"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "However, if we try to measure every action solely by efficiency, we risk overlooking the value that was originally present."
+        },
+        {
+          "tokens": [
+            {"t": "例えば", "r": "たとえば", "m": "for example", "l": "例えば"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "人", "r": "ひと", "m": "people", "l": "人"},
+            {"t": "と", "r": "と", "m": "with", "l": "と"},
+            {"t": "じっくり", "r": "じっくり", "m": "carefully; at length", "l": "じっくり"},
+            {"t": "話す", "r": "はなす", "m": "to talk", "l": "話す"},
+            {"t": "時間", "r": "じかん", "m": "time", "l": "時間"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "目に見える", "r": "めにみえる", "m": "visible", "l": "目に見える"},
+            {"t": "成果", "r": "せいか", "m": "results", "l": "成果"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "生まない", "r": "うまない", "m": "does not produce", "l": "生む"},
+            {"t": "ように", "r": "ように", "m": "as if", "l": "ように"},
+            {"t": "見える", "r": "みえる", "m": "seems", "l": "見える"},
+            {"t": "かもしれない", "r": "かもしれない", "m": "might", "l": "かもしれない"},
+            {"t": "が", "r": "が", "m": "but", "l": "が"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "信頼関係", "r": "しんらいかんけい", "m": "relationships of trust", "l": "信頼関係"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "築く", "r": "きずく", "m": "to build", "l": "築く"},
+            {"t": "うえでは", "r": "うえでは", "m": "in terms of", "l": "うえ"},
+            {"t": "重要", "r": "じゅうよう", "m": "important", "l": "重要"},
+            {"t": "な", "r": "な", "m": "adjectival particle", "l": "な"},
+            {"t": "役割", "r": "やくわり", "m": "role", "l": "役割"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "果たす", "r": "はたす", "m": "to fulfill", "l": "果たす"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "For example, time spent talking carefully with someone may seem not to produce visible results, but it plays an important role in building trust."
+        },
+        {
+          "tokens": [
+            {"t": "効率", "r": "こうりつ", "m": "efficiency", "l": "効率"},
+            {"t": "とは", "r": "とは", "m": "as for", "l": "とは"},
+            {"t": "何か", "r": "なにか", "m": "what it is", "l": "何"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "明確に", "r": "めいかくに", "m": "clearly", "l": "明確"},
+            {"t": "定めない", "r": "さだめない", "m": "not define", "l": "定める"},
+            {"t": "まま", "r": "まま", "m": "while leaving it as it is", "l": "まま"},
+            {"t": "効率化", "r": "こうりつか", "m": "improvement of efficiency", "l": "効率化"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "進める", "r": "すすめる", "m": "to advance", "l": "進める"},
+            {"t": "こと", "r": "こと", "m": "the act of", "l": "こと"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "本末転倒", "r": "ほんまつてんとう", "m": "putting the cart before the horse", "l": "本末転倒"},
+            {"t": "になりかねない", "r": "になりかねない", "m": "could become", "l": "なる"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "Promoting efficiency without clearly defining what efficiency means could end up putting the cart before the horse."
+        }
+      ],
+      "questions": [
+        {
+          "question": "筆者は効率を追求することについて、どのように考えているか。",
+          "question_reading": "ひっしゃはこうりつをついきゅうすることについて、どのようにかんがえているか。",
+          "question_english": "What is the author's view on pursuing efficiency?",
+          "options": [
+            "どのような場合でも避けるべきだ。",
+            "必要だが、追求しすぎると問題が生じる。",
+            "人間関係にはまったく関係がない。",
+            "成果を測る唯一の基準である。"
+          ],
+          "answer": 1,
+          "explanation": "効率は重要だが、それだけを基準にすると本来の価値を見落とすおそれがある。"
+        },
+        {
+          "question": "人とじっくり話す時間には、どのような役割があるか。",
+          "question_reading": "ひととじっくりはなすじかんには、どのようなやくわりがあるか。",
+          "question_english": "What role does spending time talking carefully with someone play?",
+          "options": [
+            "目に見える成果をすぐに生み出すこと",
+            "作業時間を短縮すること",
+            "信頼関係を築くこと",
+            "すべての問題を解決すること"
+          ],
+          "answer": 2,
+          "explanation": "目に見える成果がなくても、信頼関係を築くうえで重要な役割を果たす。"
+        },
+        {
+          "question": "筆者が「本末転倒になりかねない」と述べているのはどのような場合か。",
+          "question_reading": "ひっしゃが「ほんまつてんとうになりかねない」とのべているのはどのようなばあいか。",
+          "question_english": "In what situation does the author say things could become counterproductive?",
+          "options": [
+            "効率の意味を明確にしないまま効率化を進める場合",
+            "仕事に必要な時間を十分に確保する場合",
+            "信頼関係を重視して話し合う場合",
+            "限られた資源を有効に使う場合"
+          ],
+          "answer": 0,
+          "explanation": "効率とは何かを定めないまま効率化を進めることは、本末転倒になりかねない。"
+        }
+      ]
+    },
+    {
+      "id": "n1-r008",
+      "title": "The Role of Education",
+      "title_japanese": "教育の役割",
+      "topic": "Education",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "教育", "r": "きょういく", "m": "education", "l": "教育"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "目的", "r": "もくてき", "m": "purpose", "l": "目的"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "知識", "r": "ちしき", "m": "knowledge", "l": "知識"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "伝達する", "r": "でんたつする", "m": "to transmit", "l": "伝達する"},
+            {"t": "こと", "r": "こと", "m": "the act of", "l": "こと"},
+            {"t": "に", "r": "に", "m": "in", "l": "に"},
+            {"t": "とどまらない", "r": "とどまらない", "m": "does not stop at", "l": "とどまる"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "The purpose of education does not stop at transmitting knowledge."
+        },
+        {
+          "tokens": [
+            {"t": "社会", "r": "しゃかい", "m": "society", "l": "社会"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "急速", "r": "きゅうそく", "m": "rapid", "l": "急速"},
+            {"t": "に", "r": "に", "m": "in", "l": "に"},
+            {"t": "変化する", "r": "へんかする", "m": "to change", "l": "変化する"},
+            {"t": "現代", "r": "げんだい", "m": "modern times", "l": "現代"},
+            {"t": "において", "r": "において", "m": "in", "l": "において"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "既存", "r": "きそん", "m": "existing", "l": "既存"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "知識", "r": "ちしき", "m": "knowledge", "l": "知識"},
+            {"t": "だけ", "r": "だけ", "m": "only", "l": "だけ"},
+            {"t": "では", "r": "では", "m": "with", "l": "では"},
+            {"t": "対応しきれない", "r": "たいおうしきれない", "m": "cannot fully cope", "l": "対応する"},
+            {"t": "状況", "r": "じょうきょう", "m": "situations", "l": "状況"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "増えている", "r": "ふえている", "m": "are increasing", "l": "増える"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "In modern society, which is changing rapidly, situations that cannot be handled using existing knowledge alone are increasing."
+        },
+        {
+          "tokens": [
+            {"t": "そのため", "r": "そのため", "m": "for that reason", "l": "そのため"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "学習者", "r": "がくしゅうしゃ", "m": "learners", "l": "学習者"},
+            {"t": "には", "r": "には", "m": "for", "l": "には"},
+            {"t": "情報", "r": "じょうほう", "m": "information", "l": "情報"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "批判的に", "r": "ひはんてきに", "m": "critically", "l": "批判的"},
+            {"t": "捉え", "r": "とらえ", "m": "to interpret", "l": "捉える"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "自ら", "r": "みずから", "m": "on one's own", "l": "自ら"},
+            {"t": "問い", "r": "とい", "m": "questions", "l": "問い"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "立てる", "r": "たてる", "m": "to raise", "l": "立てる"},
+            {"t": "力", "r": "ちから", "m": "ability", "l": "力"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "求められる", "r": "もとめられる", "m": "is required", "l": "求める"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "For this reason, learners are expected to interpret information critically and develop the ability to formulate their own questions."
+        },
+        {
+          "tokens": [
+            {"t": "知識", "r": "ちしき", "m": "knowledge", "l": "知識"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "どれだけ", "r": "どれだけ", "m": "how much", "l": "どれだけ"},
+            {"t": "蓄積した", "r": "ちくせきした", "m": "accumulated", "l": "蓄積する"},
+            {"t": "か", "r": "か", "m": "whether", "l": "か"},
+            {"t": "だけ", "r": "だけ", "m": "only", "l": "だけ"},
+            {"t": "で", "r": "で", "m": "by", "l": "で"},
+            {"t": "なく", "r": "なく", "m": "not", "l": "ない"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "それ", "r": "それ", "m": "that", "l": "それ"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "いかに", "r": "いかに", "m": "how", "l": "いかに"},
+            {"t": "活用する", "r": "かつようする", "m": "to apply", "l": "活用する"},
+            {"t": "か", "r": "か", "m": "whether", "l": "か"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "これからの", "r": "これからの", "m": "future", "l": "これから"},
+            {"t": "教育", "r": "きょういく", "m": "education", "l": "教育"},
+            {"t": "に", "r": "に", "m": "in", "l": "に"},
+            {"t": "問われている", "r": "とわれている", "m": "is being questioned", "l": "問う"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "Future education will be judged not only by how much knowledge learners accumulate, but also by how effectively they use it."
+        }
+      ],
+      "questions": [
+        {
+          "question": "筆者によると、教育の目的は何にとどまらないか。",
+          "question_reading": "ひっしゃによると、きょういくのもくてきはなににとどまらないか。",
+          "question_english": "According to the author, what does the purpose of education go beyond?",
+          "options": [
+            "知識を伝達すること",
+            "人間関係を築くこと",
+            "社会の変化を止めること",
+            "情報をすべて暗記すること"
+          ],
+          "answer": 0,
+          "explanation": "教育の目的は、単に知識を伝達することにとどまらないと述べている。"
+        },
+        {
+          "question": "現代の学習者に求められる力は何か。",
+          "question_reading": "げんだいのがくしゅうしゃにもとめられるちからはなにか。",
+          "question_english": "What ability is expected of learners today?",
+          "options": [
+            "既存の知識をそのまま受け入れる力",
+            "情報を批判的に捉え、自ら問いを立てる力",
+            "多くの情報を暗記する力",
+            "社会の変化を予測しない力"
+          ],
+          "answer": 1,
+          "explanation": "情報を批判的に捉え、自ら問いを立てる力が求められる。"
+        },
+        {
+          "question": "これからの教育で問われることは何か。",
+          "question_reading": "これからのきょういくでとわれることはなにか。",
+          "question_english": "What will be evaluated in future education?",
+          "options": [
+            "どれだけ長く学校に通ったか",
+            "どれだけ多くの情報を集めたか",
+            "知識をどれだけ蓄積し、どのように活用するか",
+            "どれだけ早く答えを覚えられるか"
+          ],
+          "answer": 2,
+          "explanation": "知識の蓄積量だけでなく、それをいかに活用するかが問われる。"
+        }
+      ]
+    },
+    {
+      "id": "n1-r009",
+      "title": "The Relationship Between Cities and Nature",
+      "title_japanese": "都市と自然の関係",
+      "topic": "Environment",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "都市", "r": "とし", "m": "cities", "l": "都市"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "発展", "r": "はってん", "m": "development", "l": "発展"},
+            {"t": "と", "r": "と", "m": "and", "l": "と"},
+            {"t": "自然環境", "r": "しぜんかんきょう", "m": "natural environment", "l": "自然環境"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "保全", "r": "ほぜん", "m": "conservation", "l": "保全"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "しばしば", "r": "しばしば", "m": "often", "l": "しばしば"},
+            {"t": "対立する", "r": "たいりつする", "m": "to conflict", "l": "対立する"},
+            {"t": "もの", "r": "もの", "m": "things", "l": "もの"},
+            {"t": "として", "r": "として", "m": "as", "l": "として"},
+            {"t": "捉えられる", "r": "とらえられる", "m": "are perceived", "l": "捉える"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "Urban development and the conservation of the natural environment are often perceived as opposing goals."
+        },
+        {
+          "tokens": [
+            {"t": "確かに", "r": "たしかに", "m": "certainly", "l": "確かに"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "無計画", "r": "むけいかく", "m": "unplanned", "l": "無計画"},
+            {"t": "な", "r": "な", "m": "adjectival particle", "l": "な"},
+            {"t": "開発", "r": "かいはつ", "m": "development", "l": "開発"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "生態系", "r": "せいたいけい", "m": "ecosystem", "l": "生態系"},
+            {"t": "に", "r": "に", "m": "to", "l": "に"},
+            {"t": "深刻", "r": "しんこく", "m": "serious", "l": "深刻"},
+            {"t": "な", "r": "な", "m": "adjectival particle", "l": "な"},
+            {"t": "損失", "r": "そんしつ", "m": "loss", "l": "損失"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "もたらす", "r": "もたらす", "m": "to bring about", "l": "もたらす"},
+            {"t": "おそれ", "r": "おそれ", "m": "risk", "l": "おそれ"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "ある", "r": "ある", "m": "there is", "l": "ある"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "Certainly, unplanned development risks causing serious damage to ecosystems."
+        },
+        {
+          "tokens": [
+            {"t": "一方", "r": "いっぽう", "m": "on the other hand", "l": "一方"},
+            {"t": "で", "r": "で", "m": "on", "l": "で"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "緑地", "r": "りょくち", "m": "green spaces", "l": "緑地"},
+            {"t": "や", "r": "や", "m": "and", "l": "や"},
+            {"t": "水辺", "r": "みずべ", "m": "waterside areas", "l": "水辺"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "適切に", "r": "てきせつに", "m": "appropriately", "l": "適切"},
+            {"t": "配置する", "r": "はいちする", "m": "to arrange", "l": "配置する"},
+            {"t": "こと", "r": "こと", "m": "the act of", "l": "こと"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "住民", "r": "じゅうみん", "m": "residents", "l": "住民"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "健康", "r": "けんこう", "m": "health", "l": "健康"},
+            {"t": "や", "r": "や", "m": "and", "l": "や"},
+            {"t": "地域", "r": "ちいき", "m": "local area", "l": "地域"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "魅力", "r": "みりょく", "m": "attractiveness", "l": "魅力"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "高める", "r": "たかめる", "m": "to enhance", "l": "高める"},
+            {"t": "こと", "r": "こと", "m": "the act of", "l": "こと"},
+            {"t": "にも", "r": "にも", "m": "also", "l": "にも"},
+            {"t": "つながる", "r": "つながる", "m": "to lead to", "l": "つながる"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "On the other hand, appropriately placing green spaces and waterside areas can improve residents' health and make a region more attractive."
+        },
+        {
+          "tokens": [
+            {"t": "したがって", "r": "したがって", "m": "therefore", "l": "したがって"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "都市", "r": "とし", "m": "cities", "l": "都市"},
+            {"t": "づくり", "r": "づくり", "m": "development; planning", "l": "づくり"},
+            {"t": "において", "r": "において", "m": "in", "l": "において"},
+            {"t": "求められる", "r": "もとめられる", "m": "is required", "l": "求める"},
+            {"t": "のは", "r": "のは", "m": "what is", "l": "の"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "開発", "r": "かいはつ", "m": "development", "l": "開発"},
+            {"t": "か", "r": "か", "m": "or", "l": "か"},
+            {"t": "保全", "r": "ほぜん", "m": "conservation", "l": "保全"},
+            {"t": "か", "r": "か", "m": "or", "l": "か"},
+            {"t": "という", "r": "という", "m": "the question of", "l": "という"},
+            {"t": "二者択一", "r": "にしゃたくいつ", "m": "either-or choice", "l": "二者択一"},
+            {"t": "ではなく", "r": "ではなく", "m": "not", "l": "ではなく"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "両者", "r": "りょうしゃ", "m": "both", "l": "両者"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "調和", "r": "ちょうわ", "m": "harmony", "l": "調和"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "図る", "r": "はかる", "m": "to seek; to aim for", "l": "図る"},
+            {"t": "視点", "r": "してん", "m": "perspective", "l": "視点"},
+            {"t": "である", "r": "である", "m": "to be", "l": "である"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "Therefore, urban planning requires not an either-or choice between development and conservation, but a perspective that seeks harmony between the two."
+        }
+      ],
+      "questions": [
+        {
+          "question": "都市の発展と自然環境の保全は、一般的にどのように捉えられているか。",
+          "question_reading": "としのはってんとしぜんかんきょうのほぜんは、いっぱんてきにどのようにとらえられているか。",
+          "question_english": "How are urban development and environmental conservation generally perceived?",
+          "options": [
+            "互いに補い合うもの",
+            "対立するもの",
+            "同じ目的を持つもの",
+            "関係のないもの"
+          ],
+          "answer": 1,
+          "explanation": "両者はしばしば対立するものとして捉えられると述べている。"
+        },
+        {
+          "question": "緑地や水辺を適切に配置すると、どのような効果があるか。",
+          "question_reading": "りょくちやみずべをてきせつにはいちすると、どのようなこうかがあるか。",
+          "question_english": "What is an effect of appropriately placing green spaces and waterside areas?",
+          "options": [
+            "都市の人口を必ず減らす。",
+            "住民の健康や地域の魅力を高める。",
+            "すべての開発を不要にする。",
+            "自然環境への関心を低下させる。"
+          ],
+          "answer": 1,
+          "explanation": "緑地や水辺は住民の健康や地域の魅力を高めることにつながる。"
+        },
+        {
+          "question": "筆者が都市づくりにおいて求めている視点は何か。",
+          "question_reading": "ひっしゃがとしづくりにおいてもとめているしてんはなにか。",
+          "question_english": "What perspective does the author call for in urban planning?",
+          "options": [
+            "開発を最優先する視点",
+            "自然環境の保全だけを重視する視点",
+            "開発と保全の調和を図る視点",
+            "経済的な利益だけを考える視点"
+          ],
+          "answer": 2,
+          "explanation": "開発か保全かという二者択一ではなく、両者の調和を図る視点が必要だと述べている。"
+        }
+      ]
+    },
+    {
+      "id": "n1-r010",
+      "title": "How History Should Be Understood",
+      "title_japanese": "歴史を理解するということ",
+      "topic": "History and Society",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "歴史", "r": "れきし", "m": "history", "l": "歴史"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "学ぶ", "r": "まなぶ", "m": "to study", "l": "学ぶ"},
+            {"t": "こと", "r": "こと", "m": "the act of", "l": "こと"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "過去", "r": "かこ", "m": "the past", "l": "過去"},
+            {"t": "に", "r": "に", "m": "in", "l": "に"},
+            {"t": "起きた", "r": "おきた", "m": "that happened", "l": "起きる"},
+            {"t": "出来事", "r": "できごと", "m": "events", "l": "出来事"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "暗記する", "r": "あんきする", "m": "to memorize", "l": "暗記する"},
+            {"t": "こと", "r": "こと", "m": "the act of", "l": "こと"},
+            {"t": "に", "r": "に", "m": "in", "l": "に"},
+            {"t": "尽きる", "r": "つきる", "m": "to be limited to", "l": "尽きる"},
+            {"t": "ものではない", "r": "ものではない", "m": "is not something that", "l": "ものではない"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "Studying history is not limited to memorizing events that occurred in the past."
+        },
+        {
+          "tokens": [
+            {"t": "出来事", "r": "できごと", "m": "events", "l": "出来事"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "起きた", "r": "おきた", "m": "happened", "l": "起きる"},
+            {"t": "背景", "r": "はいけい", "m": "background", "l": "背景"},
+            {"t": "には", "r": "には", "m": "in", "l": "には"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "政治的", "r": "せいじてき", "m": "political", "l": "政治的"},
+            {"t": "な", "r": "な", "m": "adjectival particle", "l": "な"},
+            {"t": "判断", "r": "はんだん", "m": "judgments", "l": "判断"},
+            {"t": "や", "r": "や", "m": "and", "l": "や"},
+            {"t": "経済的", "r": "けいざいてき", "m": "economic", "l": "経済的"},
+            {"t": "な", "r": "な", "m": "adjectival particle", "l": "な"},
+            {"t": "事情", "r": "じじょう", "m": "circumstances", "l": "事情"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "人々", "r": "ひとびと", "m": "people", "l": "人々"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "価値観", "r": "かちかん", "m": "values", "l": "価値観"},
+            {"t": "など", "r": "など", "m": "and so on", "l": "など"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "複数", "r": "ふくすう", "m": "multiple", "l": "複数"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "要因", "r": "よういん", "m": "factors", "l": "要因"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "複雑", "r": "ふくざつ", "m": "complex", "l": "複雑"},
+            {"t": "に", "r": "に", "m": "in", "l": "に"},
+            {"t": "絡み合っている", "r": "からみあっている", "m": "are intertwined", "l": "絡み合う"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "Behind historical events, multiple factors are intricately intertwined, including political decisions, economic circumstances, and people's values."
+        },
+        {
+          "tokens": [
+            {"t": "また", "r": "また", "m": "also", "l": "また"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "同じ", "r": "おなじ", "m": "same", "l": "同じ"},
+            {"t": "出来事", "r": "できごと", "m": "event", "l": "出来事"},
+            {"t": "であっても", "r": "であっても", "m": "even if it is", "l": "である"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "立場", "r": "たちば", "m": "standpoint", "l": "立場"},
+            {"t": "や", "r": "や", "m": "and", "l": "や"},
+            {"t": "時代", "r": "じだい", "m": "era", "l": "時代"},
+            {"t": "によって", "r": "によって", "m": "depending on", "l": "によって"},
+            {"t": "解釈", "r": "かいしゃく", "m": "interpretation", "l": "解釈"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "異なる", "r": "ことなる", "m": "differs", "l": "異なる"},
+            {"t": "こと", "r": "こと", "m": "the fact that", "l": "こと"},
+            {"t": "も", "r": "も", "m": "also", "l": "も"},
+            {"t": "ある", "r": "ある", "m": "there are", "l": "ある"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "Furthermore, even the same event may be interpreted differently depending on one's standpoint and the era."
+        },
+        {
+          "tokens": [
+            {"t": "歴史", "r": "れきし", "m": "history", "l": "歴史"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "一つ", "r": "ひとつ", "m": "one", "l": "一つ"},
+            {"t": "の", "r": "の", "m": "of", "l": "の"},
+            {"t": "固定", "r": "こてい", "m": "fixed", "l": "固定"},
+            {"t": "された", "r": "された", "m": "that has been", "l": "される"},
+            {"t": "見方", "r": "みかた", "m": "viewpoint", "l": "見方"},
+            {"t": "だけ", "r": "だけ", "m": "only", "l": "だけ"},
+            {"t": "で", "r": "で", "m": "by", "l": "で"},
+            {"t": "捉える", "r": "とらえる", "m": "to understand", "l": "捉える"},
+            {"t": "のではなく", "r": "のではなく", "m": "rather than", "l": "のではなく"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "異なる", "r": "ことなる", "m": "different", "l": "異なる"},
+            {"t": "資料", "r": "しりょう", "m": "materials; sources", "l": "資料"},
+            {"t": "や", "r": "や", "m": "and", "l": "や"},
+            {"t": "解釈", "r": "かいしゃく", "m": "interpretations", "l": "解釈"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "比較しながら", "r": "ひかくしながら", "m": "while comparing", "l": "比較する"},
+            {"t": "、", "r": "", "m": "", "l": "、"},
+            {"t": "多面的", "r": "ためんてき", "m": "multifaceted", "l": "多面的"},
+            {"t": "に", "r": "に", "m": "in", "l": "に"},
+            {"t": "考察する", "r": "こうさつする", "m": "to examine", "l": "考察する"},
+            {"t": "姿勢", "r": "しせい", "m": "attitude", "l": "姿勢"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "求められる", "r": "もとめられる", "m": "is required", "l": "求める"},
+            {"t": "。", "r": "", "m": "", "l": "。"}
+          ],
+          "english": "Rather than understanding history through a single fixed viewpoint, we need an attitude of examining it from multiple perspectives while comparing different sources and interpretations."
+        }
+      ],
+      "questions": [
+        {
+          "question": "歴史を学ぶことは、何を暗記することだけではないと筆者は述べているか。",
+          "question_reading": "れきしをまなぶことは、なにをあんきすることだけではないとひっしゃはのべているか。",
+          "question_english": "What does the author say that studying history involves more than memorizing?",
+          "options": [
+            "未来の予測",
+            "過去に起きた出来事",
+            "現在の政治制度",
+            "個人の経験"
+          ],
+          "answer": 1,
+          "explanation": "歴史を学ぶことは、過去の出来事を暗記することに尽きるものではない。"
+        },
+        {
+          "question": "同じ出来事でも解釈が異なるのはなぜか。",
+          "question_reading": "おなじできごとでもかいしゃくがことなるのはなぜか。",
+          "question_english": "Why can the same event be interpreted differently?",
+          "options": [
+            "出来事の記録が必ず間違っているから",
+            "立場や時代が異なるから",
+            "歴史には事実が存在しないから",
+            "すべての資料が同じ内容だから"
+          ],
+          "answer": 1,
+          "explanation": "立場や時代によって、同じ出来事でも解釈が異なることがある。"
+        },
+        {
+          "question": "筆者が歴史を考察する際に求めている姿勢はどれか。",
+          "question_reading": "ひっしゃがれきしをこうさつするさいにもとめているしせいはどれか。",
+          "question_english": "What attitude does the author call for when examining history?",
+          "options": [
+            "一つの解釈を無条件に受け入れること",
+            "異なる資料や解釈を比較し、多面的に考えること",
+            "過去の出来事を現代の価値観だけで判断すること",
+            "自分と異なる見解を避けること"
+          ],
+          "answer": 1,
+          "explanation": "異なる資料や解釈を比較しながら、多面的に考察する姿勢が求められる。"
+        }
+      ]
+    }
+  ]
+}
