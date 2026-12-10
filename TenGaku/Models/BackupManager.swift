@@ -30,7 +30,7 @@ enum BackupManager {
         "selectedKanjiLevel", "selectedGrammarLevel", "selectedKanaScript", "goalPeriod",
         "selectedConversationLevel", ConversationUnlocks.testedLevelsKey, "reviewMode",
         "conjugationLevel", "conjugationWords", "conjugationVerbForms", "conjugationAdjectiveForms",
-        "selectedReadingLevel", "sentenceLevel", "particleDrillSet"
+        "selectedReadingLevel", "sentenceLevel", "particleDrillSet", Placement.resultKey
     ]
     private static let intKeys = [
         "goalVocabulary", "goalGrammar", "goalKanji", "reminderHour", "reminderMinute",

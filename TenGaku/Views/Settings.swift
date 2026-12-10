@@ -15,6 +15,8 @@ struct SettingsView: View {
     @AppStorage("reminderHour") private var reminderHour = 19
     @AppStorage("reminderMinute") private var reminderMinute = 0
     @State private var testNotificationSent = false
+    @State private var showingPlacement = false
+    @AppStorage(Placement.resultKey) private var placementLevel = ""
 
     @State private var showingExporter = false
     @State private var showingImporter = false
@@ -223,6 +225,8 @@ struct SettingsView: View {
                         .stroke(Color.primary.opacity(0.2), lineWidth: 1)
                 )
 
+                placementCard
+
                 dataCard
 
                 resetCard
@@ -356,6 +360,51 @@ struct SettingsView: View {
         }
         backupMessage = "Progress reset."
         clearBackupMessageSoon()
+    }
+
+    private var placementCard: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Text("Placement test")
+                .font(.subheadline.weight(.medium))
+                .foregroundColor(.primary)
+
+            Text(placementLevel.isEmpty
+                 ? "A short test that finds your level and opens every tab there. Your progress isn't changed."
+                 : "Last result: \(placementLevel)\(placementDateText). Retake it to update the level on every tab.")
+                .font(.caption)
+                .foregroundColor(.secondary)
+                .fixedSize(horizontal: false, vertical: true)
+
+            Button {
+                showingPlacement = true
+            } label: {
+                Text(placementLevel.isEmpty ? "Find my level" : "Take it again")
+                    .font(.subheadline.weight(.medium))
+                    .foregroundStyle(Color.primary)
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 10)
+                    .overlay(Capsule().stroke(Color.primary.opacity(0.3), lineWidth: 1))
+            }
+            .buttonStyle(.plain)
+            .tapSound(.press)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .padding(.horizontal, 14)
+        .padding(.vertical, 10)
+        .overlay(
+            RoundedRectangle(cornerRadius: 6)
+                .stroke(Color.primary.opacity(0.2), lineWidth: 1)
+        )
+        .navigationDestination(isPresented: $showingPlacement) {
+            PlacementTestView { _ in
+                showingPlacement = false
+            }
+        }
+    }
+
+    private var placementDateText: String {
+        guard let date = UserDefaults.standard.object(forKey: Placement.dateKey) as? Date else { return "" }
+        return " on " + date.formatted(date: .abbreviated, time: .omitted)
     }
 
     private var contactCard: some View {

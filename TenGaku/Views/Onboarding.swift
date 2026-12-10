@@ -6,8 +6,6 @@ struct OnboardingView: View {
     @AppStorage("hasOnboarded") private var hasOnboarded = false
 
     @AppStorage("selectedLevel") private var vocabLevel: VocabularyView.Level = .n5
-    @AppStorage("selectedGrammarLevel") private var grammarLevel = "N5"
-    @AppStorage("selectedKanjiLevel") private var kanjiLevel = "N5"
 
     @AppStorage("goalPeriod") private var goalPeriod: VocabularyCalendarView.GoalPeriod = .daily
     @AppStorage("goalVocabulary") private var goalVocabulary = 10
@@ -19,6 +17,8 @@ struct OnboardingView: View {
     @AppStorage("reminderMinute") private var reminderMinute = 0
 
     @State private var page = 0
+    @State private var showingPlacement = false
+    @State private var placementResult: String?
     @State private var goal: GoalPreset = .regular
     @State private var reminderTime = Calendar.current.date(from: DateComponents(hour: 19, minute: 0)) ?? Date()
 
@@ -97,22 +97,90 @@ struct OnboardingView: View {
     }
 
     private var levelPage: some View {
-        VStack(alignment: .leading, spacing: 16) {
-            pageHeader(
-                title: "Where are you starting?",
-                subtitle: "Pick your current level. You can change it any time on each tab."
-            )
+        ScrollView {
+            VStack(alignment: .leading, spacing: 16) {
+                pageHeader(
+                    title: "Where are you starting?",
+                    subtitle: placementResult == nil
+                        ? "Take a quick test, or pick your level. You can change it any time on each tab."
+                        : "The test suggests \(placementResult!). You can still pick another level."
+                )
 
-            ForEach(VocabularyView.Level.allCases) { level in
-                optionRow(
-                    title: level.rawValue,
-                    detail: levelDetail(level.rawValue),
-                    isSelected: vocabLevel == level
-                ) {
-                    vocabLevel = level
+                placementCard
+
+                Text("Or choose yourself")
+                    .font(.footnote.weight(.medium))
+                    .foregroundColor(.secondary)
+                    .padding(.top, 4)
+
+                ForEach(VocabularyView.Level.allCases) { level in
+                    optionRow(
+                        title: level.rawValue,
+                        detail: levelDetail(level.rawValue),
+                        isSelected: vocabLevel == level
+                    ) {
+                        vocabLevel = level
+                    }
                 }
             }
         }
+        .scrollBounceBehavior(.basedOnSize)
+        .fullScreenCover(isPresented: $showingPlacement) {
+            NavigationStack {
+                PlacementTestView { level in
+                    showingPlacement = false
+                    if let level, let picked = VocabularyView.Level(rawValue: level) {
+                        placementResult = level
+                        vocabLevel = picked
+                        // Straight on to the goal page.
+                        Task { @MainActor in
+                            try? await Task.sleep(for: .seconds(0.4))
+                            withAnimation(.snappy(duration: 0.3)) { page = 2 }
+                        }
+                    }
+                }
+                .toolbar {
+                    ToolbarItem(placement: .topBarLeading) {
+                        Button {
+                            showingPlacement = false
+                        } label: {
+                            Image(systemName: "xmark")
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    private var placementCard: some View {
+        Button {
+            showingPlacement = true
+        } label: {
+            HStack(spacing: 12) {
+                Image(systemName: placementResult == nil ? "sparkles" : "checkmark.seal.fill")
+                    .font(.title3)
+                    .foregroundStyle(Color(.systemBackground))
+                    .frame(width: 40, height: 40)
+                    .background(Color.primary, in: Circle())
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(placementResult == nil ? "Take the placement test" : "Placement result: \(placementResult!)")
+                        .font(.body.weight(.semibold))
+                        .foregroundColor(.primary)
+                    Text(placementResult == nil ? "About 2 minutes · finds your level" : "Tap to take it again")
+                        .font(.caption)
+                        .foregroundColor(.secondary)
+                }
+                Spacer()
+                Image(systemName: "chevron.right")
+                    .font(.footnote.weight(.semibold))
+                    .foregroundStyle(Color.secondary)
+            }
+            .padding()
+            .background(Color.primary.opacity(0.06), in: RoundedRectangle(cornerRadius: 6))
+            .overlay(RoundedRectangle(cornerRadius: 6).stroke(Color.primary.opacity(0.3), lineWidth: 1))
+        }
+        .buttonStyle(.pressable)
+        .tapSound(.press)
     }
 
     private var goalPage: some View {
@@ -275,8 +343,8 @@ struct OnboardingView: View {
     // MARK: - Finish
 
     private func finish() {
-        grammarLevel = vocabLevel.rawValue
-        kanjiLevel = vocabLevel.rawValue
+        // Every tab and practice screen opens at the chosen level.
+        Placement.apply(level: vocabLevel.rawValue)
 
         let targets = goal.targets
         goalPeriod = .daily

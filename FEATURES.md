@@ -191,7 +191,17 @@ TenGaku is an iOS app for learning Japanese from **JLPT N5 to N1**: vocabulary, 
 
 ## 18. Onboarding
 - Welcome screens for first launch
+- **Placement test** or pick your level yourself
 - Set up your study goals and a daily reminder time
+
+## 18b. Placement test
+- Short adaptive test: 4 multiple-choice questions per level (2 words, 1 grammar, 1 kanji), starting at N5
+- 3 of 4 right moves up a level; it stops at the first level not passed (or as soon as that level can't be passed), so it takes 4–20 questions, about 1–3 minutes
+- **"I don't know"** button instead of guessing; the right answer is shown after each question
+- Result screen: suggested level, a score bar for each level, and **Start at N3** / **I'll choose my level** / **Take the test again**
+- Starting at a level opens **every** tab and practice screen there (Vocabulary, Grammar, Kanji, Conversation, Reading, Sentences, Conjugation); earlier levels stay available
+- Doesn't change learned items, reviews, goals or streaks
+- Retake any time from **Settings → Placement test** (shows the last result and date; included in backups)
 
 ## 19. Feedback
 - **Report a mistake** on detail pages; it opens an email with the item details filled in
