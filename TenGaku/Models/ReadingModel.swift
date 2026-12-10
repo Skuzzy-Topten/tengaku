@@ -17,6 +17,18 @@ struct ReadingToken: Codable, Hashable {
         case text = "t", reading = "r", lookup = "l", meaning = "m"
     }
 
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        text = try c.decode(String.self, forKey: .text)
+        // "r": "" (punctuation) or a reading equal to the text (particles, kana) means no furigana.
+        let r = try c.decodeIfPresent(String.self, forKey: .reading)
+        reading = (r?.isEmpty ?? true) || r == text ? nil : r
+        let l = try c.decodeIfPresent(String.self, forKey: .lookup)
+        lookup = (l?.isEmpty ?? true) || l == text ? nil : l
+        let m = try c.decodeIfPresent(String.self, forKey: .meaning)
+        meaning = (m?.isEmpty ?? true) ? nil : m
+    }
+
     var spoken: String { reading ?? text }
 }
 
@@ -59,14 +71,25 @@ struct ReadingPassage: Codable, Identifiable {
         case titleJapanese = "title_japanese"
     }
 
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        id = try c.decode(String.self, forKey: .id)
+        title = try c.decode(String.self, forKey: .title)
+        titleJapanese = try c.decodeIfPresent(String.self, forKey: .titleJapanese)
+        // A missing topic shouldn't hide the whole level.
+        topic = try c.decodeIfPresent(String.self, forKey: .topic) ?? "General"
+        sentences = try c.decode([ReadingSentence].self, forKey: .sentences)
+        questions = try c.decodeIfPresent([ReadingQuestion].self, forKey: .questions) ?? []
+    }
+
     var characterCount: Int { sentences.reduce(0) { $0 + $1.text.count } }
 }
 
 struct ReadingData: Codable {
     let level: String
-    let type: String
-    let description: String
-    let count: Int
+    let type: String?
+    let description: String?
+    let count: Int?
     let passages: [ReadingPassage]
 }
 
@@ -76,12 +99,17 @@ enum ReadingLoader {
         let resource = "\(level.lowercased())_reading"
         guard
             let url = Bundle.main.url(forResource: resource, withExtension: "json"),
-            let data = try? Data(contentsOf: url),
-            let decoded = try? JSONDecoder().decode(ReadingData.self, from: data)
+            let data = try? Data(contentsOf: url)
         else {
             return []
         }
-        return decoded.passages
+        do {
+            return try JSONDecoder().decode(ReadingData.self, from: data).passages
+        } catch {
+            // Shows exactly which passage / field is wrong in the Xcode console.
+            print("⚠️ \(resource).json couldn't be read: \(error)")
+            return []
+        }
     }
 }
 

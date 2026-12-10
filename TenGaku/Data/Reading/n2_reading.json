@@ -8,6 +8,7 @@
       "id": "n2-r001",
       "title": "The Value of Taking Breaks",
       "title_japanese": "休憩を取ることの大切さ",
+      "topic": "Work and health",
       "sentences": [
         {
           "tokens": [
@@ -121,6 +122,7 @@
       "id": "n2-r002",
       "title": "Online Communication",
       "title_japanese": "オンラインでのコミュニケーション",
+      "topic": "Communication",
       "sentences": [
         {
           "tokens": [
@@ -239,6 +241,7 @@
       "id": "n2-r003",
       "title": "Learning from Failure",
       "title_japanese": "失敗から学ぶこと",
+      "topic": "Personal development",
       "sentences": [
         {
           "tokens": [
@@ -352,6 +355,7 @@
       "id": "n2-r004",
       "title": "The Changing Workplace",
       "title_japanese": "変化する職場",
+      "topic": "Work",
       "sentences": [
         {
           "tokens": [
@@ -465,6 +469,7 @@
       "id": "n2-r005",
       "title": "Protecting Local Traditions",
       "title_japanese": "地域の伝統を守る",
+      "topic": "Culture and tradition",
       "sentences": [
         {
           "tokens": [
@@ -600,6 +605,7 @@
       "id": "n2-r006",
       "title": "The Influence of Advertising",
       "title_japanese": "広告が与える影響",
+      "topic": "Society",
       "sentences": [
         {
           "tokens": [
@@ -725,6 +731,7 @@
       "id": "n2-r007",
       "title": "The Importance of Sleep",
       "title_japanese": "睡眠の重要性",
+      "topic": "Health",
       "sentences": [
         {
           "tokens": [
@@ -833,6 +840,7 @@
       "id": "n2-r008",
       "title": "Public Transportation",
       "title_japanese": "公共交通機関の役割",
+      "topic": "Transportation",
       "sentences": [
         {
           "tokens": [
@@ -956,6 +964,7 @@
       "id": "n2-r009",
       "title": "The Meaning of Travel",
       "title_japanese": "旅をする意味",
+      "topic": "Travel",
       "sentences": [
         {
           "tokens": [
@@ -1074,6 +1083,7 @@
       "id": "n2-r010",
       "title": "Technology and Human Creativity",
       "title_japanese": "技術と人間の創造力",
+      "topic": "Technology",
       "sentences": [
         {
           "tokens": [
