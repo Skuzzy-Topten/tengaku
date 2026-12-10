@@ -10,6 +10,9 @@ struct ConversationView: View {
     /// Position of each conversation in its level's file, which sets unlock order.
     @State private var order: [String: Int] = [:]
     @State private var lockedTaps: [String: Int] = [:]
+    @State private var showingTest = false
+    /// Level the open test is for, fixed when it starts.
+    @State private var testLevel = "N5"
 
     @EnvironmentObject private var learned: LearnedStore
     @AppStorage(ConversationUnlocks.testedLevelsKey) private var testedLevelsRaw = ""
@@ -161,6 +164,20 @@ struct ConversationView: View {
             .navigationTitle("Conversation")
             .navigationBarTitleDisplayMode(.inline)
             .searchable(text: $searchText, placement: .navigationBarDrawer(displayMode: .always), prompt: "Search conversations")
+            // Opened from here, outside the scrolling list, so redrawing the list
+            // (every answer updates learned progress) can't close the test.
+            .navigationDestination(isPresented: $showingTest) {
+                QuizView(
+                    makeQuestions: { ConversationUnlocks.makeTest(level: testLevel) },
+                    passMark: ConversationUnlocks.passMark,
+                    passMessage: "All \(testLevel) conversations unlocked",
+                    onFinish: { score, total in
+                        guard total > 0,
+                              Double(score) / Double(total) >= ConversationUnlocks.passMark else { return }
+                        testedLevelsRaw = ConversationUnlocks.addingTested(testLevel, to: testedLevelsRaw)
+                    }
+                )
+            }
             .task(id: selectedLevel) {
                 allItems = ConversationLoader.load(level: selectedLevel.rawValue)
                 order = Dictionary(allItems.enumerated().map { ($1.id, $0) }, uniquingKeysWith: { first, _ in first })
@@ -228,17 +245,9 @@ struct ConversationView: View {
                         .font(.caption)
                         .foregroundColor(.secondary)
 
-                    NavigationLink {
-                        QuizView(
-                            makeQuestions: { ConversationUnlocks.makeTest(level: level) },
-                            passMark: ConversationUnlocks.passMark,
-                            passMessage: "All \(level) conversations unlocked",
-                            onFinish: { score, total in
-                                guard total > 0,
-                                      Double(score) / Double(total) >= ConversationUnlocks.passMark else { return }
-                                testedLevelsRaw = ConversationUnlocks.addingTested(level, to: testedLevelsRaw)
-                            }
-                        )
+                    Button {
+                        testLevel = level
+                        showingTest = true
                     } label: {
                         HStack(spacing: 6) {
                             Image(systemName: "bolt.fill")

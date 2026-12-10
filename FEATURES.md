@@ -68,8 +68,6 @@ TenGaku is an iOS app for learning Japanese from **JLPT N5 to N1**: vocabulary, 
   - A progress card shows "X of Y unlocked" and when the next unlock comes
   - **Unlock with a quick test**: 10 questions from the level; 8 or more right opens every conversation in it
 
-<<<<<<< HEAD
-=======
 ## 7b. Conjugation drills
 - **Conjugation** card on Home (活用)
 - **Verbs**: ます, ない, て, past (た), past negative, potential, passive, causative, volitional, ば-conditional, command
@@ -109,7 +107,6 @@ TenGaku is an iOS app for learning Japanese from **JLPT N5 to N1**: vocabulary, 
   - After answering: the full sentence, why that particle is used, and audio
 - Data in `Data/Sentences/n5_sentences.json` … `n1_sentences.json` (20 sample N5 sentences included)
 
->>>>>>> bbd6fdd (v1.3)
 ## 8. Quizzes & study
 - **Question types**: Japanese → English, English → Japanese, **listening** (hear and choose the meaning), **fill in the blank** (grammar) and **writing** (kanji)
 - Quizzes for vocabulary, grammar, kanji, kana, reviews, today's session and conversation unlock tests
@@ -118,11 +115,6 @@ TenGaku is an iOS app for learning Japanese from **JLPT N5 to N1**: vocabulary, 
 - Confetti for a perfect first try
 - Right answers mark the item as learned
 
-<<<<<<< HEAD
-## 9. Spaced review
-- Every studied item goes into a **review queue**
-- Reviews are spaced out at **0, 1, 3, 7, 16 and 30 days**; a wrong answer sends the item back to the start
-=======
 ## 9. Spaced review (FSRS)
 - Every studied item goes into a **review queue**, scheduled with **FSRS**, the modern algorithm used by Anki
 - **Review screen** with a **Flashcards / Quiz** switch (the choice is remembered)
@@ -134,7 +126,6 @@ TenGaku is an iOS app for learning Japanese from **JLPT N5 to N1**: vocabulary, 
 - Intervals grow beyond a month for well-known items, up to years
 - **Review retention** setting (80–95%) in Settings
 - Existing review progress converts automatically
->>>>>>> bbd6fdd (v1.3)
 - The due count appears on Home and the Progress page
 
 ## 10. Calendar, goals & streaks

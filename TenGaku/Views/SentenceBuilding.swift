@@ -272,7 +272,7 @@ struct WordOrderView: View {
                         .onTapGesture { remove(id) }
                         .draggable(String(id)) { chipLabel(piece, state: .normal) }
                         .dropDestination(for: String.self) { items, _ in
-                            move(items, before: id)
+                            return move(items, before: id)
                         }
                 }
             }
@@ -296,7 +296,7 @@ struct WordOrderView: View {
         )
         .contentShape(Rectangle())
         .dropDestination(for: String.self) { items, _ in
-            add(items)
+            return add(items)
         } isTargeted: { answerTargeted = $0 }
         .modifier(ShakeEffect(shakes: shakes))
         .animation(.snappy(duration: 0.3), value: placed)

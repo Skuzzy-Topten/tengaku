@@ -1,0 +1,286 @@
+
+{
+  "level": "N3",
+  "type": "sentences",
+  "description": "N3 sentences split into words and particles, for word-order and particle drills",
+  "count": 20,
+  "sentences": [
+    {
+      "id": "n3-s001",
+      "english": "I overslept, so I missed the train.",
+      "tokens": [
+        {"t":"寝坊","r":"ねぼう"},
+        {"t":"して"},
+        {"t":"しまった"},
+        {"t":"ので"},
+        {"t":"電車","r":"でんしゃ"},
+        {"t":"に"},
+        {"t":"間に合いませんでした","r":"まにあいませんでした"},
+        {"t":"。"}
+      ]
+    },
+    {
+      "id": "n3-s002",
+      "english": "I have been learning Japanese since I came to Japan.",
+      "tokens": [
+        {"t":"日本","r":"にほん"},
+        {"t":"に"},
+        {"t":"来て","r":"きて"},
+        {"t":"から"},
+        {"t":"ずっと"},
+        {"t":"日本語","r":"にほんご"},
+        {"t":"を"},
+        {"t":"習っています","r":"ならっています"},
+        {"t":"。"}
+      ]
+    },
+    {
+      "id": "n3-s003",
+      "english": "Even though I was tired, I continued studying.",
+      "tokens": [
+        {"t":"疲れていた","r":"つかれていた"},
+        {"t":"のに"},
+        {"t":"勉強","r":"べんきょう"},
+        {"t":"を"},
+        {"t":"続けました","r":"つづけました"},
+        {"t":"。"}
+      ]
+    },
+    {
+      "id": "n3-s004",
+      "english": "I decided to save money for my future.",
+      "tokens": [
+        {"t":"将来","r":"しょうらい"},
+        {"t":"の"},
+        {"t":"ために"},
+        {"t":"お金","r":"おかね"},
+        {"t":"を"},
+        {"t":"貯める","r":"ためる"},
+        {"t":"ことにしました"},
+        {"t":"。"}
+      ]
+    },
+    {
+      "id": "n3-s005",
+      "english": "I heard that this restaurant is famous for its ramen.",
+      "tokens": [
+        {"t":"この"},
+        {"t":"レストラン"},
+        {"t":"は"},
+        {"t":"ラーメン"},
+        {"t":"で"},
+        {"t":"有名だ","r":"ゆうめいだ"},
+        {"t":"そうです"},
+        {"t":"。"}
+      ]
+    },
+    {
+      "id": "n3-s006",
+      "english": "I was made to wait for an hour by my boss.",
+      "tokens": [
+        {"t":"上司","r":"じょうし"},
+        {"t":"に"},
+        {"t":"一時間","r":"いちじかん"},
+        {"t":"も"},
+        {"t":"待たされました","r":"またされました"},
+        {"t":"。"}
+      ]
+    },
+    {
+      "id": "n3-s007",
+      "english": "The more I practice, the better I become.",
+      "tokens": [
+        {"t":"練習","r":"れんしゅう"},
+        {"t":"すれば"},
+        {"t":"する"},
+        {"t":"ほど"},
+        {"t":"上手に","r":"じょうずに"},
+        {"t":"なります"},
+        {"t":"。"}
+      ]
+    },
+    {
+      "id": "n3-s008",
+      "english": "I forgot to lock the door before going out.",
+      "tokens": [
+        {"t":"出かける","r":"でかける"},
+        {"t":"前","r":"まえ"},
+        {"t":"に"},
+        {"t":"ドア"},
+        {"t":"に"},
+        {"t":"鍵","r":"かぎ"},
+        {"t":"を"},
+        {"t":"かける"},
+        {"t":"の"},
+        {"t":"を"},
+        {"t":"忘れてしまいました","r":"わすれてしまいました"},
+        {"t":"。"}
+      ]
+    },
+    {
+      "id": "n3-s009",
+      "english": "I could not attend the meeting because I had a fever.",
+      "tokens": [
+        {"t":"熱","r":"ねつ"},
+        {"t":"が"},
+        {"t":"あった"},
+        {"t":"ため"},
+        {"t":"会議","r":"かいぎ"},
+        {"t":"に"},
+        {"t":"出席できませんでした","r":"しゅっせきできませんでした"},
+        {"t":"。"}
+      ]
+    },
+    {
+      "id": "n3-s010",
+      "english": "I will contact you as soon as I receive the results.",
+      "tokens": [
+        {"t":"結果","r":"けっか"},
+        {"t":"を"},
+        {"t":"受け取ったら","r":"うけとったら"},
+        {"t":"すぐ"},
+        {"t":"連絡します","r":"れんらくします"},
+        {"t":"。"}
+      ]
+    },
+    {
+      "id": "n3-s011",
+      "english": "I am not used to living alone yet.",
+      "tokens": [
+        {"t":"一人暮らし","r":"ひとりぐらし"},
+        {"t":"に"},
+        {"t":"まだ"},
+        {"t":"慣れていません","r":"なれていません"},
+        {"t":"。"}
+      ]
+    },
+    {
+      "id": "n3-s012",
+      "english": "This problem is too difficult for me to solve.",
+      "tokens": [
+        {"t":"この"},
+        {"t":"問題","r":"もんだい"},
+        {"t":"は"},
+        {"t":"私","r":"わたし"},
+        {"t":"に"},
+        {"t":"は"},
+        {"t":"難しすぎて","r":"むずかしすぎて"},
+        {"t":"解けません","r":"とけません"},
+        {"t":"。"}
+      ]
+    },
+    {
+      "id": "n3-s013",
+      "english": "I was told by the teacher to submit the assignment by Friday.",
+      "tokens": [
+        {"t":"先生","r":"せんせい"},
+        {"t":"に"},
+        {"t":"金曜日","r":"きんようび"},
+        {"t":"までに"},
+        {"t":"レポート"},
+        {"t":"を"},
+        {"t":"提出する","r":"ていしゅつする"},
+        {"t":"ように"},
+        {"t":"言われました","r":"いわれました"},
+        {"t":"。"}
+      ]
+    },
+    {
+      "id": "n3-s014",
+      "english": "No matter how busy I am, I try to exercise every day.",
+      "tokens": [
+        {"t":"どんなに"},
+        {"t":"忙しくても","r":"いそがしくても"},
+        {"t":"毎日","r":"まいにち"},
+        {"t":"運動","r":"うんどう"},
+        {"t":"する"},
+        {"t":"ようにしています"},
+        {"t":"。"}
+      ]
+    },
+    {
+      "id": "n3-s015",
+      "english": "I almost forgot my friend's birthday.",
+      "tokens": [
+        {"t":"友達","r":"ともだち"},
+        {"t":"の"},
+        {"t":"誕生日","r":"たんじょうび"},
+        {"t":"を"},
+        {"t":"忘れる","r":"わすれる"},
+        {"t":"ところでした"},
+        {"t":"。"}
+      ]
+    },
+    {
+      "id": "n3-s016",
+      "english": "I wish I had more time to travel.",
+      "tokens": [
+        {"t":"旅行","r":"りょこう"},
+        {"t":"する"},
+        {"t":"時間","r":"じかん"},
+        {"t":"が"},
+        {"t":"もっと"},
+        {"t":"あれば"},
+        {"t":"いい"},
+        {"t":"のに"},
+        {"t":"。"}
+      ]
+    },
+    {
+      "id": "n3-s017",
+      "english": "This book is said to be useful for learning Japanese.",
+      "tokens": [
+        {"t":"この"},
+        {"t":"本","r":"ほん"},
+        {"t":"は"},
+        {"t":"日本語","r":"にほんご"},
+        {"t":"の"},
+        {"t":"勉強","r":"べんきょう"},
+        {"t":"に"},
+        {"t":"役に立つ","r":"やくにたつ"},
+        {"t":"そうです"},
+        {"t":"。"}
+      ]
+    },
+    {
+      "id": "n3-s018",
+      "english": "I could not sleep because I was worried about tomorrow's presentation.",
+      "tokens": [
+        {"t":"明日","r":"あした"},
+        {"t":"の"},
+        {"t":"発表","r":"はっぴょう"},
+        {"t":"が"},
+        {"t":"心配で","r":"しんぱいで"},
+        {"t":"眠れませんでした","r":"ねむれませんでした"},
+        {"t":"。"}
+      ]
+    },
+    {
+      "id": "n3-s019",
+      "english": "I will continue working here as long as possible.",
+      "tokens": [
+        {"t":"できるだけ"},
+        {"t":"長く","r":"ながく"},
+        {"t":"ここ"},
+        {"t":"で"},
+        {"t":"働き続ける","r":"はたらきつづける"},
+        {"t":"つもりです"},
+        {"t":"。"}
+      ]
+    },
+    {
+      "id": "n3-s020",
+      "english": "Although I made a mistake, my colleague helped me.",
+      "tokens": [
+        {"t":"私","r":"わたし"},
+        {"t":"が"},
+        {"t":"間違えた","r":"まちがえた"},
+        {"t":"にもかかわらず"},
+        {"t":"同僚","r":"どうりょう"},
+        {"t":"が"},
+        {"t":"助けてくれました","r":"たすけてくれました"},
+        {"t":"。"}
+      ]
+    }
+  ]
+}
