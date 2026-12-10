@@ -2,7 +2,7 @@
   "level": "N5",
   "type": "reading",
   "description": "Short graded N5 reading passages with marked words and comprehension questions",
-  "count": 4,
+  "count": 10,
   "passages": [
     {
       "id": "n5-r001",

@@ -1,4 +1,4 @@
-# TenGaku 天学
+# TenGaku
 
 An iOS app for learning Japanese from **JLPT N5 to N1**: vocabulary, grammar, kanji, kana, conversations, reading and sentence building, with spaced review, quizzes, streaks and progress tracking.
 

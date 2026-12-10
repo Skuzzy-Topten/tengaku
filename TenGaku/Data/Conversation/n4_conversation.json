@@ -2,7 +2,7 @@
     "level": "N4",
     "type": "conversation",
     "description": "Everyday N4 conversations",
-    "count": 5,
+    "count": 10,
     "conversations": [
         {
             "id": "n4-001",
