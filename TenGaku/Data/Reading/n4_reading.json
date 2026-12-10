@@ -1,0 +1,1250 @@
+
+{
+  "level": "N4",
+  "type": "reading",
+  "description": "Short graded N4 reading passages with marked words, furigana, vocabulary meanings, and comprehension questions",
+  "count": 10,
+  "passages": [
+    {
+      "id": "n4-r001",
+      "title": "A new job",
+      "title_japanese": "新しい仕事",
+      "topic": "Work",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "先月", "r": "せんげつ"},
+            {"t": "から"},
+            {"t": "新しい", "r": "あたらしい"},
+            {"t": "会社", "r": "かいしゃ"},
+            {"t": "で"},
+            {"t": "働いています", "r": "はたらいています", "l": "働く"}
+          ],
+          "english": "I have been working at a new company since last month."
+        },
+        {
+          "tokens": [
+            {"t": "毎朝", "r": "まいあさ"},
+            {"t": "八時", "r": "はちじ"},
+            {"t": "までに"},
+            {"t": "会社", "r": "かいしゃ"},
+            {"t": "へ"},
+            {"t": "行かなければなりません", "r": "いかなければなりません", "l": "行く"}
+          ],
+          "english": "I have to go to the company by eight every morning."
+        },
+        {
+          "tokens": [
+            {"t": "仕事", "r": "しごと"},
+            {"t": "は"},
+            {"t": "まだ"},
+            {"t": "難しい", "r": "むずかしい"},
+            {"t": "ですが"},
+            {"t": "、"},
+            {"t": "少しずつ", "r": "すこしずつ"},
+            {"t": "慣れてきました", "r": "なれてきました", "l": "慣れる"}
+          ],
+          "english": "The work is still difficult, but I am gradually getting used to it."
+        },
+        {
+          "tokens": [
+            {"t": "同じ", "r": "おなじ"},
+            {"t": "部署", "r": "ぶしょ", "m": "department"},
+            {"t": "の"},
+            {"t": "先輩", "r": "せんぱい"},
+            {"t": "が"},
+            {"t": "いつも"},
+            {"t": "仕事", "r": "しごと"},
+            {"t": "を"},
+            {"t": "教えてくれます", "r": "おしえてくれます", "l": "教える"}
+          ],
+          "english": "A senior colleague in the same department always teaches me how to do the work."
+        },
+        {
+          "tokens": [
+            {"t": "分からない", "r": "わからない", "l": "分かる"},
+            {"t": "こと"},
+            {"t": "が"},
+            {"t": "あったら"},
+            {"t": "、"},
+            {"t": "すぐ"},
+            {"t": "質問する", "r": "しつもんする", "l": "質問する"},
+            {"t": "ようにしています"}
+          ],
+          "english": "When there is something I don't understand, I try to ask questions right away."
+        },
+        {
+          "tokens": [
+            {"t": "これから"},
+            {"t": "もっと"},
+            {"t": "仕事", "r": "しごと"},
+            {"t": "を"},
+            {"t": "覚えて", "r": "おぼえて", "l": "覚える"},
+            {"t": "、"},
+            {"t": "一人", "r": "ひとり"},
+            {"t": "で"},
+            {"t": "できる", "l": "できる"},
+            {"t": "ように"},
+            {"t": "なりたい"},
+            {"t": "です"}
+          ],
+          "english": "From now on, I want to learn more about my work and become able to do it by myself."
+        }
+      ],
+      "questions": [
+        {
+          "question": "いつから新しい会社で働いていますか。",
+          "question_reading": "いつからあたらしいかいしゃではたらいていますか。",
+          "question_english": "Since when has the speaker been working at the new company?",
+          "options": ["先週", "先月", "去年", "昨日"],
+          "answer": 1,
+          "sentence": 0
+        },
+        {
+          "question": "分からないことがあったら、どうしますか。",
+          "question_reading": "わからないことがあったら、どうしますか。",
+          "question_english": "What does the speaker do when something is unclear?",
+          "options": [
+            "家に帰ります",
+            "先輩に質問します",
+            "仕事をやめます",
+            "友達に電話します"
+          ],
+          "answer": 1,
+          "sentence": 4
+        },
+        {
+          "question": "この人はこれからどうなりたいですか。",
+          "question_reading": "このひとはこれからどうなりたいですか。",
+          "question_english": "What does the speaker want to become able to do?",
+          "options": [
+            "新しい会社を作る",
+            "先輩になる",
+            "一人で仕事ができる",
+            "毎日休む"
+          ],
+          "answer": 2,
+          "sentence": 5
+        }
+      ]
+    },
+    {
+      "id": "n4-r002",
+      "title": "Learning to cook",
+      "title_japanese": "料理の勉強",
+      "topic": "Daily life",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "最近", "r": "さいきん"},
+            {"t": "、"},
+            {"t": "料理", "r": "りょうり"},
+            {"t": "を"},
+            {"t": "始めました", "r": "はじめました", "l": "始める"}
+          ],
+          "english": "Recently, I started learning to cook."
+        },
+        {
+          "tokens": [
+            {"t": "今まで"},
+            {"t": "ほとんど"},
+            {"t": "料理", "r": "りょうり"},
+            {"t": "を"},
+            {"t": "したことがありませんでした", "l": "する"}
+          ],
+          "english": "Until now, I had almost never cooked."
+        },
+        {
+          "tokens": [
+            {"t": "毎日", "r": "まいにち"},
+            {"t": "仕事", "r": "しごと"},
+            {"t": "が"},
+            {"t": "終わってから"},
+            {"t": "、"},
+            {"t": "簡単な", "r": "かんたんな"},
+            {"t": "料理", "r": "りょうり"},
+            {"t": "を"},
+            {"t": "作っています", "r": "つくっています", "l": "作る"}
+          ],
+          "english": "Every day, after work finishes, I make simple dishes."
+        },
+        {
+          "tokens": [
+            {"t": "昨日", "r": "きのう"},
+            {"t": "は"},
+            {"t": "母", "r": "はは"},
+            {"t": "に"},
+            {"t": "電話して", "r": "でんわして", "l": "電話する"},
+            {"t": "、"},
+            {"t": "カレー", "m": "curry"},
+            {"t": "の"},
+            {"t": "作り方", "r": "つくりかた"},
+            {"t": "を"},
+            {"t": "聞きました", "r": "ききました", "l": "聞く"}
+          ],
+          "english": "Yesterday, I called my mother and asked her how to make curry."
+        },
+        {
+          "tokens": [
+            {"t": "母", "r": "はは"},
+            {"t": "が"},
+            {"t": "教えてくれた"},
+            {"t": "とおりに"},
+            {"t": "作った", "r": "つくった", "l": "作る"},
+            {"t": "ので"},
+            {"t": "、"},
+            {"t": "とても"},
+            {"t": "おいしく"},
+            {"t": "できました", "l": "できる"}
+          ],
+          "english": "Because I made it just as my mother taught me, it turned out very delicious."
+        },
+        {
+          "tokens": [
+            {"t": "これから"},
+            {"t": "は"},
+            {"t": "いろいろな"},
+            {"t": "料理", "r": "りょうり"},
+            {"t": "を"},
+            {"t": "作れる", "r": "つくれる", "l": "作る"},
+            {"t": "ように"},
+            {"t": "なりたい"},
+            {"t": "です"}
+          ],
+          "english": "From now on, I want to become able to cook many different dishes."
+        }
+      ],
+      "questions": [
+        {
+          "question": "いつ料理を始めましたか。",
+          "question_reading": "いつりょうりをはじめましたか。",
+          "question_english": "When did the speaker start cooking?",
+          "options": ["最近", "去年", "子どもの時", "先月"],
+          "answer": 0,
+          "sentence": 0
+        },
+        {
+          "question": "昨日、だれに料理の作り方を聞きましたか。",
+          "question_reading": "きのう、だれにりょうりのつくりかたをききましたか。",
+          "question_english": "Whom did the speaker ask about how to cook yesterday?",
+          "options": ["友達", "先生", "母", "姉"],
+          "answer": 2,
+          "sentence": 3
+        },
+        {
+          "question": "どうしてカレーがおいしくできましたか。",
+          "question_reading": "どうしてカレーがおいしくできましたか。",
+          "question_english": "Why did the curry turn out delicious?",
+          "options": [
+            "高い材料を使ったから",
+            "母が作ってくれたから",
+            "母に教えてもらったとおりに作ったから",
+            "レストランで買ったから"
+          ],
+          "answer": 2,
+          "sentence": 4
+        }
+      ]
+    },
+    {
+      "id": "n4-r003",
+      "title": "Missing the train",
+      "title_japanese": "電車に乗り遅れて",
+      "topic": "Transportation",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "今朝", "r": "けさ"},
+            {"t": "、"},
+            {"t": "寝坊して", "r": "ねぼうして", "l": "寝坊する"},
+            {"t": "しまいました"}
+          ],
+          "english": "This morning, I accidentally overslept."
+        },
+        {
+          "tokens": [
+            {"t": "急いで", "r": "いそいで", "l": "急ぐ"},
+            {"t": "家", "r": "いえ"},
+            {"t": "を"},
+            {"t": "出ました", "r": "でました", "l": "出る"},
+            {"t": "が"},
+            {"t": "、"},
+            {"t": "いつもの"},
+            {"t": "電車", "r": "でんしゃ"},
+            {"t": "に"},
+            {"t": "間に合いませんでした", "r": "まにあいませんでした", "l": "間に合う"}
+          ],
+          "english": "I hurried out of the house, but I couldn't catch my usual train."
+        },
+        {
+          "tokens": [
+            {"t": "次", "r": "つぎ"},
+            {"t": "の"},
+            {"t": "電車", "r": "でんしゃ"},
+            {"t": "は"},
+            {"t": "二十分", "r": "にじゅっぷん"},
+            {"t": "後", "r": "あと"},
+            {"t": "に"},
+            {"t": "来る", "r": "くる"},
+            {"t": "予定", "r": "よてい"},
+            {"t": "でした"}
+          ],
+          "english": "The next train was scheduled to arrive twenty minutes later."
+        },
+        {
+          "tokens": [
+            {"t": "駅", "r": "えき"},
+            {"t": "で"},
+            {"t": "待っている", "r": "まっている", "l": "待つ"},
+            {"t": "間"},
+            {"t": "に"},
+            {"t": "、"},
+            {"t": "会社", "r": "かいしゃ"},
+            {"t": "へ"},
+            {"t": "遅れる", "r": "おくれる", "l": "遅れる"},
+            {"t": "と"},
+            {"t": "電話しました", "r": "でんわしました", "l": "電話する"}
+          ],
+          "english": "While waiting at the station, I called the company to say I would be late."
+        },
+        {
+          "tokens": [
+            {"t": "会社", "r": "かいしゃ"},
+            {"t": "に"},
+            {"t": "着いた", "r": "ついた", "l": "着く"},
+            {"t": "時"},
+            {"t": "、"},
+            {"t": "会議", "r": "かいぎ"},
+            {"t": "は"},
+            {"t": "もう"},
+            {"t": "始まっていました", "r": "はじまっていました", "l": "始まる"}
+          ],
+          "english": "When I arrived at the company, the meeting had already started."
+        },
+        {
+          "tokens": [
+            {"t": "明日", "r": "あした"},
+            {"t": "から"},
+            {"t": "は"},
+            {"t": "もっと"},
+            {"t": "早く", "r": "はやく"},
+            {"t": "起きよう", "r": "おきよう", "l": "起きる"},
+            {"t": "と"},
+            {"t": "思います", "r": "おもいます", "l": "思う"}
+          ],
+          "english": "Starting tomorrow, I think I will wake up earlier."
+        }
+      ],
+      "questions": [
+        {
+          "question": "今朝、どうしていつもの電車に乗れませんでしたか。",
+          "question_reading": "けさ、どうしていつものでんしゃにのれませんでしたか。",
+          "question_english": "Why couldn't the speaker catch the usual train?",
+          "options": [
+            "電車が来なかったから",
+            "寝坊したから",
+            "駅が遠かったから",
+            "道に迷ったから"
+          ],
+          "answer": 1,
+          "sentence": 0
+        },
+        {
+          "question": "次の電車は何分後に来る予定でしたか。",
+          "question_reading": "つぎのでんしゃはなんぷんごにくるよていでしたか。",
+          "question_english": "How many minutes later was the next train scheduled to arrive?",
+          "options": ["十分", "十五分", "二十分", "三十分"],
+          "answer": 2,
+          "sentence": 2
+        },
+        {
+          "question": "会社に着いた時、会議はどうなっていましたか。",
+          "question_reading": "かいしゃについたとき、かいぎはどうなっていましたか。",
+          "question_english": "What had happened to the meeting when the speaker arrived?",
+          "options": [
+            "まだ始まっていませんでした",
+            "もう終わっていました",
+            "もう始まっていました",
+            "中止になっていました"
+          ],
+          "answer": 2,
+          "sentence": 4
+        }
+      ]
+    },
+    {
+      "id": "n4-r004",
+      "title": "A helpful neighbor",
+      "title_japanese": "親切な隣人",
+      "topic": "Neighborhood",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "先週", "r": "せんしゅう"},
+            {"t": "、"},
+            {"t": "新しい"},
+            {"t": "家", "r": "いえ"},
+            {"t": "に"},
+            {"t": "引っ越しました", "r": "ひっこしました", "l": "引っ越す"}
+          ],
+          "english": "Last week, I moved into a new house."
+        },
+        {
+          "tokens": [
+            {"t": "隣", "r": "となり"},
+            {"t": "に"},
+            {"t": "住んでいる", "r": "すんでいる", "l": "住む"},
+            {"t": "人", "r": "ひと"},
+            {"t": "は"},
+            {"t": "とても"},
+            {"t": "親切", "r": "しんせつ"},
+            {"t": "です"}
+          ],
+          "english": "The person living next door is very kind."
+        },
+        {
+          "tokens": [
+            {"t": "引っ越した", "r": "ひっこした", "l": "引っ越す"},
+            {"t": "日"},
+            {"t": "に"},
+            {"t": "、"},
+            {"t": "おいしい"},
+            {"t": "お菓子", "r": "おかし"},
+            {"t": "を"},
+            {"t": "持ってきてくれました", "r": "もってきてくれました", "l": "持ってくる"}
+          ],
+          "english": "On the day I moved, they brought me some delicious sweets."
+        },
+        {
+          "tokens": [
+            {"t": "近く", "r": "ちかく"},
+            {"t": "に"},
+            {"t": "ある"},
+            {"t": "スーパー", "m": "supermarket"},
+            {"t": "や"},
+            {"t": "病院", "r": "びょういん"},
+            {"t": "の"},
+            {"t": "場所", "r": "ばしょ"},
+            {"t": "も"},
+            {"t": "教えてくれました", "r": "おしえてくれました", "l": "教える"}
+          ],
+          "english": "They also showed me where the nearby supermarket and hospital are."
+        },
+        {
+          "tokens": [
+            {"t": "私は"},
+            {"t": "まだ"},
+            {"t": "この"},
+            {"t": "町", "r": "まち"},
+            {"t": "の"},
+            {"t": "こと"},
+            {"t": "を"},
+            {"t": "よく"},
+            {"t": "知りません"},
+            {"t": "。"}
+          ],
+          "english": "I still don't know much about this town."
+        },
+        {
+          "tokens": [
+            {"t": "これから"},
+            {"t": "少しずつ", "r": "すこしずつ"},
+            {"t": "町", "r": "まち"},
+            {"t": "の"},
+            {"t": "人", "r": "ひと"},
+            {"t": "と"},
+            {"t": "仲良く", "r": "なかよく"},
+            {"t": "なりたい"},
+            {"t": "です"}
+          ],
+          "english": "From now on, I want to gradually become friends with the people in this town."
+        }
+      ],
+      "questions": [
+        {
+          "question": "いつ新しい家に引っ越しましたか。",
+          "question_reading": "いつあたらしいいえにひっこしましたか。",
+          "question_english": "When did the speaker move into the new house?",
+          "options": ["昨日", "先週", "先月", "去年"],
+          "answer": 1,
+          "sentence": 0
+        },
+        {
+          "question": "隣の人は何を持ってきてくれましたか。",
+          "question_reading": "となりのひとはなにをもってきてくれましたか。",
+          "question_english": "What did the neighbor bring?",
+          "options": ["花", "本", "お菓子", "飲み物"],
+          "answer": 2,
+          "sentence": 2
+        },
+        {
+          "question": "隣の人は何を教えてくれましたか。",
+          "question_reading": "となりのひとはなにをおしえてくれましたか。",
+          "question_english": "What did the neighbor tell the speaker?",
+          "options": [
+            "駅への行き方",
+            "近くの店や病院の場所",
+            "日本語の勉強方法",
+            "料理の作り方"
+          ],
+          "answer": 1,
+          "sentence": 3
+        }
+      ]
+    },
+    {
+      "id": "n4-r005",
+      "title": "A book I enjoyed",
+      "title_japanese": "面白かった本",
+      "topic": "Hobbies",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "昨日", "r": "きのう"},
+            {"t": "、"},
+            {"t": "図書館", "r": "としょかん"},
+            {"t": "で"},
+            {"t": "面白そうな"},
+            {"t": "本", "r": "ほん"},
+            {"t": "を"},
+            {"t": "見つけました", "r": "みつけました", "l": "見つける"}
+          ],
+          "english": "Yesterday, I found an interesting-looking book at the library."
+        },
+        {
+          "tokens": [
+            {"t": "その"},
+            {"t": "本", "r": "ほん"},
+            {"t": "は"},
+            {"t": "外国", "r": "がいこく"},
+            {"t": "の"},
+            {"t": "町", "r": "まち"},
+            {"t": "について"},
+            {"t": "書いてあります", "r": "かいてあります", "l": "書く"}
+          ],
+          "english": "That book is written about cities in foreign countries."
+        },
+        {
+          "tokens": [
+            {"t": "写真", "r": "しゃしん"},
+            {"t": "が"},
+            {"t": "たくさん"},
+            {"t": "載っていて", "r": "のっていて", "l": "載る"},
+            {"t": "、"},
+            {"t": "とても"},
+            {"t": "分かりやすい", "r": "わかりやすい"}
+          ],
+          "english": "It has many photographs and is very easy to understand."
+        },
+        {
+          "tokens": [
+            {"t": "特に", "r": "とくに"},
+            {"t": "イタリア", "m": "Italy"},
+            {"t": "の"},
+            {"t": "写真", "r": "しゃしん"},
+            {"t": "が"},
+            {"t": "気に入りました", "r": "きにいりました", "l": "気に入る"}
+          ],
+          "english": "I especially liked the photographs of Italy."
+        },
+        {
+          "tokens": [
+            {"t": "いつか"},
+            {"t": "イタリア", "m": "Italy"},
+            {"t": "へ"},
+            {"t": "行ってみたい", "r": "いってみたい", "l": "行く"},
+            {"t": "と"},
+            {"t": "思いました", "r": "おもいました", "l": "思う"}
+          ],
+          "english": "I thought that I would like to visit Italy someday."
+        },
+        {
+          "tokens": [
+            {"t": "この"},
+            {"t": "本", "r": "ほん"},
+            {"t": "を"},
+            {"t": "読んで", "r": "よんで", "l": "読む"},
+            {"t": "、"},
+            {"t": "外国", "r": "がいこく"},
+            {"t": "の"},
+            {"t": "文化", "r": "ぶんか"},
+            {"t": "について"},
+            {"t": "もっと"},
+            {"t": "知りたくなりました", "r": "しりたくなりました", "l": "知る"}
+          ],
+          "english": "After reading this book, I wanted to learn more about foreign cultures."
+        }
+      ],
+      "questions": [
+        {
+          "question": "どこで本を見つけましたか。",
+          "question_reading": "どこでほんをみつけましたか。",
+          "question_english": "Where did the speaker find the book?",
+          "options": ["本屋", "学校", "図書館", "友達の家"],
+          "answer": 2,
+          "sentence": 0
+        },
+        {
+          "question": "本には何がたくさん載っていますか。",
+          "question_reading": "ほんにはなにがたくさんのっていますか。",
+          "question_english": "What does the book contain many of?",
+          "options": ["写真", "地図", "手紙", "絵"],
+          "answer": 0,
+          "sentence": 2
+        },
+        {
+          "question": "この本を読んで、何をしたいと思いましたか。",
+          "question_reading": "このほんをよんで、なにをしたいとおもいましたか。",
+          "question_english": "What did the speaker want to do after reading the book?",
+          "options": [
+            "新しい本を書く",
+            "イタリアへ行ってみる",
+            "図書館で働く",
+            "写真を撮る"
+          ],
+          "answer": 1,
+          "sentence": 4
+        }
+      ]
+    },
+    {
+      "id": "n4-r006",
+      "title": "A change in the weather",
+      "title_japanese": "天気の変化",
+      "topic": "Weather",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "朝", "r": "あさ"},
+            {"t": "は"},
+            {"t": "晴れていました", "r": "はれていました", "l": "晴れる"},
+            {"t": "が"},
+            {"t": "、"},
+            {"t": "午後", "r": "ごご"},
+            {"t": "から"},
+            {"t": "雨", "r": "あめ"},
+            {"t": "が"},
+            {"t": "降り始めました", "r": "ふりはじめました", "l": "降る"}
+          ],
+          "english": "It was sunny in the morning, but it started raining in the afternoon."
+        },
+        {
+          "tokens": [
+            {"t": "天気予報", "r": "てんきよほう"},
+            {"t": "では"},
+            {"t": "雨", "r": "あめ"},
+            {"t": "が"},
+            {"t": "降る", "r": "ふる"},
+            {"t": "と"},
+            {"t": "言っていませんでした", "l": "言う"}
+          ],
+          "english": "The weather forecast had not said that it would rain."
+        },
+        {
+          "tokens": [
+            {"t": "傘", "r": "かさ"},
+            {"t": "を"},
+            {"t": "持ってこなかった", "r": "もってこなかった", "l": "持ってくる"},
+            {"t": "ので"},
+            {"t": "、"},
+            {"t": "とても"},
+            {"t": "困りました", "r": "こまりました", "l": "困る"}
+          ],
+          "english": "Because I hadn't brought an umbrella, I was in trouble."
+        },
+        {
+          "tokens": [
+            {"t": "近く", "r": "ちかく"},
+            {"t": "の"},
+            {"t": "店", "r": "みせ"},
+            {"t": "で"},
+            {"t": "傘", "r": "かさ"},
+            {"t": "を"},
+            {"t": "買おう", "r": "かおう", "l": "買う"},
+            {"t": "と"},
+            {"t": "思いました", "r": "おもいました", "l": "思う"}
+          ],
+          "english": "I thought about buying an umbrella at a nearby store."
+        },
+        {
+          "tokens": [
+            {"t": "しかし"},
+            {"t": "、"},
+            {"t": "店", "r": "みせ"},
+            {"t": "に"},
+            {"t": "着いた", "r": "ついた", "l": "着く"},
+            {"t": "時"},
+            {"t": "、"},
+            {"t": "雨", "r": "あめ"},
+            {"t": "は"},
+            {"t": "もう"},
+            {"t": "止んでいました", "r": "やんでいました", "l": "止む"}
+          ],
+          "english": "However, by the time I arrived at the store, the rain had already stopped."
+        },
+        {
+          "tokens": [
+            {"t": "結局", "r": "けっきょく"},
+            {"t": "、"},
+            {"t": "傘", "r": "かさ"},
+            {"t": "を"},
+            {"t": "買わないで", "r": "かわないで", "l": "買う"},
+            {"t": "家", "r": "いえ"},
+            {"t": "に"},
+            {"t": "帰りました", "r": "かえりました", "l": "帰る"}
+          ],
+          "english": "In the end, I went home without buying an umbrella."
+        }
+      ],
+      "questions": [
+        {
+          "question": "朝の天気はどうでしたか。",
+          "question_reading": "あさのてんきはどうでしたか。",
+          "question_english": "How was the weather in the morning?",
+          "options": ["雨でした", "雪でした", "晴れていました", "曇っていました"],
+          "answer": 2,
+          "sentence": 0
+        },
+        {
+          "question": "どうして困りましたか。",
+          "question_reading": "どうしてこまりましたか。",
+          "question_english": "Why was the speaker in trouble?",
+          "options": [
+            "お金がなかったから",
+            "傘を持ってこなかったから",
+            "店が閉まっていたから",
+            "道に迷ったから"
+          ],
+          "answer": 1,
+          "sentence": 2
+        },
+        {
+          "question": "結局、傘を買いましたか。",
+          "question_reading": "けっきょく、かさをかいましたか。",
+          "question_english": "Did the speaker buy an umbrella in the end?",
+          "options": [
+            "はい、二本買いました",
+            "はい、一本買いました",
+            "いいえ、買いませんでした",
+            "分かりません"
+          ],
+          "answer": 2,
+          "sentence": 5
+        }
+      ]
+    },
+    {
+      "id": "n4-r007",
+      "title": "Preparing for an exam",
+      "title_japanese": "試験の準備",
+      "topic": "Education",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "来月", "r": "らいげつ"},
+            {"t": "、"},
+            {"t": "日本語", "r": "にほんご"},
+            {"t": "の"},
+            {"t": "試験", "r": "しけん"},
+            {"t": "を"},
+            {"t": "受ける", "r": "うける"},
+            {"t": "予定", "r": "よてい"},
+            {"t": "です"}
+          ],
+          "english": "I am planning to take a Japanese exam next month."
+        },
+        {
+          "tokens": [
+            {"t": "毎日", "r": "まいにち"},
+            {"t": "二時間", "r": "にじかん"},
+            {"t": "ぐらい"},
+            {"t": "勉強する", "r": "べんきょうする"},
+            {"t": "ようにしています"}
+          ],
+          "english": "I try to study for about two hours every day."
+        },
+        {
+          "tokens": [
+            {"t": "漢字", "r": "かんじ"},
+            {"t": "は"},
+            {"t": "覚える", "r": "おぼえる"},
+            {"t": "の"},
+            {"t": "が"},
+            {"t": "大変", "r": "たいへん"},
+            {"t": "ですが"},
+            {"t": "、"},
+            {"t": "少しずつ", "r": "すこしずつ"},
+            {"t": "覚えています", "r": "おぼえています", "l": "覚える"}
+          ],
+          "english": "Memorizing kanji is difficult, but I am learning them little by little."
+        },
+        {
+          "tokens": [
+            {"t": "分からない", "r": "わからない", "l": "分かる"},
+            {"t": "言葉", "r": "ことば"},
+            {"t": "は"},
+            {"t": "ノート", "m": "notebook"},
+            {"t": "に"},
+            {"t": "書いておきます", "r": "かいておきます", "l": "書く"}
+          ],
+          "english": "I write down words I don't understand in my notebook for later."
+        },
+        {
+          "tokens": [
+            {"t": "週末", "r": "しゅうまつ"},
+            {"t": "は"},
+            {"t": "友達", "r": "ともだち"},
+            {"t": "と"},
+            {"t": "一緒", "r": "いっしょ"},
+            {"t": "に"},
+            {"t": "問題", "r": "もんだい"},
+            {"t": "を"},
+            {"t": "解いて", "r": "といて", "l": "解く"},
+            {"t": "みます"}
+          ],
+          "english": "On the weekend, I will try solving questions together with my friend."
+        },
+        {
+          "tokens": [
+            {"t": "試験", "r": "しけん"},
+            {"t": "に"},
+            {"t": "合格できる", "r": "ごうかくできる", "l": "合格する"},
+            {"t": "ように"},
+            {"t": "、"},
+            {"t": "これからも"},
+            {"t": "頑張ります", "r": "がんばります", "l": "頑張る"}
+          ],
+          "english": "I will keep doing my best so that I can pass the exam."
+        }
+      ],
+      "questions": [
+        {
+          "question": "試験はいつありますか。",
+          "question_reading": "しけんはいつありますか。",
+          "question_english": "When is the exam?",
+          "options": ["来週", "来月", "今年の終わり", "明日"],
+          "answer": 1,
+          "sentence": 0
+        },
+        {
+          "question": "毎日どのくらい勉強していますか。",
+          "question_reading": "まいにちどのくらいべんきょうしていますか。",
+          "question_english": "How long does the speaker study every day?",
+          "options": ["一時間", "二時間ぐらい", "三時間", "五時間"],
+          "answer": 1,
+          "sentence": 1
+        },
+        {
+          "question": "週末に友達と何をしますか。",
+          "question_reading": "しゅうまつにともだちとなにをしますか。",
+          "question_english": "What will the speaker do with a friend on the weekend?",
+          "options": [
+            "映画を見る",
+            "旅行する",
+            "問題を解く",
+            "買い物する"
+          ],
+          "answer": 2,
+          "sentence": 4
+        }
+      ]
+    },
+    {
+      "id": "n4-r008",
+      "title": "An unexpected visitor",
+      "title_japanese": "突然のお客さん",
+      "topic": "Daily life",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "昨日", "r": "きのう"},
+            {"t": "の"},
+            {"t": "午後", "r": "ごご"},
+            {"t": "、"},
+            {"t": "友達", "r": "ともだち"},
+            {"t": "が"},
+            {"t": "突然", "r": "とつぜん"},
+            {"t": "家", "r": "いえ"},
+            {"t": "に"},
+            {"t": "来ました", "r": "きました", "l": "来る"}
+          ],
+          "english": "Yesterday afternoon, a friend suddenly came to my house."
+        },
+        {
+          "tokens": [
+            {"t": "その"},
+            {"t": "友達", "r": "ともだち"},
+            {"t": "は"},
+            {"t": "近く", "r": "ちかく"},
+            {"t": "の"},
+            {"t": "町", "r": "まち"},
+            {"t": "に"},
+            {"t": "住んでいる", "r": "すんでいる", "l": "住む"},
+            {"t": "ので"},
+            {"t": "、"},
+            {"t": "よく"},
+            {"t": "遊びに来ます", "r": "あそびにきます", "l": "遊びに来る"}
+          ],
+          "english": "That friend lives in a nearby town, so they often come to visit."
+        },
+        {
+          "tokens": [
+            {"t": "ちょうど"},
+            {"t": "お茶", "r": "おちゃ"},
+            {"t": "を"},
+            {"t": "飲もう", "r": "のもう", "l": "飲む"},
+            {"t": "としていた"},
+            {"t": "ところ"},
+            {"t": "でした"}
+          ],
+          "english": "I was just about to drink some tea."
+        },
+        {
+          "tokens": [
+            {"t": "友達", "r": "ともだち"},
+            {"t": "は"},
+            {"t": "旅行", "r": "りょこう"},
+            {"t": "の"},
+            {"t": "写真", "r": "しゃしん"},
+            {"t": "を"},
+            {"t": "見せてくれました", "r": "みせてくれました", "l": "見せる"}
+          ],
+          "english": "My friend showed me photographs from a trip."
+        },
+        {
+          "tokens": [
+            {"t": "写真", "r": "しゃしん"},
+            {"t": "には"},
+            {"t": "海", "r": "うみ"},
+            {"t": "や"},
+            {"t": "山", "r": "やま"},
+            {"t": "が"},
+            {"t": "たくさん"},
+            {"t": "写っていました", "r": "うつっていました", "l": "写る"}
+          ],
+          "english": "There were many pictures of the sea and mountains in the photographs."
+        },
+        {
+          "tokens": [
+            {"t": "写真", "r": "しゃしん"},
+            {"t": "を"},
+            {"t": "見ながら"},
+            {"t": "、"},
+            {"t": "旅行", "r": "りょこう"},
+            {"t": "の"},
+            {"t": "話", "r": "はなし"},
+            {"t": "を"},
+            {"t": "たくさん"},
+            {"t": "聞きました", "r": "ききました", "l": "聞く"}
+          ],
+          "english": "While looking at the photographs, I listened to many stories about the trip."
+        }
+      ],
+      "questions": [
+        {
+          "question": "友達はいつ家に来ましたか。",
+          "question_reading": "ともだちはいついえにきましたか。",
+          "question_english": "When did the friend come to the speaker's house?",
+          "options": [
+            "昨日の朝",
+            "昨日の午後",
+            "今日の朝",
+            "今日の夜"
+          ],
+          "answer": 1,
+          "sentence": 0
+        },
+        {
+          "question": "友達はどうしてよく遊びに来ますか。",
+          "question_reading": "ともだちはどうしてよくあそびにきますか。",
+          "question_english": "Why does the friend often come to visit?",
+          "options": [
+            "近くの町に住んでいるから",
+            "同じ会社で働いているから",
+            "学校が近いから",
+            "家族だから"
+          ],
+          "answer": 0,
+          "sentence": 1
+        },
+        {
+          "question": "友達は何を見せてくれましたか。",
+          "question_reading": "ともだちはなにをみせてくれましたか。",
+          "question_english": "What did the friend show the speaker?",
+          "options": [
+            "新しい本",
+            "旅行の写真",
+            "映画のチケット",
+            "買った服"
+          ],
+          "answer": 1,
+          "sentence": 3
+        }
+      ]
+    },
+    {
+      "id": "n4-r009",
+      "title": "Taking care of a pet",
+      "title_japanese": "ペットの世話",
+      "topic": "Animals",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "私", "r": "わたし"},
+            {"t": "の"},
+            {"t": "家", "r": "いえ"},
+            {"t": "では"},
+            {"t": "小さい"},
+            {"t": "犬", "r": "いぬ"},
+            {"t": "を"},
+            {"t": "飼っています", "r": "かっています", "l": "飼う"}
+          ],
+          "english": "My family keeps a small dog at home."
+        },
+        {
+          "tokens": [
+            {"t": "犬", "r": "いぬ"},
+            {"t": "の"},
+            {"t": "名前", "r": "なまえ"},
+            {"t": "は"},
+            {"t": "ポチ", "m": "Pochi (a dog's name)"},
+            {"t": "です"}
+          ],
+          "english": "The dog's name is Pochi."
+        },
+        {
+          "tokens": [
+            {"t": "毎朝", "r": "まいあさ"},
+            {"t": "、"},
+            {"t": "学校", "r": "がっこう"},
+            {"t": "へ"},
+            {"t": "行く", "r": "いく"},
+            {"t": "前", "r": "まえ"},
+            {"t": "に"},
+            {"t": "散歩", "r": "さんぽ"},
+            {"t": "に"},
+            {"t": "連れて行きます", "r": "つれていきます", "l": "連れて行く"}
+          ],
+          "english": "Every morning, before going to school, I take Pochi for a walk."
+        },
+        {
+          "tokens": [
+            {"t": "学校", "r": "がっこう"},
+            {"t": "から"},
+            {"t": "帰った", "r": "かえった", "l": "帰る"},
+            {"t": "後"},
+            {"t": "で"},
+            {"t": "、"},
+            {"t": "えさ", "m": "pet food"},
+            {"t": "を"},
+            {"t": "あげます", "l": "あげる"}
+          ],
+          "english": "After I come home from school, I give Pochi food."
+        },
+        {
+          "tokens": [
+            {"t": "雨", "r": "あめ"},
+            {"t": "の"},
+            {"t": "日", "r": "ひ"},
+            {"t": "は"},
+            {"t": "外", "r": "そと"},
+            {"t": "で"},
+            {"t": "遊べない", "r": "あそべない", "l": "遊ぶ"},
+            {"t": "ので"},
+            {"t": "、"},
+            {"t": "家", "r": "いえ"},
+            {"t": "の"},
+            {"t": "中", "r": "なか"},
+            {"t": "で"},
+            {"t": "遊びます", "r": "あそびます", "l": "遊ぶ"}
+          ],
+          "english": "On rainy days, Pochi cannot play outside, so we play inside the house."
+        },
+        {
+          "tokens": [
+            {"t": "犬", "r": "いぬ"},
+            {"t": "の"},
+            {"t": "世話", "r": "せわ"},
+            {"t": "は"},
+            {"t": "大変", "r": "たいへん"},
+            {"t": "ですが"},
+            {"t": "、"},
+            {"t": "毎日", "r": "まいにち"},
+            {"t": "楽しい", "r": "たのしい"},
+            {"t": "です"}
+          ],
+          "english": "Taking care of a dog is hard, but every day is enjoyable."
+        }
+      ],
+      "questions": [
+        {
+          "question": "犬の名前は何ですか。",
+          "question_reading": "いぬのなまえはなんですか。",
+          "question_english": "What is the dog's name?",
+          "options": ["タロウ", "ポチ", "ハナ", "クロ"],
+          "answer": 1,
+          "sentence": 1
+        },
+        {
+          "question": "毎朝、いつ散歩に連れて行きますか。",
+          "question_reading": "まいあさ、いつさんぽにつれていきますか。",
+          "question_english": "When does the speaker take the dog for a walk?",
+          "options": [
+            "学校へ行く前",
+            "学校から帰った後",
+            "昼ご飯の後",
+            "夜寝る前"
+          ],
+          "answer": 0,
+          "sentence": 2
+        },
+        {
+          "question": "雨の日はどこで犬と遊びますか。",
+          "question_reading": "あめのひはどこでいぬとあそびますか。",
+          "question_english": "Where does the speaker play with the dog on rainy days?",
+          "options": ["公園", "学校", "家の中", "庭"],
+          "answer": 2,
+          "sentence": 4
+        }
+      ]
+    },
+    {
+      "id": "n4-r010",
+      "title": "Planning a summer vacation",
+      "title_japanese": "夏休みの計画",
+      "topic": "Travel",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "もうすぐ"},
+            {"t": "夏休み", "r": "なつやすみ"},
+            {"t": "が"},
+            {"t": "始まります", "r": "はじまります", "l": "始まる"}
+          ],
+          "english": "Summer vacation will start soon."
+        },
+        {
+          "tokens": [
+            {"t": "今年", "r": "ことし"},
+            {"t": "は"},
+            {"t": "家族", "r": "かぞく"},
+            {"t": "と"},
+            {"t": "北海道", "r": "ほっかいどう"},
+            {"t": "へ"},
+            {"t": "旅行", "r": "りょこう"},
+            {"t": "する"},
+            {"t": "予定", "r": "よてい"},
+            {"t": "です"}
+          ],
+          "english": "This year, I plan to travel to Hokkaido with my family."
+        },
+        {
+          "tokens": [
+            {"t": "北海道", "r": "ほっかいどう"},
+            {"t": "は"},
+            {"t": "夏", "r": "なつ"},
+            {"t": "でも"},
+            {"t": "涼しい", "r": "すずしい"},
+            {"t": "と"},
+            {"t": "聞きました", "r": "ききました", "l": "聞く"}
+          ],
+          "english": "I heard that Hokkaido is cool even in summer."
+        },
+        {
+          "tokens": [
+            {"t": "旅行", "r": "りょこう"},
+            {"t": "の"},
+            {"t": "ために"},
+            {"t": "、"},
+            {"t": "先月", "r": "せんげつ"},
+            {"t": "から"},
+            {"t": "少しずつ", "r": "すこしずつ"},
+            {"t": "お金", "r": "おかね"},
+            {"t": "を"},
+            {"t": "貯めています", "r": "ためています", "l": "貯める"}
+          ],
+          "english": "I have been saving money little by little since last month for the trip."
+        },
+        {
+          "tokens": [
+            {"t": "北海道", "r": "ほっかいどう"},
+            {"t": "では"},
+            {"t": "有名な", "r": "ゆうめいな"},
+            {"t": "ラーメン", "m": "ramen"},
+            {"t": "を"},
+            {"t": "食べたり"},
+            {"t": "、"},
+            {"t": "美しい", "r": "うつくしい"},
+            {"t": "景色", "r": "けしき"},
+            {"t": "を"},
+            {"t": "見たり"},
+            {"t": "したい"},
+            {"t": "です"}
+          ],
+          "english": "In Hokkaido, I want to do things like eat famous ramen and see beautiful scenery."
+        },
+        {
+          "tokens": [
+            {"t": "まだ"},
+            {"t": "ホテル", "m": "hotel"},
+            {"t": "を"},
+            {"t": "予約していない", "r": "よやくしていない", "l": "予約する"},
+            {"t": "ので"},
+            {"t": "、"},
+            {"t": "今週中", "r": "こんしゅうちゅう"},
+            {"t": "に"},
+            {"t": "決める", "r": "きめる"},
+            {"t": "つもり"},
+            {"t": "です"}
+          ],
+          "english": "I haven't booked a hotel yet, so I intend to decide on one this week."
+        },
+        {
+          "tokens": [
+            {"t": "家族", "r": "かぞく"},
+            {"t": "みんな"},
+            {"t": "が"},
+            {"t": "楽しみにしています", "r": "たのしみにしています", "l": "楽しみにする"}
+          ],
+          "english": "Everyone in my family is looking forward to it."
+        }
+      ],
+      "questions": [
+        {
+          "question": "今年の夏休みにどこへ行く予定ですか。",
+          "question_reading": "ことしのなつやすみにどこへいくよていですか。",
+          "question_english": "Where does the speaker plan to go during summer vacation this year?",
+          "options": ["沖縄", "京都", "北海道", "東京"],
+          "answer": 2,
+          "sentence": 1
+        },
+        {
+          "question": "どうして北海道へ行きたいですか。",
+          "question_reading": "どうしてほっかいどうへいきたいですか。",
+          "question_english": "Why does the speaker want to go to Hokkaido?",
+          "options": [
+            "夏でも涼しいと聞いたから",
+            "友達が住んでいるから",
+            "仕事があるから",
+            "買い物をしたいから"
+          ],
+          "answer": 0,
+          "sentence": 2
+        },
+        {
+          "question": "ホテルについて、これから何をするつもりですか。",
+          "question_reading": "ホテルについて、これからなにをするつもりですか。",
+          "question_english": "What does the speaker intend to do about the hotel?",
+          "options": [
+            "予約をキャンセルする",
+            "今週中に決める",
+            "友達の家に泊まる",
+            "旅行の後で予約する"
+          ],
+          "answer": 1,
+          "sentence": 5
+        }
+      ]
+    }
+  ]
+}

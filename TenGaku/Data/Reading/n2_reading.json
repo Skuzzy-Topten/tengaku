@@ -1,0 +1,1204 @@
+{
+  "level": "N2",
+  "type": "reading",
+  "description": "Intermediate-to-advanced N2 Japanese reading passages with furigana, vocabulary meanings, English translations, and comprehension questions",
+  "count": 10,
+  "passages": [
+    {
+      "id": "n2-r001",
+      "title": "The Value of Taking Breaks",
+      "title_japanese": "休憩を取ることの大切さ",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "仕事", "r": "しごと", "m": "work", "l": "仕事"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "忙しく", "r": "いそがしく", "m": "busy", "l": "忙しい"},
+            {"t": "なる", "r": "なる", "m": "to become", "l": "なる"},
+            {"t": "と", "r": "と", "m": "when", "l": "と"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "休憩", "r": "きゅうけい", "m": "break", "l": "休憩"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "取る", "r": "とる", "m": "to take", "l": "取る"},
+            {"t": "時間", "r": "じかん", "m": "time", "l": "時間"},
+            {"t": "さえ", "r": "さえ", "m": "even", "l": "さえ"},
+            {"t": "惜しく", "r": "おしく", "m": "reluctant to give up", "l": "惜しい"},
+            {"t": "感じる", "r": "かんじる", "m": "to feel", "l": "感じる"},
+            {"t": "人", "r": "ひと", "m": "person", "l": "人"},
+            {"t": "も", "r": "も", "m": "also", "l": "も"},
+            {"t": "いる", "r": "いる", "m": "there are", "l": "いる"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "When work becomes busy, some people even feel reluctant to take time for a break."
+        },
+        {
+          "tokens": [
+            {"t": "しかし", "r": "しかし", "m": "however", "l": "しかし"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "長時間", "r": "ちょうじかん", "m": "a long period", "l": "長時間"},
+            {"t": "集中", "r": "しゅうちゅう", "m": "concentration", "l": "集中"},
+            {"t": "し続ける", "r": "しつづける", "m": "to continue doing", "l": "し続ける"},
+            {"t": "と", "r": "と", "m": "if", "l": "と"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "かえって", "r": "かえって", "m": "on the contrary", "l": "かえって"},
+            {"t": "効率", "r": "こうりつ", "m": "efficiency", "l": "効率"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "下がる", "r": "さがる", "m": "to decrease", "l": "下がる"},
+            {"t": "場合", "r": "ばあい", "m": "case", "l": "場合"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "ある", "r": "ある", "m": "there are", "l": "ある"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "However, if you continue concentrating for a long time, your efficiency may actually decrease."
+        },
+        {
+          "tokens": [
+            {"t": "適度", "r": "てきど", "m": "moderate", "l": "適度"},
+            {"t": "に", "r": "に", "m": "adverbial particle", "l": "に"},
+            {"t": "休む", "r": "やすむ", "m": "to rest", "l": "休む"},
+            {"t": "こと", "r": "こと", "m": "act of", "l": "こと"},
+            {"t": "によって", "r": "によって", "m": "by means of", "l": "によって"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "頭", "r": "あたま", "m": "head / mind", "l": "頭"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "すっきり", "r": "すっきり", "m": "refreshed", "l": "すっきり"},
+            {"t": "し", "r": "し", "m": "and", "l": "する"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "新しい", "r": "あたらしい", "m": "new", "l": "新しい"},
+            {"t": "考え", "r": "かんがえ", "m": "ideas", "l": "考え"},
+            {"t": "も", "r": "も", "m": "also", "l": "も"},
+            {"t": "浮かび", "r": "うかび", "m": "come to mind", "l": "浮かぶ"},
+            {"t": "やすく", "r": "やすく", "m": "easily", "l": "やすい"},
+            {"t": "なる", "r": "なる", "m": "to become", "l": "なる"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "By resting at appropriate intervals, your mind becomes refreshed and new ideas come more easily."
+        }
+      ],
+      "questions": [
+        {
+          "question": "忙しいとき、休憩を取らない人がいるのはなぜですか。",
+          "question_reading": "いそがしいとき、きゅうけいをとらないひとがいるのはなぜですか。",
+          "question_english": "Why do some people avoid taking breaks when they are busy?",
+          "options": [
+            "休憩する場所がないから",
+            "休む時間さえ惜しいと感じるから",
+            "仕事が簡単だから",
+            "集中する必要がないから"
+          ],
+          "answer": 1,
+          "explanation": "忙しい人の中には、休憩する時間さえ惜しいと感じる人がいると書かれています。"
+        },
+        {
+          "question": "長時間集中し続けると、どうなる場合がありますか。",
+          "question_reading": "ちょうじかんしゅうちゅうしつづけると、どうなるばあいがありますか。",
+          "question_english": "What may happen if someone concentrates for too long?",
+          "options": [
+            "効率が下がる",
+            "仕事がなくなる",
+            "必ず疲れが取れる",
+            "新しい仕事が増える"
+          ],
+          "answer": 0,
+          "explanation": "長時間集中すると、かえって効率が下がる場合があると説明されています。"
+        },
+        {
+          "question": "適度に休むことの効果は何ですか。",
+          "question_reading": "てきどにやすむことのこうかはなんですか。",
+          "question_english": "What is one benefit of taking moderate breaks?",
+          "options": [
+            "仕事を忘れられる",
+            "働く時間が長くなる",
+            "頭がすっきりし、新しい考えが浮かびやすくなる",
+            "集中する必要がなくなる"
+          ],
+          "answer": 2,
+          "explanation": "適度な休憩によって頭がすっきりし、新しい考えが浮かびやすくなると書かれています。"
+        }
+      ]
+    },
+    {
+      "id": "n2-r002",
+      "title": "Online Communication",
+      "title_japanese": "オンラインでのコミュニケーション",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "インターネット", "r": "インターネット", "m": "internet", "l": "インターネット"},
+            {"t": "の", "r": "の", "m": "possessive particle", "l": "の"},
+            {"t": "普及", "r": "ふきゅう", "m": "spread / popularization", "l": "普及"},
+            {"t": "に", "r": "に", "m": "due to", "l": "に"},
+            {"t": "伴い", "r": "ともない", "m": "along with", "l": "伴う"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "人々", "r": "ひとびと", "m": "people", "l": "人々"},
+            {"t": "の", "r": "の", "m": "possessive particle", "l": "の"},
+            {"t": "交流", "r": "こうりゅう", "m": "interaction", "l": "交流"},
+            {"t": "の", "r": "の", "m": "possessive particle", "l": "の"},
+            {"t": "形", "r": "かたち", "m": "form", "l": "形"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "大きく", "r": "おおきく", "m": "greatly", "l": "大きい"},
+            {"t": "変化", "r": "へんか", "m": "change", "l": "変化"},
+            {"t": "した", "r": "した", "m": "changed", "l": "する"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "With the spread of the internet, the way people interact has changed significantly."
+        },
+        {
+          "tokens": [
+            {"t": "遠く", "r": "とおく", "m": "far away", "l": "遠い"},
+            {"t": "に", "r": "に", "m": "at", "l": "に"},
+            {"t": "住む", "r": "すむ", "m": "to live", "l": "住む"},
+            {"t": "人", "r": "ひと", "m": "people", "l": "人"},
+            {"t": "とも", "r": "とも", "m": "even with", "l": "と"},
+            {"t": "簡単", "r": "かんたん", "m": "easily", "l": "簡単"},
+            {"t": "に", "r": "に", "m": "adverbial particle", "l": "に"},
+            {"t": "連絡", "r": "れんらく", "m": "contact", "l": "連絡"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "取り合える", "r": "とりあえる", "m": "can contact each other", "l": "取り合う"},
+            {"t": "ように", "r": "ように", "m": "so that", "l": "ように"},
+            {"t": "なった", "r": "なった", "m": "became", "l": "なる"},
+            {"t": "一方", "r": "いっぽう", "m": "on the other hand", "l": "一方"},
+            {"t": "で", "r": "で", "m": "particle", "l": "で"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "直接", "r": "ちょくせつ", "m": "directly", "l": "直接"},
+            {"t": "会う", "r": "あう", "m": "to meet", "l": "会う"},
+            {"t": "機会", "r": "きかい", "m": "opportunity", "l": "機会"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "減った", "r": "へった", "m": "decreased", "l": "減る"},
+            {"t": "という", "r": "という", "m": "that", "l": "という"},
+            {"t": "声", "r": "こえ", "m": "voices / opinions", "l": "声"},
+            {"t": "も", "r": "も", "m": "also", "l": "も"},
+            {"t": "聞かれる", "r": "きかれる", "m": "can be heard", "l": "聞く"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "People can easily contact those who live far away, while some say opportunities to meet in person have decreased."
+        },
+        {
+          "tokens": [
+            {"t": "便利", "r": "べんり", "m": "convenient", "l": "便利"},
+            {"t": "な", "r": "な", "m": "adjective connector", "l": "な"},
+            {"t": "道具", "r": "どうぐ", "m": "tool", "l": "道具"},
+            {"t": "である", "r": "である", "m": "to be", "l": "である"},
+            {"t": "から", "r": "から", "m": "because", "l": "から"},
+            {"t": "こそ", "r": "こそ", "m": "precisely", "l": "こそ"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "使い方", "r": "つかいかた", "m": "way of using", "l": "使い方"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "考える", "r": "かんがえる", "m": "to consider", "l": "考える"},
+            {"t": "必要", "r": "ひつよう", "m": "necessary", "l": "必要"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "ある", "r": "ある", "m": "there is", "l": "ある"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "Precisely because it is a convenient tool, we need to think carefully about how to use it."
+        }
+      ],
+      "questions": [
+        {
+          "question": "インターネットの普及によって、何が変化しましたか。",
+          "question_reading": "インターネットのふきゅうによって、なにがへんかしましたか。",
+          "question_english": "What changed with the spread of the internet?",
+          "options": [
+            "人々の交流の形",
+            "住む場所",
+            "仕事の種類",
+            "学校の数"
+          ],
+          "answer": 0,
+          "explanation": "最初の文で、人々の交流の形が大きく変化したと述べています。"
+        },
+        {
+          "question": "オンラインで連絡できるようになった一方で、何が減ったと言われていますか。",
+          "question_reading": "オンラインでれんらくできるようになったいっぽうで、なにがへったといわれていますか。",
+          "question_english": "What is said to have decreased despite the ability to communicate online?",
+          "options": [
+            "電話の数",
+            "インターネットの利用",
+            "直接会う機会",
+            "遠くに住む人の数"
+          ],
+          "answer": 2,
+          "explanation": "直接会う機会が減ったという声も聞かれると書かれています。"
+        },
+        {
+          "question": "筆者はインターネットについて、どう考えていますか。",
+          "question_reading": "ひっしゃはインターネットについて、どうかんがえていますか。",
+          "question_english": "What does the writer think about the internet?",
+          "options": [
+            "使わないほうがよい",
+            "便利だからこそ使い方を考える必要がある",
+            "直接会うことを完全にやめるべきだ",
+            "若い人だけが使うべきだ"
+          ],
+          "answer": 1,
+          "explanation": "便利な道具だからこそ、使い方を考える必要があると述べています。"
+        }
+      ]
+    },
+    {
+      "id": "n2-r003",
+      "title": "Learning from Failure",
+      "title_japanese": "失敗から学ぶこと",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "新しい", "r": "あたらしい", "m": "new", "l": "新しい"},
+            {"t": "こと", "r": "こと", "m": "things", "l": "こと"},
+            {"t": "に", "r": "に", "m": "in", "l": "に"},
+            {"t": "挑戦", "r": "ちょうせん", "m": "challenge", "l": "挑戦"},
+            {"t": "する", "r": "する", "m": "to do", "l": "する"},
+            {"t": "際", "r": "さい", "m": "when", "l": "際"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "失敗", "r": "しっぱい", "m": "failure", "l": "失敗"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "恐れる", "r": "おそれる", "m": "to fear", "l": "恐れる"},
+            {"t": "あまり", "r": "あまり", "m": "so much that", "l": "あまり"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "行動", "r": "こうどう", "m": "action", "l": "行動"},
+            {"t": "できなく", "r": "できなく", "m": "unable to", "l": "できない"},
+            {"t": "なる", "r": "なる", "m": "to become", "l": "なる"},
+            {"t": "人", "r": "ひと", "m": "people", "l": "人"},
+            {"t": "も", "r": "も", "m": "also", "l": "も"},
+            {"t": "少なくない", "r": "すくなくない", "m": "not few", "l": "少なくない"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "When trying something new, quite a few people fear failure so much that they cannot take action."
+        },
+        {
+          "tokens": [
+            {"t": "だが", "r": "だが", "m": "however", "l": "だが"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "失敗", "r": "しっぱい", "m": "failure", "l": "失敗"},
+            {"t": "した", "r": "した", "m": "experienced", "l": "する"},
+            {"t": "からといって", "r": "からといって", "m": "just because", "l": "からといって"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "必ずしも", "r": "かならずしも", "m": "not necessarily", "l": "必ずしも"},
+            {"t": "能力", "r": "のうりょく", "m": "ability", "l": "能力"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "ない", "r": "ない", "m": "not have", "l": "ない"},
+            {"t": "という", "r": "という", "m": "that", "l": "という"},
+            {"t": "わけ", "r": "わけ", "m": "meaning", "l": "わけ"},
+            {"t": "ではない", "r": "ではない", "m": "is not", "l": "ではない"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "However, just because someone has failed does not necessarily mean they lack ability."
+        },
+        {
+          "tokens": [
+            {"t": "重要", "r": "じゅうよう", "m": "important", "l": "重要"},
+            {"t": "な", "r": "な", "m": "adjective connector", "l": "な"},
+            {"t": "のは", "r": "のは", "m": "what matters is", "l": "のは"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "なぜ", "r": "なぜ", "m": "why", "l": "なぜ"},
+            {"t": "失敗", "r": "しっぱい", "m": "failure", "l": "失敗"},
+            {"t": "した", "r": "した", "m": "failed", "l": "する"},
+            {"t": "のか", "r": "のか", "m": "the reason", "l": "のか"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "振り返り", "r": "ふりかえり", "m": "looking back", "l": "振り返る"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "次", "r": "つぎ", "m": "next", "l": "次"},
+            {"t": "に", "r": "に", "m": "for", "l": "に"},
+            {"t": "生かす", "r": "いかす", "m": "to make use of", "l": "生かす"},
+            {"t": "こと", "r": "こと", "m": "act of", "l": "こと"},
+            {"t": "である", "r": "である", "m": "is", "l": "である"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "What matters is looking back at why the failure happened and using that experience next time."
+        }
+      ],
+      "questions": [
+        {
+          "question": "新しいことに挑戦するとき、行動できなくなる人がいるのはなぜですか。",
+          "question_reading": "あたらしいことにちょうせんするとき、こうどうできなくなるひとがいるのはなぜですか。",
+          "question_english": "Why do some people become unable to act when trying something new?",
+          "options": [
+            "時間が十分にあるから",
+            "失敗を恐れるから",
+            "能力が高すぎるから",
+            "挑戦する必要がないから"
+          ],
+          "answer": 1,
+          "explanation": "失敗を恐れるあまり、行動できなくなる人がいると述べています。"
+        },
+        {
+          "question": "失敗したことは、必ず何を意味しますか。",
+          "question_reading": "しっぱいしたことは、かならずなにをいみしますか。",
+          "question_english": "What does failure necessarily mean?",
+          "options": [
+            "能力がないということ",
+            "努力が無駄だったということ",
+            "何も学べないということ",
+            "必ずしも能力がないという意味ではない"
+          ],
+          "answer": 3,
+          "explanation": "本文では、失敗したからといって必ずしも能力がないわけではないと説明しています。"
+        },
+        {
+          "question": "筆者が最も重要だと考えていることは何ですか。",
+          "question_reading": "ひっしゃがもっともじゅうようだとかんがえていることはなんですか。",
+          "question_english": "What does the writer consider most important?",
+          "options": [
+            "失敗を隠すこと",
+            "失敗しないように何もしないこと",
+            "失敗の原因を振り返り、次に生かすこと",
+            "他人の失敗を探すこと"
+          ],
+          "answer": 2,
+          "explanation": "失敗の理由を振り返り、その経験を次に生かすことが重要だと述べています。"
+        }
+      ]
+    },
+    {
+      "id": "n2-r004",
+      "title": "The Changing Workplace",
+      "title_japanese": "変化する職場",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "近年", "r": "きんねん", "m": "in recent years", "l": "近年"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "働き方", "r": "はたらきかた", "m": "working style", "l": "働き方"},
+            {"t": "に", "r": "に", "m": "in", "l": "に"},
+            {"t": "対する", "r": "たいする", "m": "regarding", "l": "対する"},
+            {"t": "考え方", "r": "かんがえかた", "m": "way of thinking", "l": "考え方"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "変わりつつある", "r": "かわりつつある", "m": "is gradually changing", "l": "変わりつつある"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "In recent years, attitudes toward working styles have been changing."
+        },
+        {
+          "tokens": [
+            {"t": "以前", "r": "いぜん", "m": "previously", "l": "以前"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "会社", "r": "かいしゃ", "m": "company", "l": "会社"},
+            {"t": "に", "r": "に", "m": "at", "l": "に"},
+            {"t": "長く", "r": "ながく", "m": "for a long time", "l": "長い"},
+            {"t": "いる", "r": "いる", "m": "to be", "l": "いる"},
+            {"t": "こと", "r": "こと", "m": "fact", "l": "こと"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "評価", "r": "ひょうか", "m": "evaluation", "l": "評価"},
+            {"t": "される", "r": "される", "m": "was valued", "l": "する"},
+            {"t": "傾向", "r": "けいこう", "m": "tendency", "l": "傾向"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "あった", "r": "あった", "m": "there was", "l": "ある"},
+            {"t": "が", "r": "が", "m": "but", "l": "が"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "現在", "r": "げんざい", "m": "currently", "l": "現在"},
+            {"t": "では", "r": "では", "m": "now", "l": "では"},
+            {"t": "成果", "r": "せいか", "m": "results", "l": "成果"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "重視", "r": "じゅうし", "m": "emphasis", "l": "重視"},
+            {"t": "する", "r": "する", "m": "to place importance on", "l": "する"},
+            {"t": "企業", "r": "きぎょう", "m": "companies", "l": "企業"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "増えている", "r": "ふえている", "m": "are increasing", "l": "増える"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "Previously, staying at a company for a long time tended to be valued, but now more companies emphasize results."
+        },
+        {
+          "tokens": [
+            {"t": "もちろん", "r": "もちろん", "m": "of course", "l": "もちろん"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "働く", "r": "はたらく", "m": "to work", "l": "働く"},
+            {"t": "時間", "r": "じかん", "m": "hours", "l": "時間"},
+            {"t": "だけ", "r": "だけ", "m": "only", "l": "だけ"},
+            {"t": "で", "r": "で", "m": "by", "l": "で"},
+            {"t": "仕事", "r": "しごと", "m": "work", "l": "仕事"},
+            {"t": "の", "r": "の", "m": "possessive particle", "l": "の"},
+            {"t": "価値", "r": "かち", "m": "value", "l": "価値"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "判断", "r": "はんだん", "m": "judge", "l": "判断"},
+            {"t": "する", "r": "する", "m": "to do", "l": "する"},
+            {"t": "こと", "r": "こと", "m": "act of", "l": "こと"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "できない", "r": "できない", "m": "cannot", "l": "できる"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "Of course, the value of work cannot be judged by working hours alone."
+        }
+      ],
+      "questions": [
+        {
+          "question": "以前、会社では何が評価される傾向がありましたか。",
+          "question_reading": "いぜん、かいしゃではなにがひょうかされるけいこうがありましたか。",
+          "question_english": "What tended to be valued at companies in the past?",
+          "options": [
+            "会社に長くいること",
+            "転職すること",
+            "短時間で帰ること",
+            "仕事を減らすこと"
+          ],
+          "answer": 0,
+          "explanation": "以前は会社に長くいることが評価される傾向があったと書かれています。"
+        },
+        {
+          "question": "現在、企業が重視するものは何ですか。",
+          "question_reading": "げんざい、きぎょうがじゅうしするものはなんですか。",
+          "question_english": "What do companies emphasize today?",
+          "options": [
+            "年齢",
+            "成果",
+            "勤務年数だけ",
+            "通勤時間"
+          ],
+          "answer": 1,
+          "explanation": "現在では成果を重視する企業が増えていると述べています。"
+        },
+        {
+          "question": "筆者によると、仕事の価値は何だけでは判断できませんか。",
+          "question_reading": "ひっしゃによると、しごとのかちはなにだけでははんだんできませんか。",
+          "question_english": "According to the writer, what alone cannot determine the value of work?",
+          "options": [
+            "成果",
+            "能力",
+            "働く時間",
+            "経験"
+          ],
+          "answer": 2,
+          "explanation": "働く時間だけで仕事の価値を判断することはできないと書かれています。"
+        }
+      ]
+    },
+    {
+      "id": "n2-r005",
+      "title": "Protecting Local Traditions",
+      "title_japanese": "地域の伝統を守る",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "地域", "r": "ちいき", "m": "region / community", "l": "地域"},
+            {"t": "に", "r": "に", "m": "in", "l": "に"},
+            {"t": "受け継がれてきた", "r": "うけつがれてきた", "m": "has been passed down", "l": "受け継ぐ"},
+            {"t": "祭り", "r": "まつり", "m": "festival", "l": "祭り"},
+            {"t": "や", "r": "や", "m": "and", "l": "や"},
+            {"t": "行事", "r": "ぎょうじ", "m": "events", "l": "行事"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "単なる", "r": "たんなる", "m": "mere", "l": "単なる"},
+            {"t": "娯楽", "r": "ごらく", "m": "entertainment", "l": "娯楽"},
+            {"t": "ではない", "r": "ではない", "m": "are not", "l": "ではない"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "Festivals and events passed down in a community are not merely forms of entertainment."
+        },
+        {
+          "tokens": [
+            {"t": "それら", "r": "それら", "m": "those", "l": "それら"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "住民", "r": "じゅうみん", "m": "residents", "l": "住民"},
+            {"t": "同士", "r": "どうし", "m": "among themselves", "l": "同士"},
+            {"t": "の", "r": "の", "m": "possessive particle", "l": "の"},
+            {"t": "つながり", "r": "つながり", "m": "connection", "l": "つながり"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "深める", "r": "ふかめる", "m": "to deepen", "l": "深める"},
+            {"t": "役割", "r": "やくわり", "m": "role", "l": "役割"},
+            {"t": "も", "r": "も", "m": "also", "l": "も"},
+            {"t": "果たしている", "r": "はたしている", "m": "are fulfilling", "l": "果たす"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "They also play a role in strengthening connections among residents."
+        },
+        {
+          "tokens": [
+            {"t": "ところが", "r": "ところが", "m": "however", "l": "ところが"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "参加者", "r": "さんかしゃ", "m": "participants", "l": "参加者"},
+            {"t": "の", "r": "の", "m": "possessive particle", "l": "の"},
+            {"t": "高齢化", "r": "こうれいか", "m": "aging", "l": "高齢化"},
+            {"t": "や", "r": "や", "m": "and", "l": "や"},
+            {"t": "後継者", "r": "こうけいしゃ", "m": "successors", "l": "後継者"},
+            {"t": "不足", "r": "ぶそく", "m": "shortage", "l": "不足"},
+            {"t": "によって", "r": "によって", "m": "because of", "l": "によって"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "存続", "r": "そんぞく", "m": "continuation", "l": "存続"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "難しく", "r": "むずかしく", "m": "difficult", "l": "難しい"},
+            {"t": "なっている", "r": "なっている", "m": "has become", "l": "なる"},
+            {"t": "地域", "r": "ちいき", "m": "communities", "l": "地域"},
+            {"t": "も", "r": "も", "m": "also", "l": "も"},
+            {"t": "ある", "r": "ある", "m": "there are", "l": "ある"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "However, some communities find it difficult to continue these traditions because participants are aging and successors are scarce."
+        },
+        {
+          "tokens": [
+            {"t": "伝統", "r": "でんとう", "m": "tradition", "l": "伝統"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "守る", "r": "まもる", "m": "to protect", "l": "守る"},
+            {"t": "ため", "r": "ため", "m": "in order to", "l": "ため"},
+            {"t": "には", "r": "には", "m": "as for", "l": "には"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "昔", "r": "むかし", "m": "the past", "l": "昔"},
+            {"t": "の", "r": "の", "m": "possessive particle", "l": "の"},
+            {"t": "形", "r": "かたち", "m": "form", "l": "形"},
+            {"t": "に", "r": "に", "m": "in", "l": "に"},
+            {"t": "こだわる", "r": "こだわる", "m": "to insist on", "l": "こだわる"},
+            {"t": "だけ", "r": "だけ", "m": "only", "l": "だけ"},
+            {"t": "でなく", "r": "でなく", "m": "not only", "l": "でなく"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "時代", "r": "じだい", "m": "era", "l": "時代"},
+            {"t": "に", "r": "に", "m": "to", "l": "に"},
+            {"t": "合った", "r": "あった", "m": "suited", "l": "合う"},
+            {"t": "方法", "r": "ほうほう", "m": "methods", "l": "方法"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "取り入れる", "r": "とりいれる", "m": "to adopt", "l": "取り入れる"},
+            {"t": "こと", "r": "こと", "m": "act of", "l": "こと"},
+            {"t": "も", "r": "も", "m": "also", "l": "も"},
+            {"t": "必要", "r": "ひつよう", "m": "necessary", "l": "必要"},
+            {"t": "だ", "r": "だ", "m": "is", "l": "だ"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "To protect traditions, it is necessary not only to preserve old practices but also to adopt methods suited to the times."
+        }
+      ],
+      "questions": [
+        {
+          "question": "地域の祭りや行事には、どのような役割がありますか。",
+          "question_reading": "ちいきのまつりやぎょうじには、どのようなやくわりがありますか。",
+          "question_english": "What role do local festivals and events play?",
+          "options": [
+            "観光客を減らす",
+            "住民同士のつながりを深める",
+            "仕事の時間を増やす",
+            "古い建物をなくす"
+          ],
+          "answer": 1,
+          "explanation": "祭りや行事は住民同士のつながりを深める役割も果たしています。"
+        },
+        {
+          "question": "伝統行事の存続が難しくなっている理由は何ですか。",
+          "question_reading": "でんとうぎょうじのそんぞくがむずかしくなっているりゆうはなんですか。",
+          "question_english": "Why has it become difficult to continue traditional events?",
+          "options": [
+            "参加者の高齢化や後継者不足",
+            "観光客が多すぎること",
+            "行事の費用が無料であること",
+            "住民が増えすぎたこと"
+          ],
+          "answer": 0,
+          "explanation": "参加者の高齢化と後継者不足が原因として挙げられています。"
+        },
+        {
+          "question": "筆者は伝統を守るために何が必要だと考えていますか。",
+          "question_reading": "ひっしゃはでんとうをまもるためになにがひつようだとかんがえていますか。",
+          "question_english": "What does the writer consider necessary to preserve traditions?",
+          "options": [
+            "昔の方法だけを使うこと",
+            "すべての行事をやめること",
+            "時代に合った方法も取り入れること",
+            "参加者を限定すること"
+          ],
+          "answer": 2,
+          "explanation": "昔の形にこだわるだけでなく、時代に合った方法を取り入れる必要があると述べています。"
+        }
+      ]
+    },
+    {
+      "id": "n2-r006",
+      "title": "The Influence of Advertising",
+      "title_japanese": "広告が与える影響",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "私たち", "r": "わたしたち", "m": "we", "l": "私たち"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "毎日", "r": "まいにち", "m": "every day", "l": "毎日"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "テレビ", "r": "テレビ", "m": "television", "l": "テレビ"},
+            {"t": "や", "r": "や", "m": "and", "l": "や"},
+            {"t": "インターネット", "r": "インターネット", "m": "internet", "l": "インターネット"},
+            {"t": "など", "r": "など", "m": "and so on", "l": "など"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "通じて", "r": "つうじて", "m": "through", "l": "通じて"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "多く", "r": "おおく", "m": "many", "l": "多い"},
+            {"t": "の", "r": "の", "m": "possessive particle", "l": "の"},
+            {"t": "広告", "r": "こうこく", "m": "advertisements", "l": "広告"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "目", "r": "め", "m": "eyes", "l": "目"},
+            {"t": "にする", "r": "にする", "m": "come across", "l": "目にする"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "Every day, we encounter many advertisements through television, the internet, and other media."
+        },
+        {
+          "tokens": [
+            {"t": "広告", "r": "こうこく", "m": "advertisements", "l": "広告"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "商品", "r": "しょうひん", "m": "products", "l": "商品"},
+            {"t": "の", "r": "の", "m": "possessive particle", "l": "の"},
+            {"t": "特徴", "r": "とくちょう", "m": "features", "l": "特徴"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "伝える", "r": "つたえる", "m": "to communicate", "l": "伝える"},
+            {"t": "だけ", "r": "だけ", "m": "only", "l": "だけ"},
+            {"t": "でなく", "r": "でなく", "m": "not only", "l": "でなく"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "人", "r": "ひと", "m": "people", "l": "人"},
+            {"t": "の", "r": "の", "m": "possessive particle", "l": "の"},
+            {"t": "欲しい", "r": "ほしい", "m": "desires", "l": "欲しい"},
+            {"t": "という", "r": "という", "m": "that", "l": "という"},
+            {"t": "気持ち", "r": "きもち", "m": "feelings", "l": "気持ち"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "強める", "r": "つよめる", "m": "to strengthen", "l": "強める"},
+            {"t": "こと", "r": "こと", "m": "act of", "l": "こと"},
+            {"t": "も", "r": "も", "m": "also", "l": "も"},
+            {"t": "ある", "r": "ある", "m": "there are", "l": "ある"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "Advertisements do more than communicate product features; they can also strengthen people's desire to own something."
+        },
+        {
+          "tokens": [
+            {"t": "そのため", "r": "そのため", "m": "therefore", "l": "そのため"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "広告", "r": "こうこく", "m": "advertisements", "l": "広告"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "見た", "r": "みた", "m": "after seeing", "l": "見る"},
+            {"t": "だけ", "r": "だけ", "m": "just", "l": "だけ"},
+            {"t": "で", "r": "で", "m": "by", "l": "で"},
+            {"t": "購入", "r": "こうにゅう", "m": "purchase", "l": "購入"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "決める", "r": "きめる", "m": "to decide", "l": "決める"},
+            {"t": "のではなく", "r": "のではなく", "m": "rather than", "l": "のではなく"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "本当に", "r": "ほんとうに", "m": "really", "l": "本当に"},
+            {"t": "必要", "r": "ひつよう", "m": "necessary", "l": "必要"},
+            {"t": "か", "r": "か", "m": "whether", "l": "か"},
+            {"t": "どうか", "r": "どうか", "m": "or not", "l": "どうか"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "考える", "r": "かんがえる", "m": "to consider", "l": "考える"},
+            {"t": "こと", "r": "こと", "m": "act of", "l": "こと"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "大切", "r": "たいせつ", "m": "important", "l": "大切"},
+            {"t": "だ", "r": "だ", "m": "is", "l": "だ"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "Therefore, instead of deciding to buy something just because we saw an advertisement, it is important to consider whether we really need it."
+        }
+      ],
+      "questions": [
+        {
+          "question": "広告にはどのような働きがありますか。",
+          "question_reading": "こうこくにはどのようなはたらきがありますか。",
+          "question_english": "What effect can advertisements have?",
+          "options": [
+            "商品の価格を必ず下げる",
+            "人々の欲しいという気持ちを強める",
+            "商品の数を減らす",
+            "買い物の時間をなくす"
+          ],
+          "answer": 1,
+          "explanation": "広告は人々の欲しいという気持ちを強めることもあると書かれています。"
+        },
+        {
+          "question": "筆者は広告を見た後、どうすることが大切だと言っていますか。",
+          "question_reading": "ひっしゃはこうこくをみたあと、どうすることがたいせつだといっていますか。",
+          "question_english": "What does the writer say is important after seeing an advertisement?",
+          "options": [
+            "すぐに購入する",
+            "友人に必ず勧める",
+            "本当に必要かどうか考える",
+            "広告をすべて無視する"
+          ],
+          "answer": 2,
+          "explanation": "購入を決める前に、本当に必要かどうか考えることが大切だと述べています。"
+        },
+        {
+          "question": "この文章で筆者が伝えたいことは何ですか。",
+          "question_reading": "このぶんしょうでひっしゃがつたえたいことはなんですか。",
+          "question_english": "What is the writer's main message?",
+          "options": [
+            "広告はすべて悪い",
+            "商品は高いほどよい",
+            "広告を見たら必ず買うべきだ",
+            "広告の影響を理解し、慎重に購入を判断するべきだ"
+          ],
+          "answer": 3,
+          "explanation": "広告の影響を理解したうえで、本当に必要かを考えて購入を決めることが大切です。"
+        }
+      ]
+    },
+    {
+      "id": "n2-r007",
+      "title": "The Importance of Sleep",
+      "title_japanese": "睡眠の重要性",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "睡眠", "r": "すいみん", "m": "sleep", "l": "睡眠"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "体", "r": "からだ", "m": "body", "l": "体"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "休ませる", "r": "やすませる", "m": "to let rest", "l": "休ませる"},
+            {"t": "だけ", "r": "だけ", "m": "only", "l": "だけ"},
+            {"t": "でなく", "r": "でなく", "m": "not only", "l": "でなく"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "脳", "r": "のう", "m": "brain", "l": "脳"},
+            {"t": "の", "r": "の", "m": "possessive particle", "l": "の"},
+            {"t": "働き", "r": "はたらき", "m": "function", "l": "働き"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "整える", "r": "ととのえる", "m": "to regulate", "l": "整える"},
+            {"t": "うえでも", "r": "うえでも", "m": "also for", "l": "うえでも"},
+            {"t": "重要", "r": "じゅうよう", "m": "important", "l": "重要"},
+            {"t": "である", "r": "である", "m": "is", "l": "である"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "Sleep is important not only for resting the body but also for regulating brain functions."
+        },
+        {
+          "tokens": [
+            {"t": "睡眠", "r": "すいみん", "m": "sleep", "l": "睡眠"},
+            {"t": "不足", "r": "ぶそく", "m": "shortage", "l": "不足"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "続く", "r": "つづく", "m": "to continue", "l": "続く"},
+            {"t": "と", "r": "と", "m": "if", "l": "と"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "集中力", "r": "しゅうちゅうりょく", "m": "concentration", "l": "集中力"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "低下", "r": "ていか", "m": "decline", "l": "低下"},
+            {"t": "する", "r": "する", "m": "to happen", "l": "する"},
+            {"t": "だけ", "r": "だけ", "m": "only", "l": "だけ"},
+            {"t": "でなく", "r": "でなく", "m": "not only", "l": "でなく"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "気分", "r": "きぶん", "m": "mood", "l": "気分"},
+            {"t": "にも", "r": "にも", "m": "also", "l": "にも"},
+            {"t": "影響", "r": "えいきょう", "m": "influence", "l": "影響"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "及ぶ", "r": "およぶ", "m": "to extend to", "l": "及ぶ"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "When sleep deprivation continues, it affects not only concentration but also mood."
+        },
+        {
+          "tokens": [
+            {"t": "忙しい", "r": "いそがしい", "m": "busy", "l": "忙しい"},
+            {"t": "からといって", "r": "からといって", "m": "just because", "l": "からといって"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "睡眠", "r": "すいみん", "m": "sleep", "l": "睡眠"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "削る", "r": "けずる", "m": "to cut back", "l": "削る"},
+            {"t": "のは", "r": "のは", "m": "doing so", "l": "のは"},
+            {"t": "望ましくない", "r": "のぞましくない", "m": "undesirable", "l": "望ましい"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "Being busy does not make cutting back on sleep a good idea."
+        }
+      ],
+      "questions": [
+        {
+          "question": "睡眠にはどのような役割がありますか。",
+          "question_reading": "すいみんにはどのようなやくわりがありますか。",
+          "question_english": "What role does sleep play?",
+          "options": [
+            "体を休ませ、脳の働きを整える",
+            "仕事の量を増やす",
+            "記憶をすべて消す",
+            "食事の時間を減らす"
+          ],
+          "answer": 0,
+          "explanation": "睡眠は体を休ませるだけでなく、脳の働きを整える役割もあります。"
+        },
+        {
+          "question": "睡眠不足が続くと、何に影響が及びますか。",
+          "question_reading": "すいみんぶそくがつづくと、なににえいきょうがおよびますか。",
+          "question_english": "What is affected by continued sleep deprivation?",
+          "options": [
+            "身長だけ",
+            "集中力や気分",
+            "住む場所",
+            "仕事の種類"
+          ],
+          "answer": 1,
+          "explanation": "集中力が低下するだけでなく、気分にも影響すると説明されています。"
+        },
+        {
+          "question": "筆者は忙しいときの睡眠について、どう考えていますか。",
+          "question_reading": "ひっしゃはいそがしいときのすいみんについて、どうかんがえていますか。",
+          "question_english": "What does the writer think about sleep when people are busy?",
+          "options": [
+            "睡眠は必要ない",
+            "週末だけ眠ればよい",
+            "忙しくても睡眠を削るのは望ましくない",
+            "仕事をすべてやめるべきだ"
+          ],
+          "answer": 2,
+          "explanation": "忙しいからといって睡眠を削るのは望ましくないと述べています。"
+        }
+      ]
+    },
+    {
+      "id": "n2-r008",
+      "title": "Public Transportation",
+      "title_japanese": "公共交通機関の役割",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "公共交通機関", "r": "こうきょうこうつうきかん", "m": "public transportation", "l": "公共交通機関"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "多く", "r": "おおく", "m": "many", "l": "多い"},
+            {"t": "の", "r": "の", "m": "possessive particle", "l": "の"},
+            {"t": "人", "r": "ひと", "m": "people", "l": "人"},
+            {"t": "にとって", "r": "にとって", "m": "for", "l": "にとって"},
+            {"t": "日常生活", "r": "にちじょうせいかつ", "m": "daily life", "l": "日常生活"},
+            {"t": "に", "r": "に", "m": "in", "l": "に"},
+            {"t": "欠かせない", "r": "かかせない", "m": "indispensable", "l": "欠かせない"},
+            {"t": "存在", "r": "そんざい", "m": "presence", "l": "存在"},
+            {"t": "である", "r": "である", "m": "is", "l": "である"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "For many people, public transportation is indispensable to daily life."
+        },
+        {
+          "tokens": [
+            {"t": "特に", "r": "とくに", "m": "especially", "l": "特に"},
+            {"t": "都市部", "r": "としぶ", "m": "urban areas", "l": "都市部"},
+            {"t": "では", "r": "では", "m": "in", "l": "では"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "電車", "r": "でんしゃ", "m": "trains", "l": "電車"},
+            {"t": "や", "r": "や", "m": "and", "l": "や"},
+            {"t": "バス", "r": "バス", "m": "buses", "l": "バス"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "移動", "r": "いどう", "m": "transportation", "l": "移動"},
+            {"t": "の", "r": "の", "m": "possessive particle", "l": "の"},
+            {"t": "中心", "r": "ちゅうしん", "m": "center", "l": "中心"},
+            {"t": "となっている", "r": "となっている", "m": "serve as", "l": "となる"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "In particular, trains and buses are central to transportation in urban areas."
+        },
+        {
+          "tokens": [
+            {"t": "一方", "r": "いっぽう", "m": "on the other hand", "l": "一方"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "利用者", "r": "りようしゃ", "m": "users", "l": "利用者"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "少ない", "r": "すくない", "m": "few", "l": "少ない"},
+            {"t": "地域", "r": "ちいき", "m": "regions", "l": "地域"},
+            {"t": "では", "r": "では", "m": "in", "l": "では"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "路線", "r": "ろせん", "m": "routes", "l": "路線"},
+            {"t": "の", "r": "の", "m": "possessive particle", "l": "の"},
+            {"t": "維持", "r": "いじ", "m": "maintenance", "l": "維持"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "課題", "r": "かだい", "m": "challenge", "l": "課題"},
+            {"t": "となっている", "r": "となっている", "m": "has become", "l": "となる"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "On the other hand, maintaining routes has become a challenge in areas with few passengers."
+        },
+        {
+          "tokens": [
+            {"t": "地域", "r": "ちいき", "m": "communities", "l": "地域"},
+            {"t": "の", "r": "の", "m": "possessive particle", "l": "の"},
+            {"t": "実情", "r": "じつじょう", "m": "actual circumstances", "l": "実情"},
+            {"t": "に", "r": "に", "m": "to", "l": "に"},
+            {"t": "応じた", "r": "おうじた", "m": "suited to", "l": "応じる"},
+            {"t": "運営", "r": "うんえい", "m": "operation", "l": "運営"},
+            {"t": "方法", "r": "ほうほう", "m": "methods", "l": "方法"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "検討", "r": "けんとう", "m": "consideration", "l": "検討"},
+            {"t": "する", "r": "する", "m": "to do", "l": "する"},
+            {"t": "必要", "r": "ひつよう", "m": "necessary", "l": "必要"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "ある", "r": "ある", "m": "there is", "l": "ある"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "It is necessary to consider operating methods that suit each community's actual circumstances."
+        }
+      ],
+      "questions": [
+        {
+          "question": "公共交通機関は多くの人にとって、どのような存在ですか。",
+          "question_reading": "こうきょうこうつうきかんはおおくのひとにとって、どのようなそんざいですか。",
+          "question_english": "What is public transportation for many people?",
+          "options": [
+            "日常生活に欠かせない存在",
+            "特別な日にだけ使うもの",
+            "必要のないサービス",
+            "観光客だけのためのもの"
+          ],
+          "answer": 0,
+          "explanation": "公共交通機関は日常生活に欠かせない存在だと述べています。"
+        },
+        {
+          "question": "利用者が少ない地域では、何が課題になっていますか。",
+          "question_reading": "りようしゃがすくないちいきでは、なにがかだいになっていますか。",
+          "question_english": "What is a challenge in areas with few passengers?",
+          "options": [
+            "駅を増やすこと",
+            "路線を維持すること",
+            "車を禁止すること",
+            "利用者を減らすこと"
+          ],
+          "answer": 1,
+          "explanation": "利用者が少ない地域では、路線の維持が課題となっています。"
+        },
+        {
+          "question": "筆者は交通機関の運営について、何が必要だと考えていますか。",
+          "question_reading": "ひっしゃはこうつうきかんのうんえいについて、なにがひつようだとかんがえていますか。",
+          "question_english": "What does the writer consider necessary for operating public transportation?",
+          "options": [
+            "すべての地域で同じ方法を使うこと",
+            "運賃を無料にすること",
+            "地域の実情に応じた方法を検討すること",
+            "利用者の意見を聞かないこと"
+          ],
+          "answer": 2,
+          "explanation": "地域の実情に応じた運営方法を検討する必要があると述べています。"
+        }
+      ]
+    },
+    {
+      "id": "n2-r009",
+      "title": "The Meaning of Travel",
+      "title_japanese": "旅をする意味",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "旅", "r": "たび", "m": "travel", "l": "旅"},
+            {"t": "の", "r": "の", "m": "possessive particle", "l": "の"},
+            {"t": "魅力", "r": "みりょく", "m": "appeal", "l": "魅力"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "有名", "r": "ゆうめい", "m": "famous", "l": "有名"},
+            {"t": "な", "r": "な", "m": "adjective connector", "l": "な"},
+            {"t": "観光地", "r": "かんこうち", "m": "tourist destinations", "l": "観光地"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "訪れる", "r": "おとずれる", "m": "to visit", "l": "訪れる"},
+            {"t": "こと", "r": "こと", "m": "act of", "l": "こと"},
+            {"t": "だけ", "r": "だけ", "m": "only", "l": "だけ"},
+            {"t": "に", "r": "に", "m": "in", "l": "に"},
+            {"t": "ある", "r": "ある", "m": "to exist", "l": "ある"},
+            {"t": "のではない", "r": "のではない", "m": "is not limited to", "l": "のではない"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "The appeal of travel is not limited to visiting famous tourist destinations."
+        },
+        {
+          "tokens": [
+            {"t": "普段", "r": "ふだん", "m": "usually", "l": "普段"},
+            {"t": "とは", "r": "とは", "m": "different from", "l": "とは"},
+            {"t": "異なる", "r": "ことなる", "m": "different", "l": "異なる"},
+            {"t": "環境", "r": "かんきょう", "m": "environment", "l": "環境"},
+            {"t": "に", "r": "に", "m": "in", "l": "に"},
+            {"t": "身", "r": "み", "m": "oneself", "l": "身"},
+            {"t": "を置く", "r": "をおく", "m": "to place oneself", "l": "身を置く"},
+            {"t": "ことで", "r": "ことで", "m": "by doing", "l": "こと"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "自分", "r": "じぶん", "m": "oneself", "l": "自分"},
+            {"t": "の", "r": "の", "m": "possessive particle", "l": "の"},
+            {"t": "当たり前", "r": "あたりまえ", "m": "things taken for granted", "l": "当たり前"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "見直す", "r": "みなおす", "m": "to reconsider", "l": "見直す"},
+            {"t": "きっかけ", "r": "きっかけ", "m": "opportunity", "l": "きっかけ"},
+            {"t": "に", "r": "に", "m": "into", "l": "に"},
+            {"t": "なる", "r": "なる", "m": "to become", "l": "なる"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "Placing yourself in an environment different from your usual one can give you an opportunity to reconsider things you take for granted."
+        },
+        {
+          "tokens": [
+            {"t": "また", "r": "また", "m": "also", "l": "また"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "現地", "r": "げんち", "m": "local area", "l": "現地"},
+            {"t": "の", "r": "の", "m": "possessive particle", "l": "の"},
+            {"t": "人々", "r": "ひとびと", "m": "people", "l": "人々"},
+            {"t": "と", "r": "と", "m": "with", "l": "と"},
+            {"t": "交流", "r": "こうりゅう", "m": "interaction", "l": "交流"},
+            {"t": "する", "r": "する", "m": "to do", "l": "する"},
+            {"t": "こと", "r": "こと", "m": "act of", "l": "こと"},
+            {"t": "で", "r": "で", "m": "by", "l": "で"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "自分", "r": "じぶん", "m": "oneself", "l": "自分"},
+            {"t": "とは", "r": "とは", "m": "different from", "l": "とは"},
+            {"t": "異なる", "r": "ことなる", "m": "different", "l": "異なる"},
+            {"t": "価値観", "r": "かちかん", "m": "values", "l": "価値観"},
+            {"t": "に", "r": "に", "m": "to", "l": "に"},
+            {"t": "触れる", "r": "ふれる", "m": "to encounter", "l": "触れる"},
+            {"t": "こと", "r": "こと", "m": "act of", "l": "こと"},
+            {"t": "も", "r": "も", "m": "also", "l": "も"},
+            {"t": "できる", "r": "できる", "m": "can", "l": "できる"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "By interacting with local people, we can also encounter values different from our own."
+        }
+      ],
+      "questions": [
+        {
+          "question": "筆者によると、旅の魅力は何ですか。",
+          "question_reading": "ひっしゃによると、たびのみりょくはなんですか。",
+          "question_english": "According to the writer, what is the appeal of travel?",
+          "options": [
+            "有名な場所で写真を撮ることだけ",
+            "普段と異なる環境で新しい発見をすること",
+            "高級なホテルに泊まること",
+            "できるだけ短い時間で移動すること"
+          ],
+          "answer": 1,
+          "explanation": "旅には、普段と異なる環境で当たり前を見直す機会があると述べています。"
+        },
+        {
+          "question": "普段と異なる環境に身を置くと、どのようなことができますか。",
+          "question_reading": "ふだんとことなるかんきょうにみをおくと、どのようなことができますか。",
+          "question_english": "What can happen when you place yourself in a different environment?",
+          "options": [
+            "自分の当たり前を見直すきっかけになる",
+            "すべての問題が解決する",
+            "仕事を忘れる必要がなくなる",
+            "他人と交流しなくなる"
+          ],
+          "answer": 0,
+          "explanation": "異なる環境に身を置くことで、自分の当たり前を見直すきっかけになるとあります。"
+        },
+        {
+          "question": "現地の人々と交流することで、何に触れることができますか。",
+          "question_reading": "げんちのひとびととこうりゅうすることで、なににふれることができますか。",
+          "question_english": "What can we encounter by interacting with local people?",
+          "options": [
+            "自分と同じ考えだけ",
+            "有名な観光地",
+            "自分とは異なる価値観",
+            "旅行会社の規則"
+          ],
+          "answer": 2,
+          "explanation": "現地の人々との交流によって、自分とは異なる価値観に触れられると説明されています。"
+        }
+      ]
+    },
+    {
+      "id": "n2-r010",
+      "title": "Technology and Human Creativity",
+      "title_japanese": "技術と人間の創造力",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "技術", "r": "ぎじゅつ", "m": "technology", "l": "技術"},
+            {"t": "の", "r": "の", "m": "possessive particle", "l": "の"},
+            {"t": "進歩", "r": "しんぽ", "m": "progress", "l": "進歩"},
+            {"t": "によって", "r": "によって", "m": "because of", "l": "によって"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "以前", "r": "いぜん", "m": "previously", "l": "以前"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "人間", "r": "にんげん", "m": "humans", "l": "人間"},
+            {"t": "にしか", "r": "にしか", "m": "only humans", "l": "にしか"},
+            {"t": "できなかった", "r": "できなかった", "m": "could not be done", "l": "できる"},
+            {"t": "作業", "r": "さぎょう", "m": "tasks", "l": "作業"},
+            {"t": "も", "r": "も", "m": "also", "l": "も"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "機械", "r": "きかい", "m": "machines", "l": "機械"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "行える", "r": "おこなえる", "m": "can perform", "l": "行う"},
+            {"t": "ように", "r": "ように", "m": "so that", "l": "ように"},
+            {"t": "なった", "r": "なった", "m": "became", "l": "なる"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "Technological progress has enabled machines to perform tasks that previously only humans could do."
+        },
+        {
+          "tokens": [
+            {"t": "こうした", "r": "こうした", "m": "such", "l": "こうした"},
+            {"t": "変化", "r": "へんか", "m": "changes", "l": "変化"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "不安", "r": "ふあん", "m": "anxiety", "l": "不安"},
+            {"t": "に", "r": "に", "m": "as", "l": "に"},
+            {"t": "感じる", "r": "かんじる", "m": "to feel", "l": "感じる"},
+            {"t": "人", "r": "ひと", "m": "people", "l": "人"},
+            {"t": "も", "r": "も", "m": "also", "l": "も"},
+            {"t": "いる", "r": "いる", "m": "there are", "l": "いる"},
+            {"t": "が", "r": "が", "m": "but", "l": "が"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "技術", "r": "ぎじゅつ", "m": "technology", "l": "技術"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "活用", "r": "かつよう", "m": "utilization", "l": "活用"},
+            {"t": "する", "r": "する", "m": "to do", "l": "する"},
+            {"t": "ことで", "r": "ことで", "m": "by doing", "l": "こと"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "人間", "r": "にんげん", "m": "human", "l": "人間"},
+            {"t": "は", "r": "は", "m": "topic marker", "l": "は"},
+            {"t": "より", "r": "より", "m": "more", "l": "より"},
+            {"t": "創造的", "r": "そうぞうてき", "m": "creative", "l": "創造的"},
+            {"t": "な", "r": "な", "m": "adjective connector", "l": "な"},
+            {"t": "仕事", "r": "しごと", "m": "work", "l": "仕事"},
+            {"t": "に", "r": "に", "m": "in", "l": "に"},
+            {"t": "力", "r": "ちから", "m": "effort", "l": "力"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "注げる", "r": "そそげる", "m": "can devote", "l": "注ぐ"},
+            {"t": "可能性", "r": "かのうせい", "m": "possibility", "l": "可能性"},
+            {"t": "も", "r": "も", "m": "also", "l": "も"},
+            {"t": "ある", "r": "ある", "m": "there is", "l": "ある"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "Some people feel anxious about these changes, but using technology may allow humans to devote more effort to creative work."
+        },
+        {
+          "tokens": [
+            {"t": "大切", "r": "たいせつ", "m": "important", "l": "大切"},
+            {"t": "なのは", "r": "なのは", "m": "what matters is", "l": "なのは"},
+            {"t": "、", "r": "", "m": "comma", "l": "、"},
+            {"t": "技術", "r": "ぎじゅつ", "m": "technology", "l": "技術"},
+            {"t": "に", "r": "に", "m": "to", "l": "に"},
+            {"t": "任せる", "r": "まかせる", "m": "to leave to", "l": "任せる"},
+            {"t": "部分", "r": "ぶぶん", "m": "parts", "l": "部分"},
+            {"t": "と", "r": "と", "m": "and", "l": "と"},
+            {"t": "人間", "r": "にんげん", "m": "humans", "l": "人間"},
+            {"t": "が", "r": "が", "m": "subject marker", "l": "が"},
+            {"t": "担う", "r": "になう", "m": "to take responsibility for", "l": "担う"},
+            {"t": "部分", "r": "ぶぶん", "m": "parts", "l": "部分"},
+            {"t": "を", "r": "を", "m": "object marker", "l": "を"},
+            {"t": "見極める", "r": "みきわめる", "m": "to distinguish carefully", "l": "見極める"},
+            {"t": "こと", "r": "こと", "m": "act of", "l": "こと"},
+            {"t": "である", "r": "である", "m": "is", "l": "である"},
+            {"t": "。", "r": "", "m": "period", "l": "。"}
+          ],
+          "english": "What matters is carefully distinguishing which tasks should be left to technology and which should be handled by humans."
+        }
+      ],
+      "questions": [
+        {
+          "question": "技術の進歩によって、何が可能になりましたか。",
+          "question_reading": "ぎじゅつのしんぽによって、なにがかのうになりましたか。",
+          "question_english": "What has become possible through technological progress?",
+          "options": [
+            "機械が以前は人間にしかできなかった作業を行うこと",
+            "人間が働かなくなること",
+            "すべての仕事がなくなること",
+            "技術の進歩を止めること"
+          ],
+          "answer": 0,
+          "explanation": "以前は人間にしかできなかった作業も、機械が行えるようになったとあります。"
+        },
+        {
+          "question": "技術を活用することで、人間にはどのような可能性がありますか。",
+          "question_reading": "ぎじゅつをかつようすることで、にんげんにはどのようなかのうせいがありますか。",
+          "question_english": "What possibility does technology create for humans?",
+          "options": [
+            "創造的な仕事に力を注げる",
+            "何も考えなくてよくなる",
+            "すべての仕事を機械に任せられる",
+            "人間同士の交流がなくなる"
+          ],
+          "answer": 0,
+          "explanation": "技術を活用することで、人間はより創造的な仕事に力を注げる可能性があると述べています。"
+        },
+        {
+          "question": "筆者が最も大切だと考えていることは何ですか。",
+          "question_reading": "ひっしゃがもっともたいせつだとかんがえていることはなんですか。",
+          "question_english": "What does the writer consider most important?",
+          "options": [
+            "技術を使わないこと",
+            "すべての作業を機械に任せること",
+            "技術と人間が担う部分を見極めること",
+            "人間の仕事を減らすこと"
+          ],
+          "answer": 2,
+          "explanation": "技術に任せる部分と人間が担う部分を見極めることが大切だと述べています。"
+        }
+      ]
+    }
+  ]
+}

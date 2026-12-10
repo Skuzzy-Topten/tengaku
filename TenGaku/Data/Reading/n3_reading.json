@@ -1,0 +1,1893 @@
+
+{
+  "level": "N3",
+  "type": "reading",
+  "description": "Intermediate N3 reading passages with marked vocabulary, furigana, grammar structures, English translations, and comprehension questions",
+  "count": 10,
+  "passages": [
+    {
+      "id": "n3-r001",
+      "title": "Changing my lifestyle",
+      "title_japanese": "生活習慣を変える",
+      "topic": "Health and daily life",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "最近", "r": "さいきん"},
+            {"t": "、"},
+            {"t": "仕事", "r": "しごと"},
+            {"t": "が"},
+            {"t": "忙しくなって", "r": "いそがしくなって", "l": "忙しくなる"},
+            {"t": "、"},
+            {"t": "毎日", "r": "まいにち"},
+            {"t": "疲れを感じる", "r": "つかれをかんじる", "l": "疲れを感じる"},
+            {"t": "ようになりました"}
+          ],
+          "english": "Recently, work has become busy, and I have started feeling tired every day."
+        },
+        {
+          "tokens": [
+            {"t": "以前", "r": "いぜん"},
+            {"t": "は"},
+            {"t": "夜遅く", "r": "よるおそく"},
+            {"t": "まで"},
+            {"t": "起きていた", "r": "おきていた", "l": "起きる"},
+            {"t": "ため"},
+            {"t": "、"},
+            {"t": "朝", "r": "あさ"},
+            {"t": "なかなか"},
+            {"t": "起きられませんでした", "r": "おきられませんでした", "l": "起きる"}
+          ],
+          "english": "Because I used to stay up late at night, I could hardly get up in the morning."
+        },
+        {
+          "tokens": [
+            {"t": "このままでは"},
+            {"t": "体", "r": "からだ"},
+            {"t": "によくない"},
+            {"t": "と思い"},
+            {"t": "、"},
+            {"t": "生活習慣", "r": "せいかつしゅうかん"},
+            {"t": "を"},
+            {"t": "変える", "r": "かえる"},
+            {"t": "ことにしました"}
+          ],
+          "english": "I thought this lifestyle was not good for my health, so I decided to change my habits."
+        },
+        {
+          "tokens": [
+            {"t": "まず"},
+            {"t": "、"},
+            {"t": "毎朝", "r": "まいあさ"},
+            {"t": "三十分", "r": "さんじゅっぷん"},
+            {"t": "ほど"},
+            {"t": "歩く", "r": "あるく"},
+            {"t": "ようにしています"}
+          ],
+          "english": "First, I try to walk for about thirty minutes every morning."
+        },
+        {
+          "tokens": [
+            {"t": "食事", "r": "しょくじ"},
+            {"t": "にも"},
+            {"t": "気をつける", "r": "きをつける"},
+            {"t": "ようになり"},
+            {"t": "、"},
+            {"t": "野菜", "r": "やさい"},
+            {"t": "を"},
+            {"t": "多く", "r": "おおく"},
+            {"t": "食べる", "r": "たべる"},
+            {"t": "ようにしています"}
+          ],
+          "english": "I have also started paying attention to my meals and try to eat more vegetables."
+        },
+        {
+          "tokens": [
+            {"t": "最初", "r": "さいしょ"},
+            {"t": "は"},
+            {"t": "運動", "r": "うんどう"},
+            {"t": "を"},
+            {"t": "続ける", "r": "つづける"},
+            {"t": "のが"},
+            {"t": "大変", "r": "たいへん"},
+            {"t": "でした"},
+            {"t": "が"},
+            {"t": "、"},
+            {"t": "少しずつ", "r": "すこしずつ"},
+            {"t": "慣れてきました", "r": "なれてきました", "l": "慣れる"}
+          ],
+          "english": "At first, continuing to exercise was difficult, but I gradually got used to it."
+        },
+        {
+          "tokens": [
+            {"t": "今では"},
+            {"t": "朝"},
+            {"t": "早く"},
+            {"t": "起きる", "r": "おきる"},
+            {"t": "こと"},
+            {"t": "が"},
+            {"t": "苦手", "r": "にがて"},
+            {"t": "ではなくなりました"}
+          ],
+          "english": "Now, getting up early in the morning is no longer difficult for me."
+        },
+        {
+          "tokens": [
+            {"t": "健康", "r": "けんこう"},
+            {"t": "を"},
+            {"t": "保つ", "r": "たもつ"},
+            {"t": "ために"},
+            {"t": "、"},
+            {"t": "これからも"},
+            {"t": "無理", "r": "むり"},
+            {"t": "を"},
+            {"t": "しない"},
+            {"t": "で"},
+            {"t": "続けていきたい", "l": "続ける"},
+            {"t": "です"}
+          ],
+          "english": "To maintain my health, I want to continue these habits without pushing myself too hard."
+        }
+      ],
+      "questions": [
+        {
+          "question": "この人が生活習慣を変えることにしたのはなぜですか。",
+          "question_reading": "このひとがせいかつしゅうかんをかえることにしたのはなぜですか。",
+          "question_english": "Why did the speaker decide to change their lifestyle?",
+          "options": [
+            "仕事を辞めたかったから",
+            "毎日疲れを感じ、健康によくないと思ったから",
+            "友達に勧められたから",
+            "運動が好きになったから"
+          ],
+          "answer": 1,
+          "sentence": 2
+        },
+        {
+          "question": "この人は毎朝何をするようにしていますか。",
+          "question_reading": "このひとはまいあさなにをするようにしていますか。",
+          "question_english": "What does the speaker try to do every morning?",
+          "options": [
+            "三十分ほど歩く",
+            "一時間勉強する",
+            "友達と食事する",
+            "夜遅くまで働く"
+          ],
+          "answer": 0,
+          "sentence": 3
+        },
+        {
+          "question": "今、この人の生活はどう変わりましたか。",
+          "question_reading": "いま、このひとのせいかつはどうかわりましたか。",
+          "question_english": "How has the speaker's life changed?",
+          "options": [
+            "運動をやめた",
+            "朝早く起きることが苦手ではなくなった",
+            "仕事をする時間が増えた",
+            "野菜を食べなくなった"
+          ],
+          "answer": 1,
+          "sentence": 6
+        }
+      ]
+    },
+    {
+      "id": "n3-r002",
+      "title": "Working part-time",
+      "title_japanese": "アルバイトの経験",
+      "topic": "Work and experience",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "大学生", "r": "だいがくせい"},
+            {"t": "になってから"},
+            {"t": "、"},
+            {"t": "駅前", "r": "えきまえ"},
+            {"t": "の"},
+            {"t": "レストラン", "m": "restaurant"},
+            {"t": "で"},
+            {"t": "アルバイト", "m": "part-time job"},
+            {"t": "を"},
+            {"t": "始めました", "r": "はじめました", "l": "始める"}
+          ],
+          "english": "After becoming a university student, I started working part-time at a restaurant in front of the station."
+        },
+        {
+          "tokens": [
+            {"t": "初めて"},
+            {"t": "の"},
+            {"t": "仕事", "r": "しごと"},
+            {"t": "だった"},
+            {"t": "ので"},
+            {"t": "、"},
+            {"t": "最初", "r": "さいしょ"},
+            {"t": "は"},
+            {"t": "失敗", "r": "しっぱい"},
+            {"t": "ばかり"},
+            {"t": "していました"}
+          ],
+          "english": "Because it was my first job, I made nothing but mistakes at first."
+        },
+        {
+          "tokens": [
+            {"t": "注文", "r": "ちゅうもん"},
+            {"t": "を"},
+            {"t": "間違えたり", "r": "まちがえたり", "l": "間違える"},
+            {"t": "、"},
+            {"t": "料理", "r": "りょうり"},
+            {"t": "を"},
+            {"t": "出す", "r": "だす"},
+            {"t": "のが"},
+            {"t": "遅くなったり"},
+            {"t": "する"},
+            {"t": "こと"},
+            {"t": "が"},
+            {"t": "ありました"}
+          ],
+          "english": "Sometimes I got orders wrong or took too long to serve food."
+        },
+        {
+          "tokens": [
+            {"t": "しかし"},
+            {"t": "、"},
+            {"t": "先輩", "r": "せんぱい"},
+            {"t": "が"},
+            {"t": "失敗", "r": "しっぱい"},
+            {"t": "した"},
+            {"t": "時"},
+            {"t": "も"},
+            {"t": "優しく", "r": "やさしく"},
+            {"t": "教えてくれました", "r": "おしえてくれました", "l": "教える"}
+          ],
+          "english": "However, my senior coworkers kindly taught me even when I made mistakes."
+        },
+        {
+          "tokens": [
+            {"t": "その"},
+            {"t": "おかげで"},
+            {"t": "、"},
+            {"t": "仕事", "r": "しごと"},
+            {"t": "の"},
+            {"t": "やり方", "r": "やりかた"},
+            {"t": "が"},
+            {"t": "少しずつ", "r": "すこしずつ"},
+            {"t": "分かる", "r": "わかる"},
+            {"t": "ようになりました"}
+          ],
+          "english": "Thanks to that, I gradually learned how to do the job."
+        },
+        {
+          "tokens": [
+            {"t": "今では"},
+            {"t": "新しい"},
+            {"t": "アルバイト", "m": "part-time worker"},
+            {"t": "に"},
+            {"t": "仕事", "r": "しごと"},
+            {"t": "を"},
+            {"t": "教える", "r": "おしえる"},
+            {"t": "こと"},
+            {"t": "も"},
+            {"t": "あります"}
+          ],
+          "english": "Now, I sometimes teach the job to new part-time workers."
+        },
+        {
+          "tokens": [
+            {"t": "この"},
+            {"t": "経験", "r": "けいけん"},
+            {"t": "を"},
+            {"t": "通して", "r": "とおして"},
+            {"t": "、"},
+            {"t": "仕事", "r": "しごと"},
+            {"t": "の"},
+            {"t": "知識", "r": "ちしき"},
+            {"t": "だけ"},
+            {"t": "でなく"},
+            {"t": "、"},
+            {"t": "人", "r": "ひと"},
+            {"t": "と"},
+            {"t": "協力する", "r": "きょうりょくする"},
+            {"t": "大切さ", "r": "たいせつさ"},
+            {"t": "も"},
+            {"t": "学びました", "r": "まなびました", "l": "学ぶ"}
+          ],
+          "english": "Through this experience, I learned not only job-related knowledge but also the importance of cooperating with others."
+        }
+      ],
+      "questions": [
+        {
+          "question": "この人はどこでアルバイトを始めましたか。",
+          "question_reading": "このひとはどこでアルバイトをはじめましたか。",
+          "question_english": "Where did the speaker start working part-time?",
+          "options": [
+            "大学の図書館",
+            "駅前のレストラン",
+            "スーパー",
+            "会社の事務所"
+          ],
+          "answer": 1,
+          "sentence": 0
+        },
+        {
+          "question": "最初、どんな問題がありましたか。",
+          "question_reading": "さいしょ、どんなもんだいがありましたか。",
+          "question_english": "What problems did the speaker have at first?",
+          "options": [
+            "仕事が少なすぎた",
+            "注文を間違えることがあった",
+            "給料がもらえなかった",
+            "先輩が教えてくれなかった"
+          ],
+          "answer": 1,
+          "sentence": 2
+        },
+        {
+          "question": "この経験を通して何を学びましたか。",
+          "question_reading": "このけいけんをとおしてなにをまなびましたか。",
+          "question_english": "What did the speaker learn through this experience?",
+          "options": [
+            "一人で働くことの楽しさ",
+            "仕事を早く終わらせる方法だけ",
+            "人と協力することの大切さ",
+            "大学の勉強の難しさ"
+          ],
+          "answer": 2,
+          "sentence": 6
+        }
+      ]
+    },
+    {
+      "id": "n3-r003",
+      "title": "The importance of saving money",
+      "title_japanese": "お金を貯める大切さ",
+      "topic": "Money and lifestyle",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "以前", "r": "いぜん"},
+            {"t": "の"},
+            {"t": "私", "r": "わたし"},
+            {"t": "は"},
+            {"t": "給料", "r": "きゅうりょう"},
+            {"t": "を"},
+            {"t": "もらう"},
+            {"t": "と"},
+            {"t": "、"},
+            {"t": "すぐに"},
+            {"t": "使ってしまう", "l": "使う"},
+            {"t": "こと"},
+            {"t": "が"},
+            {"t": "多かった"}
+          ],
+          "english": "I used to spend my salary soon after receiving it."
+        },
+        {
+          "tokens": [
+            {"t": "友達", "r": "ともだち"},
+            {"t": "と"},
+            {"t": "食事", "r": "しょくじ"},
+            {"t": "を"},
+            {"t": "したり"},
+            {"t": "、"},
+            {"t": "必要", "r": "ひつよう"},
+            {"t": "ではない"},
+            {"t": "物", "r": "もの"},
+            {"t": "を"},
+            {"t": "買ったり"},
+            {"t": "していた"},
+            {"t": "から"},
+            {"t": "です"}
+          ],
+          "english": "That was because I went out to eat with friends and bought things I didn't really need."
+        },
+        {
+          "tokens": [
+            {"t": "ある日"},
+            {"t": "、"},
+            {"t": "急に"},
+            {"t": "パソコン", "m": "computer"},
+            {"t": "が"},
+            {"t": "壊れてしまいました", "r": "こわれてしまいました", "l": "壊れる"}
+          ],
+          "english": "One day, my computer suddenly broke."
+        },
+        {
+          "tokens": [
+            {"t": "新しい"},
+            {"t": "パソコン", "m": "computer"},
+            {"t": "を"},
+            {"t": "買う", "r": "かう"},
+            {"t": "必要", "r": "ひつよう"},
+            {"t": "が"},
+            {"t": "ありました"},
+            {"t": "が"},
+            {"t": "、"},
+            {"t": "貯金", "r": "ちょきん"},
+            {"t": "が"},
+            {"t": "ほとんど"},
+            {"t": "ありませんでした"}
+          ],
+          "english": "I needed to buy a new computer, but I had almost no savings."
+        },
+        {
+          "tokens": [
+            {"t": "その"},
+            {"t": "時"},
+            {"t": "、"},
+            {"t": "急な"},
+            {"t": "出費", "r": "しゅっぴ"},
+            {"t": "に"},
+            {"t": "備えて", "r": "そなえて", "l": "備える"},
+            {"t": "おく"},
+            {"t": "こと"},
+            {"t": "の"},
+            {"t": "大切さ", "r": "たいせつさ"},
+            {"t": "に"},
+            {"t": "気づきました", "r": "きづきました", "l": "気づく"}
+          ],
+          "english": "At that time, I realized the importance of preparing for unexpected expenses."
+        },
+        {
+          "tokens": [
+            {"t": "それから"},
+            {"t": "毎月", "r": "まいつき"},
+            {"t": "、"},
+            {"t": "給料", "r": "きゅうりょう"},
+            {"t": "の"},
+            {"t": "一部", "r": "いちぶ"},
+            {"t": "を"},
+            {"t": "貯金", "r": "ちょきん"},
+            {"t": "する"},
+            {"t": "ことにしました"}
+          ],
+          "english": "After that, I decided to save part of my salary every month."
+        },
+        {
+          "tokens": [
+            {"t": "最初", "r": "さいしょ"},
+            {"t": "は"},
+            {"t": "少ない"},
+            {"t": "金額", "r": "きんがく"},
+            {"t": "でした"},
+            {"t": "が"},
+            {"t": "、"},
+            {"t": "一年", "r": "いちねん"},
+            {"t": "続けた", "r": "つづけた", "l": "続ける"},
+            {"t": "結果", "r": "けっか"},
+            {"t": "、"},
+            {"t": "少しずつ"},
+            {"t": "貯金", "r": "ちょきん"},
+            {"t": "が"},
+            {"t": "増えてきました", "r": "ふえてきました", "l": "増える"}
+          ],
+          "english": "The amount was small at first, but after continuing for a year, my savings gradually increased."
+        },
+        {
+          "tokens": [
+            {"t": "今では"},
+            {"t": "お金", "r": "おかね"},
+            {"t": "を"},
+            {"t": "使う"},
+            {"t": "前", "r": "まえ"},
+            {"t": "に"},
+            {"t": "本当に"},
+            {"t": "必要", "r": "ひつよう"},
+            {"t": "か"},
+            {"t": "どうか"},
+            {"t": "考える", "r": "かんがえる"},
+            {"t": "ようにしています"}
+          ],
+          "english": "Now, before spending money, I try to think about whether I really need something."
+        }
+      ],
+      "questions": [
+        {
+          "question": "以前、この人は給料をどうしていましたか。",
+          "question_reading": "いぜん、このひとはきゅうりょうをどうしていましたか。",
+          "question_english": "What did the speaker used to do with their salary?",
+          "options": [
+            "ほとんど貯金していた",
+            "すぐに使ってしまうことが多かった",
+            "家族に全部渡していた",
+            "銀行に預けていた"
+          ],
+          "answer": 1,
+          "sentence": 0
+        },
+        {
+          "question": "この人がお金を貯める大切さに気づいたのはなぜですか。",
+          "question_reading": "このひとがおかねをためるたいせつさにきづいたのはなぜですか。",
+          "question_english": "Why did the speaker realize the importance of saving money?",
+          "options": [
+            "給料が下がったから",
+            "友達にお金を借りたから",
+            "パソコンが壊れた時に貯金がなかったから",
+            "旅行に行きたかったから"
+          ],
+          "answer": 2,
+          "sentence": 4
+        },
+        {
+          "question": "今、この人はお金を使う前に何をしていますか。",
+          "question_reading": "いま、このひとはおかねをつかうまえになにをしていますか。",
+          "question_english": "What does the speaker do before spending money now?",
+          "options": [
+            "友達に相談する",
+            "本当に必要か考える",
+            "すぐに買う",
+            "家族にお金を渡す"
+          ],
+          "answer": 1,
+          "sentence": 7
+        }
+      ]
+    },
+    {
+      "id": "n3-r004",
+      "title": "Learning from mistakes",
+      "title_japanese": "失敗から学ぶ",
+      "topic": "Personal development",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "誰でも", "r": "だれでも"},
+            {"t": "、"},
+            {"t": "新しい"},
+            {"t": "こと"},
+            {"t": "を"},
+            {"t": "始める", "r": "はじめる"},
+            {"t": "時"},
+            {"t": "には"},
+            {"t": "失敗", "r": "しっぱい"},
+            {"t": "する"},
+            {"t": "もの"},
+            {"t": "です"}
+          ],
+          "english": "Everyone makes mistakes when starting something new."
+        },
+        {
+          "tokens": [
+            {"t": "私", "r": "わたし"},
+            {"t": "も"},
+            {"t": "初めて"},
+            {"t": "人前", "r": "ひとまえ"},
+            {"t": "で"},
+            {"t": "発表", "r": "はっぴょう"},
+            {"t": "した"},
+            {"t": "時"},
+            {"t": "、"},
+            {"t": "緊張", "r": "きんちょう"},
+            {"t": "して"},
+            {"t": "うまく"},
+            {"t": "話せませんでした", "r": "はなせませんでした", "l": "話す"}
+          ],
+          "english": "When I gave a presentation in front of people for the first time, I was nervous and couldn't speak well."
+        },
+        {
+          "tokens": [
+            {"t": "その"},
+            {"t": "経験", "r": "けいけん"},
+            {"t": "が"},
+            {"t": "恥ずかしくて", "r": "はずかしくて", "l": "恥ずかしい"},
+            {"t": "、"},
+            {"t": "しばらく"},
+            {"t": "人前", "r": "ひとまえ"},
+            {"t": "で"},
+            {"t": "話す", "r": "はなす"},
+            {"t": "のを"},
+            {"t": "避けていました", "r": "さけていました", "l": "避ける"}
+          ],
+          "english": "I was embarrassed by that experience and avoided speaking in front of people for a while."
+        },
+        {
+          "tokens": [
+            {"t": "しかし"},
+            {"t": "、"},
+            {"t": "友達", "r": "ともだち"},
+            {"t": "に"},
+            {"t": "「"},
+            {"t": "失敗", "r": "しっぱい"},
+            {"t": "を"},
+            {"t": "恐れない", "r": "おそれない", "l": "恐れる"},
+            {"t": "ほうがいい"},
+            {"t": "」"},
+            {"t": "と"},
+            {"t": "言われました", "r": "いわれました", "l": "言う"}
+          ],
+          "english": "However, a friend told me that it was better not to be afraid of making mistakes."
+        },
+        {
+          "tokens": [
+            {"t": "それから"},
+            {"t": "、"},
+            {"t": "短い"},
+            {"t": "文章", "r": "ぶんしょう"},
+            {"t": "を"},
+            {"t": "読んだり"},
+            {"t": "、"},
+            {"t": "友達", "r": "ともだち"},
+            {"t": "の"},
+            {"t": "前", "r": "まえ"},
+            {"t": "で"},
+            {"t": "話す", "r": "はなす"},
+            {"t": "練習", "r": "れんしゅう"},
+            {"t": "を"},
+            {"t": "始めました", "r": "はじめました", "l": "始める"}
+          ],
+          "english": "After that, I started practicing by reading short passages and speaking in front of friends."
+        },
+        {
+          "tokens": [
+            {"t": "何度も", "r": "なんども"},
+            {"t": "練習", "r": "れんしゅう"},
+            {"t": "した"},
+            {"t": "おかげで"},
+            {"t": "、"},
+            {"t": "少しずつ"},
+            {"t": "自信", "r": "じしん"},
+            {"t": "が"},
+            {"t": "ついてきました", "r": "ついてきました", "l": "つく"}
+          ],
+          "english": "Thanks to practicing many times, I gradually gained confidence."
+        },
+        {
+          "tokens": [
+            {"t": "今では"},
+            {"t": "大勢", "r": "おおぜい"},
+            {"t": "の"},
+            {"t": "人", "r": "ひと"},
+            {"t": "の"},
+            {"t": "前", "r": "まえ"},
+            {"t": "でも"},
+            {"t": "落ち着いて", "r": "おちついて", "l": "落ち着く"},
+            {"t": "話せる", "r": "はなせる", "l": "話す"},
+            {"t": "ようになりました"}
+          ],
+          "english": "Now, I have become able to speak calmly even in front of a large audience."
+        },
+        {
+          "tokens": [
+            {"t": "失敗", "r": "しっぱい"},
+            {"t": "は"},
+            {"t": "必ずしも"},
+            {"t": "悪い"},
+            {"t": "こと"},
+            {"t": "ではありません"},
+            {"t": "。"},
+            {"t": "次", "r": "つぎ"},
+            {"t": "に"},
+            {"t": "生かす", "r": "いかす"},
+            {"t": "こと"},
+            {"t": "が"},
+            {"t": "大切", "r": "たいせつ"},
+            {"t": "だ"},
+            {"t": "と"},
+            {"t": "思います"}
+          ],
+          "english": "I think mistakes are not necessarily bad. What matters is using them to improve next time."
+        }
+      ],
+      "questions": [
+        {
+          "question": "初めて発表した時、この人はどうなりましたか。",
+          "question_reading": "はじめてはっぴょうしたとき、このひとはどうなりましたか。",
+          "question_english": "What happened when the speaker gave a presentation for the first time?",
+          "options": [
+            "とても上手に話せた",
+            "緊張してうまく話せなかった",
+            "発表を忘れてしまった",
+            "友達が代わりに話した"
+          ],
+          "answer": 1,
+          "sentence": 1
+        },
+        {
+          "question": "友達は何と言いましたか。",
+          "question_reading": "ともだちはなんといいましたか。",
+          "question_english": "What did the friend say?",
+          "options": [
+            "発表をやめたほうがいい",
+            "もっと勉強したほうがいい",
+            "失敗を恐れないほうがいい",
+            "一人で練習したほうがいい"
+          ],
+          "answer": 2,
+          "sentence": 3
+        },
+        {
+          "question": "この人が最後に伝えたいことは何ですか。",
+          "question_reading": "このひとがさいごにつたえたいことはなんですか。",
+          "question_english": "What is the main message the speaker wants to convey?",
+          "options": [
+            "失敗しないように何もしないこと",
+            "失敗から学び、次に生かすこと",
+            "人前で話さないこと",
+            "友達の意見をいつも聞くこと"
+          ],
+          "answer": 1,
+          "sentence": 7
+        }
+      ]
+    },
+    {
+      "id": "n3-r005",
+      "title": "Living in a big city",
+      "title_japanese": "大都市での生活",
+      "topic": "City life",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "大学", "r": "だいがく"},
+            {"t": "を"},
+            {"t": "卒業して", "r": "そつぎょうして", "l": "卒業する"},
+            {"t": "から"},
+            {"t": "、"},
+            {"t": "東京", "r": "とうきょう"},
+            {"t": "で"},
+            {"t": "生活しています", "r": "せいかつしています", "l": "生活する"}
+          ],
+          "english": "Since graduating from university, I have been living in Tokyo."
+        },
+        {
+          "tokens": [
+            {"t": "東京", "r": "とうきょう"},
+            {"t": "は"},
+            {"t": "交通", "r": "こうつう"},
+            {"t": "が"},
+            {"t": "便利", "r": "べんり"},
+            {"t": "で"},
+            {"t": "、"},
+            {"t": "いろいろな"},
+            {"t": "店", "r": "みせ"},
+            {"t": "や"},
+            {"t": "レストラン", "m": "restaurant"},
+            {"t": "が"},
+            {"t": "あります"}
+          ],
+          "english": "Tokyo has convenient transportation and many different shops and restaurants."
+        },
+        {
+          "tokens": [
+            {"t": "一方で"},
+            {"t": "、"},
+            {"t": "人", "r": "ひと"},
+            {"t": "が"},
+            {"t": "多すぎて", "r": "おおすぎて", "l": "多すぎる"},
+            {"t": "、"},
+            {"t": "電車", "r": "でんしゃ"},
+            {"t": "が"},
+            {"t": "混む", "r": "こむ"},
+            {"t": "こと"},
+            {"t": "も"},
+            {"t": "あります"}
+          ],
+          "english": "On the other hand, there are so many people that trains sometimes become crowded."
+        },
+        {
+          "tokens": [
+            {"t": "特に", "r": "とくに"},
+            {"t": "朝", "r": "あさ"},
+            {"t": "の"},
+            {"t": "通勤時間", "r": "つうきんじかん"},
+            {"t": "には"},
+            {"t": "、"},
+            {"t": "電車", "r": "でんしゃ"},
+            {"t": "に"},
+            {"t": "乗る", "r": "のる"},
+            {"t": "だけ"},
+            {"t": "で"},
+            {"t": "疲れてしまいます", "r": "つかれてしまいます", "l": "疲れる"}
+          ],
+          "english": "Especially during the morning commute, I get tired just from riding the train."
+        },
+        {
+          "tokens": [
+            {"t": "また"},
+            {"t": "、"},
+            {"t": "家賃", "r": "やちん"},
+            {"t": "や"},
+            {"t": "食べ物", "r": "たべもの"},
+            {"t": "の"},
+            {"t": "値段", "r": "ねだん"},
+            {"t": "も"},
+            {"t": "高い"},
+            {"t": "ため"},
+            {"t": "、"},
+            {"t": "生活費", "r": "せいかつひ"},
+            {"t": "が"},
+            {"t": "かかります"}
+          ],
+          "english": "Also, because rent and food prices are high, living expenses are considerable."
+        },
+        {
+          "tokens": [
+            {"t": "それでも"},
+            {"t": "、"},
+            {"t": "仕事", "r": "しごと"},
+            {"t": "の"},
+            {"t": "機会", "r": "きかい"},
+            {"t": "が"},
+            {"t": "多い"},
+            {"t": "こと"},
+            {"t": "や"},
+            {"t": "、"},
+            {"t": "休日", "r": "きゅうじつ"},
+            {"t": "に"},
+            {"t": "楽しめる"},
+            {"t": "場所", "r": "ばしょ"},
+            {"t": "が"},
+            {"t": "多い"},
+            {"t": "こと"},
+            {"t": "は"},
+            {"t": "魅力", "r": "みりょく"},
+            {"t": "です"}
+          ],
+          "english": "Even so, the many job opportunities and places to enjoy on days off are attractive."
+        },
+        {
+          "tokens": [
+            {"t": "都会", "r": "とかい"},
+            {"t": "で"},
+            {"t": "暮らす", "r": "くらす"},
+            {"t": "か"},
+            {"t": "田舎", "r": "いなか"},
+            {"t": "で"},
+            {"t": "暮らす", "r": "くらす"},
+            {"t": "か"},
+            {"t": "は"},
+            {"t": "、"},
+            {"t": "人", "r": "ひと"},
+            {"t": "それぞれ"},
+            {"t": "の"},
+            {"t": "考え方", "r": "かんがえかた"},
+            {"t": "によって"},
+            {"t": "違います", "r": "ちがいます", "l": "違う"}
+          ],
+          "english": "Whether to live in a city or the countryside differs depending on each person's way of thinking."
+        },
+        {
+          "tokens": [
+            {"t": "私", "r": "わたし"},
+            {"t": "は"},
+            {"t": "便利さ", "r": "べんりさ"},
+            {"t": "だけ"},
+            {"t": "でなく"},
+            {"t": "、"},
+            {"t": "自分", "r": "じぶん"},
+            {"t": "に"},
+            {"t": "合った", "r": "あった", "l": "合う"},
+            {"t": "生活", "r": "せいかつ"},
+            {"t": "を"},
+            {"t": "選ぶ", "r": "えらぶ"},
+            {"t": "こと"},
+            {"t": "が"},
+            {"t": "大切", "r": "たいせつ"},
+            {"t": "だ"},
+            {"t": "と"},
+            {"t": "思います"}
+          ],
+          "english": "I think it is important to choose a lifestyle that suits you, rather than considering convenience alone."
+        }
+      ],
+      "questions": [
+        {
+          "question": "東京で生活することの問題点として、何が書かれていますか。",
+          "question_reading": "とうきょうでせいかつすることのもんだいてんとして、なにがかかれていますか。",
+          "question_english": "What disadvantage of living in Tokyo is mentioned?",
+          "options": [
+            "仕事の機会が少ない",
+            "電車が混むことがある",
+            "店が少ない",
+            "交通が不便である"
+          ],
+          "answer": 1,
+          "sentence": 2
+        },
+        {
+          "question": "この人が東京の魅力だと考えていることは何ですか。",
+          "question_reading": "このひとがとうきょうのみりょくだとかんがえていることはなんですか。",
+          "question_english": "What does the speaker consider attractive about Tokyo?",
+          "options": [
+            "家賃が安いこと",
+            "自然が多いこと",
+            "仕事の機会や休日に楽しめる場所が多いこと",
+            "電車がいつも空いていること"
+          ],
+          "answer": 2,
+          "sentence": 5
+        },
+        {
+          "question": "筆者が最も伝えたいことは何ですか。",
+          "question_reading": "ひっしゃがもっともつたえたいことはなんですか。",
+          "question_english": "What is the author's main message?",
+          "options": [
+            "都会に住むほうが必ずいい",
+            "田舎で生活するべきだ",
+            "便利さだけで住む場所を決めるべきだ",
+            "自分に合った生活を選ぶことが大切だ"
+          ],
+          "answer": 3,
+          "sentence": 7
+        }
+      ]
+    },
+    {
+      "id": "n3-r006",
+      "title": "Using smartphones wisely",
+      "title_japanese": "スマートフォンとの付き合い方",
+      "topic": "Technology",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "スマートフォン", "m": "smartphone"},
+            {"t": "は"},
+            {"t": "今や"},
+            {"t": "生活", "r": "せいかつ"},
+            {"t": "に"},
+            {"t": "欠かせない", "r": "かかせない", "l": "欠かす"},
+            {"t": "道具", "r": "どうぐ"},
+            {"t": "の"},
+            {"t": "一つ", "r": "ひとつ"},
+            {"t": "です"}
+          ],
+          "english": "Smartphones have now become one of the essential tools in everyday life."
+        },
+        {
+          "tokens": [
+            {"t": "連絡", "r": "れんらく"},
+            {"t": "を"},
+            {"t": "取ったり"},
+            {"t": "、"},
+            {"t": "情報", "r": "じょうほう"},
+            {"t": "を"},
+            {"t": "調べたり"},
+            {"t": "する"},
+            {"t": "こと"},
+            {"t": "が"},
+            {"t": "簡単", "r": "かんたん"},
+            {"t": "に"},
+            {"t": "できる"},
+            {"t": "から"},
+            {"t": "です"}
+          ],
+          "english": "This is because it is easy to contact people and look up information."
+        },
+        {
+          "tokens": [
+            {"t": "しかし"},
+            {"t": "、"},
+            {"t": "便利", "r": "べんり"},
+            {"t": "だからといって"},
+            {"t": "、"},
+            {"t": "いつでも"},
+            {"t": "使っていい", "r": "つかっていい", "l": "使う"},
+            {"t": "わけではありません"}
+          ],
+          "english": "However, just because smartphones are convenient does not mean it is appropriate to use them at any time."
+        },
+        {
+          "tokens": [
+            {"t": "食事", "r": "しょくじ"},
+            {"t": "を"},
+            {"t": "している"},
+            {"t": "時"},
+            {"t": "に"},
+            {"t": "画面", "r": "がめん"},
+            {"t": "ばかり"},
+            {"t": "見ている"},
+            {"t": "と"},
+            {"t": "、"},
+            {"t": "一緒", "r": "いっしょ"},
+            {"t": "に"},
+            {"t": "いる"},
+            {"t": "人", "r": "ひと"},
+            {"t": "との"},
+            {"t": "会話", "r": "かいわ"},
+            {"t": "が"},
+            {"t": "少なくなります"}
+          ],
+          "english": "If you keep looking only at the screen while eating, you will have less conversation with the people around you."
+        },
+        {
+          "tokens": [
+            {"t": "また"},
+            {"t": "、"},
+            {"t": "寝る", "r": "ねる"},
+            {"t": "直前", "r": "ちょくぜん"},
+            {"t": "まで"},
+            {"t": "画面", "r": "がめん"},
+            {"t": "を"},
+            {"t": "見ている"},
+            {"t": "と"},
+            {"t": "、"},
+            {"t": "眠れなくなる", "r": "ねむれなくなる", "l": "眠れる"},
+            {"t": "こと"},
+            {"t": "も"},
+            {"t": "あります"}
+          ],
+          "english": "Also, looking at a screen right before going to bed can sometimes make it difficult to sleep."
+        },
+        {
+          "tokens": [
+            {"t": "私", "r": "わたし"},
+            {"t": "は"},
+            {"t": "食事中", "r": "しょくじちゅう"},
+            {"t": "と"},
+            {"t": "寝る", "r": "ねる"},
+            {"t": "前"},
+            {"t": "には"},
+            {"t": "スマートフォン", "m": "smartphone"},
+            {"t": "を"},
+            {"t": "使わない", "r": "つかわない", "l": "使う"},
+            {"t": "ようにしています"}
+          ],
+          "english": "I try not to use my smartphone during meals or before going to bed."
+        },
+        {
+          "tokens": [
+            {"t": "大切", "r": "たいせつ"},
+            {"t": "なのは"},
+            {"t": "スマートフォン", "m": "smartphone"},
+            {"t": "を"},
+            {"t": "使う"},
+            {"t": "こと"},
+            {"t": "自体", "r": "じたい"},
+            {"t": "を"},
+            {"t": "やめる"},
+            {"t": "こと"},
+            {"t": "ではなく"},
+            {"t": "、"},
+            {"t": "上手に", "r": "じょうずに"},
+            {"t": "使う"},
+            {"t": "こと"},
+            {"t": "です"}
+          ],
+          "english": "What matters is not stopping smartphone use entirely, but learning to use it wisely."
+        }
+      ],
+      "questions": [
+        {
+          "question": "スマートフォンが生活に欠かせない理由は何ですか。",
+          "question_reading": "スマートフォンがせいかつにかかせないりゆうはなんですか。",
+          "question_english": "Why are smartphones essential in daily life?",
+          "options": [
+            "高いから",
+            "連絡や情報検索が簡単にできるから",
+            "誰でも持っているから",
+            "仕事でしか使えないから"
+          ],
+          "answer": 1,
+          "sentence": 1
+        },
+        {
+          "question": "食事中にスマートフォンばかり見ていると、どうなりますか。",
+          "question_reading": "しょくじちゅうにスマートフォンばかりみていると、どうなりますか。",
+          "question_english": "What happens when someone only looks at their smartphone during meals?",
+          "options": [
+            "食事がおいしくなる",
+            "会話が少なくなる",
+            "友達が増える",
+            "早く食べられる"
+          ],
+          "answer": 1,
+          "sentence": 3
+        },
+        {
+          "question": "筆者が最も大切だと考えていることは何ですか。",
+          "question_reading": "ひっしゃがもっともたいせつだとかんがえていることはなんですか。",
+          "question_english": "What does the author consider most important?",
+          "options": [
+            "スマートフォンを完全にやめること",
+            "新しいスマートフォンを買うこと",
+            "スマートフォンを上手に使うこと",
+            "毎日長時間使うこと"
+          ],
+          "answer": 2,
+          "sentence": 6
+        }
+      ]
+    },
+    {
+      "id": "n3-r007",
+      "title": "A volunteer experience",
+      "title_japanese": "ボランティア活動の経験",
+      "topic": "Community",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "先月", "r": "せんげつ"},
+            {"t": "、"},
+            {"t": "友達", "r": "ともだち"},
+            {"t": "に"},
+            {"t": "誘われて", "r": "さそわれて", "l": "誘う"},
+            {"t": "、"},
+            {"t": "地域", "r": "ちいき"},
+            {"t": "の"},
+            {"t": "清掃活動", "r": "せいそうかつどう"},
+            {"t": "に"},
+            {"t": "参加しました", "r": "さんかしました", "l": "参加する"}
+          ],
+          "english": "Last month, a friend invited me to participate in a local cleanup activity."
+        },
+        {
+          "tokens": [
+            {"t": "朝", "r": "あさ"},
+            {"t": "八時", "r": "はちじ"},
+            {"t": "に"},
+            {"t": "公園", "r": "こうえん"},
+            {"t": "へ"},
+            {"t": "集まり"},
+            {"t": "、"},
+            {"t": "参加者", "r": "さんかしゃ"},
+            {"t": "と"},
+            {"t": "一緒", "r": "いっしょ"},
+            {"t": "に"},
+            {"t": "ごみ", "m": "trash"},
+            {"t": "を"},
+            {"t": "拾いました", "r": "ひろいました", "l": "拾う"}
+          ],
+          "english": "We gathered at the park at eight in the morning and picked up trash together with the other participants."
+        },
+        {
+          "tokens": [
+            {"t": "参加者", "r": "さんかしゃ"},
+            {"t": "の"},
+            {"t": "中", "r": "なか"},
+            {"t": "には"},
+            {"t": "子ども", "r": "こども"},
+            {"t": "から"},
+            {"t": "お年寄り", "r": "おとしより"},
+            {"t": "まで"},
+            {"t": "、"},
+            {"t": "いろいろな"},
+            {"t": "人", "r": "ひと"},
+            {"t": "が"},
+            {"t": "いました"}
+          ],
+          "english": "The participants included all kinds of people, from children to elderly people."
+        },
+        {
+          "tokens": [
+            {"t": "最初", "r": "さいしょ"},
+            {"t": "は"},
+            {"t": "知らない"},
+            {"t": "人", "r": "ひと"},
+            {"t": "と"},
+            {"t": "話す"},
+            {"t": "のが"},
+            {"t": "少し"},
+            {"t": "不安", "r": "ふあん"},
+            {"t": "でした"}
+          ],
+          "english": "At first, I felt a little nervous about talking to people I didn't know."
+        },
+        {
+          "tokens": [
+            {"t": "しかし"},
+            {"t": "、"},
+            {"t": "作業", "r": "さぎょう"},
+            {"t": "を"},
+            {"t": "しながら"},
+            {"t": "話している"},
+            {"t": "うちに"},
+            {"t": "、"},
+            {"t": "自然", "r": "しぜん"},
+            {"t": "に"},
+            {"t": "仲良く", "r": "なかよく"},
+            {"t": "なりました"}
+          ],
+          "english": "However, while working and talking together, we naturally became friendly with one another."
+        },
+        {
+          "tokens": [
+            {"t": "活動", "r": "かつどう"},
+            {"t": "が"},
+            {"t": "終わった", "r": "おわった", "l": "終わる"},
+            {"t": "後"},
+            {"t": "、"},
+            {"t": "公園", "r": "こうえん"},
+            {"t": "が"},
+            {"t": "とても"},
+            {"t": "きれい"},
+            {"t": "に"},
+            {"t": "なっていました"}
+          ],
+          "english": "After the activity ended, the park had become very clean."
+        },
+        {
+          "tokens": [
+            {"t": "自分", "r": "じぶん"},
+            {"t": "たち"},
+            {"t": "の"},
+            {"t": "行動", "r": "こうどう"},
+            {"t": "が"},
+            {"t": "地域", "r": "ちいき"},
+            {"t": "の"},
+            {"t": "役", "r": "やく"},
+            {"t": "に"},
+            {"t": "立った", "r": "たった", "l": "立つ"},
+            {"t": "と"},
+            {"t": "思う"},
+            {"t": "と"},
+            {"t": "、"},
+            {"t": "うれしく"},
+            {"t": "なりました"}
+          ],
+          "english": "I felt happy thinking that our actions had helped the local community."
+        },
+        {
+          "tokens": [
+            {"t": "これからも"},
+            {"t": "時間", "r": "じかん"},
+            {"t": "が"},
+            {"t": "ある"},
+            {"t": "時"},
+            {"t": "には"},
+            {"t": "、"},
+            {"t": "地域", "r": "ちいき"},
+            {"t": "の"},
+            {"t": "活動", "r": "かつどう"},
+            {"t": "に"},
+            {"t": "参加したい", "r": "さんかしたい", "l": "参加する"},
+            {"t": "です"}
+          ],
+          "english": "From now on, I want to participate in community activities whenever I have time."
+        }
+      ],
+      "questions": [
+        {
+          "question": "この人はどうして清掃活動に参加しましたか。",
+          "question_reading": "このひとはどうしてせいそうかつどうにさんかしましたか。",
+          "question_english": "Why did the speaker participate in the cleanup activity?",
+          "options": [
+            "会社に頼まれたから",
+            "友達に誘われたから",
+            "学校の授業だったから",
+            "公園で働いていたから"
+          ],
+          "answer": 1,
+          "sentence": 0
+        },
+        {
+          "question": "最初、この人はどんな気持ちでしたか。",
+          "question_reading": "さいしょ、このひとはどんなきもちでしたか。",
+          "question_english": "How did the speaker feel at first?",
+          "options": [
+            "知らない人と話すのが少し不安だった",
+            "活動がつまらないと思った",
+            "早く帰りたかった",
+            "友達に会えてうれしかった"
+          ],
+          "answer": 0,
+          "sentence": 3
+        },
+        {
+          "question": "この人が活動を通して感じたことは何ですか。",
+          "question_reading": "このひとがかつどうをとおしてかんじたことはなんですか。",
+          "question_english": "What did the speaker feel through the activity?",
+          "options": [
+            "ボランティアは大変すぎる",
+            "公園で働くのは難しい",
+            "自分たちの行動が地域の役に立った",
+            "知らない人と話す必要はない"
+          ],
+          "answer": 2,
+          "sentence": 6
+        }
+      ]
+    },
+    {
+      "id": "n3-r008",
+      "title": "Choosing a university",
+      "title_japanese": "大学を選ぶ",
+      "topic": "Education and future",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "高校", "r": "こうこう"},
+            {"t": "三年生", "r": "さんねんせい"},
+            {"t": "の"},
+            {"t": "私", "r": "わたし"},
+            {"t": "は"},
+            {"t": "、"},
+            {"t": "大学", "r": "だいがく"},
+            {"t": "を"},
+            {"t": "選ぶ"},
+            {"t": "ために"},
+            {"t": "情報", "r": "じょうほう"},
+            {"t": "を"},
+            {"t": "集めています", "r": "あつめています", "l": "集める"}
+          ],
+          "english": "As a third-year high school student, I am gathering information to choose a university."
+        },
+        {
+          "tokens": [
+            {"t": "以前", "r": "いぜん"},
+            {"t": "は"},
+            {"t": "有名な", "r": "ゆうめいな"},
+            {"t": "大学", "r": "だいがく"},
+            {"t": "に"},
+            {"t": "入る", "r": "はいる"},
+            {"t": "こと"},
+            {"t": "だけ"},
+            {"t": "を"},
+            {"t": "考えていました"}
+          ],
+          "english": "Previously, I only thought about getting into a famous university."
+        },
+        {
+          "tokens": [
+            {"t": "しかし"},
+            {"t": "、"},
+            {"t": "先生", "r": "せんせい"},
+            {"t": "と"},
+            {"t": "話した", "r": "はなした", "l": "話す"},
+            {"t": "結果"},
+            {"t": "、"},
+            {"t": "大学", "r": "だいがく"},
+            {"t": "の"},
+            {"t": "名前", "r": "なまえ"},
+            {"t": "だけ"},
+            {"t": "で"},
+            {"t": "決める", "r": "きめる"},
+            {"t": "べきではない"},
+            {"t": "と"},
+            {"t": "気づきました", "r": "きづきました", "l": "気づく"}
+          ],
+          "english": "However, after talking with my teacher, I realized that I shouldn't decide based only on a university's name."
+        },
+        {
+          "tokens": [
+            {"t": "自分", "r": "じぶん"},
+            {"t": "が"},
+            {"t": "何", "r": "なに"},
+            {"t": "を"},
+            {"t": "勉強したい", "r": "べんきょうしたい", "l": "勉強する"},
+            {"t": "のか"},
+            {"t": "、"},
+            {"t": "将来", "r": "しょうらい"},
+            {"t": "どんな"},
+            {"t": "仕事", "r": "しごと"},
+            {"t": "を"},
+            {"t": "したい"},
+            {"t": "のか"},
+            {"t": "を"},
+            {"t": "考える", "r": "かんがえる"},
+            {"t": "必要", "r": "ひつよう"},
+            {"t": "が"},
+            {"t": "あります"}
+          ],
+          "english": "I need to think about what I want to study and what kind of job I want in the future."
+        },
+        {
+          "tokens": [
+            {"t": "そのため"},
+            {"t": "、"},
+            {"t": "いくつか"},
+            {"t": "の"},
+            {"t": "大学", "r": "だいがく"},
+            {"t": "の"},
+            {"t": "説明会", "r": "せつめいかい"},
+            {"t": "に"},
+            {"t": "参加する", "r": "さんかする"},
+            {"t": "ことにしました"}
+          ],
+          "english": "For that reason, I decided to attend information sessions at several universities."
+        },
+        {
+          "tokens": [
+            {"t": "実際", "r": "じっさい"},
+            {"t": "に"},
+            {"t": "大学", "r": "だいがく"},
+            {"t": "へ"},
+            {"t": "行ってみる", "r": "いってみる", "l": "行く"},
+            {"t": "と"},
+            {"t": "、"},
+            {"t": "パンフレット", "m": "brochure"},
+            {"t": "だけ"},
+            {"t": "では"},
+            {"t": "分からない", "r": "わからない", "l": "分かる"},
+            {"t": "こと"},
+            {"t": "も"},
+            {"t": "分かりました"}
+          ],
+          "english": "When I actually visited the universities, I discovered things that I couldn't understand from brochures alone."
+        },
+        {
+          "tokens": [
+            {"t": "学生", "r": "がくせい"},
+            {"t": "の"},
+            {"t": "雰囲気", "r": "ふんいき"},
+            {"t": "や"},
+            {"t": "授業", "r": "じゅぎょう"},
+            {"t": "の"},
+            {"t": "様子", "r": "ようす"},
+            {"t": "を"},
+            {"t": "知る", "r": "しる"},
+            {"t": "こと"},
+            {"t": "が"},
+            {"t": "できて"},
+            {"t": "、"},
+            {"t": "とても"},
+            {"t": "参考", "r": "さんこう"},
+            {"t": "になりました"}
+          ],
+          "english": "I was able to learn about the atmosphere among students and what classes were like, which was very helpful."
+        },
+        {
+          "tokens": [
+            {"t": "これから"},
+            {"t": "は"},
+            {"t": "自分", "r": "じぶん"},
+            {"t": "の"},
+            {"t": "興味", "r": "きょうみ"},
+            {"t": "や"},
+            {"t": "将来", "r": "しょうらい"},
+            {"t": "の"},
+            {"t": "目標", "r": "もくひょう"},
+            {"t": "に"},
+            {"t": "合った", "r": "あった", "l": "合う"},
+            {"t": "大学", "r": "だいがく"},
+            {"t": "を"},
+            {"t": "選びたい", "r": "えらびたい", "l": "選ぶ"},
+            {"t": "と"},
+            {"t": "思います"}
+          ],
+          "english": "From now on, I want to choose a university that matches my interests and future goals."
+        }
+      ],
+      "questions": [
+        {
+          "question": "以前、この人は大学を選ぶ時に何を重視していましたか。",
+          "question_reading": "いぜん、このひとはだいがくをえらぶときになにをじゅうししていましたか。",
+          "question_english": "What did the speaker focus on when choosing a university before?",
+          "options": [
+            "大学の場所",
+            "大学の授業料",
+            "大学の知名度",
+            "学生の人数"
+          ],
+          "answer": 2,
+          "sentence": 1
+        },
+        {
+          "question": "どうして大学の説明会に参加することにしましたか。",
+          "question_reading": "どうしてだいがくのせつめいかいにさんかすることにしましたか。",
+          "question_english": "Why did the speaker decide to attend university information sessions?",
+          "options": [
+            "友達に会うため",
+            "自分の勉強や将来について考えるため",
+            "先生に頼まれたため",
+            "大学で働くため"
+          ],
+          "answer": 1,
+          "sentence": 4
+        },
+        {
+          "question": "実際に大学へ行って分かったことは何ですか。",
+          "question_reading": "じっさいにだいがくへいってわかったことはなんですか。",
+          "question_english": "What did the speaker learn by actually visiting the universities?",
+          "options": [
+            "大学の名前だけで十分だということ",
+            "パンフレットにすべて書いてあるということ",
+            "学生の雰囲気や授業の様子",
+            "どの大学も同じだということ"
+          ],
+          "answer": 2,
+          "sentence": 6
+        }
+      ]
+    },
+    {
+      "id": "n3-r009",
+      "title": "Why reading books matters",
+      "title_japanese": "読書の大切さ",
+      "topic": "Learning and culture",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "最近", "r": "さいきん"},
+            {"t": "、"},
+            {"t": "本", "r": "ほん"},
+            {"t": "を"},
+            {"t": "読む", "r": "よむ"},
+            {"t": "人", "r": "ひと"},
+            {"t": "が"},
+            {"t": "少なくなっている", "l": "少なくなる"},
+            {"t": "と"},
+            {"t": "言われています", "r": "いわれています", "l": "言う"}
+          ],
+          "english": "It is said that fewer people have been reading books recently."
+        },
+        {
+          "tokens": [
+            {"t": "スマートフォン", "m": "smartphone"},
+            {"t": "や"},
+            {"t": "動画", "r": "どうが"},
+            {"t": "を"},
+            {"t": "見る"},
+            {"t": "時間", "r": "じかん"},
+            {"t": "が"},
+            {"t": "増えた", "r": "ふえた", "l": "増える"},
+            {"t": "こと"},
+            {"t": "が"},
+            {"t": "理由", "r": "りゆう"},
+            {"t": "の"},
+            {"t": "一つ", "r": "ひとつ"},
+            {"t": "かもしれません"}
+          ],
+          "english": "One possible reason is that people spend more time looking at smartphones and videos."
+        },
+        {
+          "tokens": [
+            {"t": "しかし"},
+            {"t": "、"},
+            {"t": "本", "r": "ほん"},
+            {"t": "を"},
+            {"t": "読む"},
+            {"t": "こと"},
+            {"t": "には"},
+            {"t": "、"},
+            {"t": "ほかの"},
+            {"t": "方法", "r": "ほうほう"},
+            {"t": "では"},
+            {"t": "得られない", "r": "えられない", "l": "得る"},
+            {"t": "良さ", "r": "よさ"},
+            {"t": "が"},
+            {"t": "あります"}
+          ],
+          "english": "However, reading books has benefits that cannot be gained in other ways."
+        },
+        {
+          "tokens": [
+            {"t": "例えば"},
+            {"t": "、"},
+            {"t": "小説", "r": "しょうせつ"},
+            {"t": "を"},
+            {"t": "読む"},
+            {"t": "と"},
+            {"t": "、"},
+            {"t": "登場人物", "r": "とうじょうじんぶつ"},
+            {"t": "の"},
+            {"t": "気持ち", "r": "きもち"},
+            {"t": "を"},
+            {"t": "想像する", "r": "そうぞうする"},
+            {"t": "力", "r": "ちから"},
+            {"t": "が"},
+            {"t": "身につきます", "r": "みにつきます", "l": "身につく"}
+          ],
+          "english": "For example, reading novels helps develop the ability to imagine the feelings of characters."
+        },
+        {
+          "tokens": [
+            {"t": "また"},
+            {"t": "、"},
+            {"t": "知らない"},
+            {"t": "言葉", "r": "ことば"},
+            {"t": "や"},
+            {"t": "表現", "r": "ひょうげん"},
+            {"t": "に"},
+            {"t": "出会う", "r": "であう"},
+            {"t": "ことで"},
+            {"t": "、"},
+            {"t": "語彙", "r": "ごい"},
+            {"t": "も"},
+            {"t": "増えていきます", "r": "ふえていきます", "l": "増える"}
+          ],
+          "english": "Also, vocabulary increases as you encounter unfamiliar words and expressions."
+        },
+        {
+          "tokens": [
+            {"t": "もちろん"},
+            {"t": "、"},
+            {"t": "動画", "r": "どうが"},
+            {"t": "や"},
+            {"t": "インターネット", "m": "internet"},
+            {"t": "から"},
+            {"t": "学べる", "r": "まなべる", "l": "学ぶ"},
+            {"t": "こと"},
+            {"t": "も"},
+            {"t": "たくさん"},
+            {"t": "あります"}
+          ],
+          "english": "Of course, there are also many things we can learn from videos and the internet."
+        },
+        {
+          "tokens": [
+            {"t": "大切", "r": "たいせつ"},
+            {"t": "なのは"},
+            {"t": "どちらか"},
+            {"t": "一方", "r": "いっぽう"},
+            {"t": "だけ"},
+            {"t": "を"},
+            {"t": "選ぶ", "r": "えらぶ"},
+            {"t": "こと"},
+            {"t": "ではなく"},
+            {"t": "、"},
+            {"t": "目的", "r": "もくてき"},
+            {"t": "に"},
+            {"t": "合わせて", "r": "あわせて", "l": "合わせる"},
+            {"t": "使い分ける", "r": "つかいわける"},
+            {"t": "こと"},
+            {"t": "です"}
+          ],
+          "english": "What matters is not choosing only one or the other, but using each according to your purpose."
+        },
+        {
+          "tokens": [
+            {"t": "私", "r": "わたし"},
+            {"t": "は"},
+            {"t": "寝る", "r": "ねる"},
+            {"t": "前"},
+            {"t": "に"},
+            {"t": "少し"},
+            {"t": "でも"},
+            {"t": "本", "r": "ほん"},
+            {"t": "を"},
+            {"t": "読む"},
+            {"t": "時間", "r": "じかん"},
+            {"t": "を"},
+            {"t": "作りたい", "r": "つくりたい", "l": "作る"},
+            {"t": "と"},
+            {"t": "思っています"}
+          ],
+          "english": "I want to make time to read at least a little before going to bed."
+        }
+      ],
+      "questions": [
+        {
+          "question": "本を読む人が少なくなっている理由の一つは何ですか。",
+          "question_reading": "ほんをよむひとがすくなくなっているりゆうのひとつはなんですか。",
+          "question_english": "What is one reason fewer people are reading books?",
+          "options": [
+            "本が高くなったから",
+            "スマートフォンや動画を見る時間が増えたから",
+            "図書館が少なくなったから",
+            "読む時間が決まっているから"
+          ],
+          "answer": 1,
+          "sentence": 1
+        },
+        {
+          "question": "小説を読むと、どんな力が身につきますか。",
+          "question_reading": "しょうせつをよむと、どんなちからがみにつきますか。",
+          "question_english": "What ability can reading novels help develop?",
+          "options": [
+            "料理をする力",
+            "人の気持ちを想像する力",
+            "早く走る力",
+            "機械を直す力"
+          ],
+          "answer": 1,
+          "sentence": 3
+        },
+        {
+          "question": "筆者は情報を得る方法についてどう考えていますか。",
+          "question_reading": "ひっしゃはじょうほうをえるほうほうについてどうかんがえていますか。",
+          "question_english": "What does the author think about ways of getting information?",
+          "options": [
+            "本だけを使うべきだ",
+            "動画だけを使うべきだ",
+            "目的に合わせて方法を使い分けるべきだ",
+            "インターネットを使わないほうがいい"
+          ],
+          "answer": 2,
+          "sentence": 6
+        }
+      ]
+    },
+    {
+      "id": "n3-r010",
+      "title": "A memorable trip",
+      "title_japanese": "忘れられない旅行",
+      "topic": "Travel and experiences",
+      "sentences": [
+        {
+          "tokens": [
+            {"t": "去年", "r": "きょねん"},
+            {"t": "の"},
+            {"t": "夏", "r": "なつ"},
+            {"t": "、"},
+            {"t": "友達", "r": "ともだち"},
+            {"t": "と"},
+            {"t": "二人", "r": "ふたり"},
+            {"t": "で"},
+            {"t": "山", "r": "やま"},
+            {"t": "へ"},
+            {"t": "旅行", "r": "りょこう"},
+            {"t": "に"},
+            {"t": "行きました", "r": "いきました", "l": "行く"}
+          ],
+          "english": "Last summer, I went on a trip to the mountains with a friend."
+        },
+        {
+          "tokens": [
+            {"t": "旅行", "r": "りょこう"},
+            {"t": "の"},
+            {"t": "前", "r": "まえ"},
+            {"t": "に"},
+            {"t": "、"},
+            {"t": "天気予報", "r": "てんきよほう"},
+            {"t": "を"},
+            {"t": "確認して", "r": "かくにんして", "l": "確認する"},
+            {"t": "、"},
+            {"t": "必要", "r": "ひつよう"},
+            {"t": "な"},
+            {"t": "物", "r": "もの"},
+            {"t": "を"},
+            {"t": "準備しました", "r": "じゅんびしました", "l": "準備する"}
+          ],
+          "english": "Before the trip, we checked the weather forecast and prepared the things we needed."
+        },
+        {
+          "tokens": [
+            {"t": "ところが"},
+            {"t": "、"},
+            {"t": "旅行", "r": "りょこう"},
+            {"t": "の"},
+            {"t": "当日", "r": "とうじつ"},
+            {"t": "に"},
+            {"t": "なると"},
+            {"t": "、"},
+            {"t": "急に"},
+            {"t": "雨", "r": "あめ"},
+            {"t": "が"},
+            {"t": "降り始めました", "r": "ふりはじめました", "l": "降る"}
+          ],
+          "english": "However, when the day of the trip arrived, it suddenly started raining."
+        },
+        {
+          "tokens": [
+            {"t": "山", "r": "やま"},
+            {"t": "に"},
+            {"t": "登る", "r": "のぼる"},
+            {"t": "予定", "r": "よてい"},
+            {"t": "でした"},
+            {"t": "が"},
+            {"t": "、"},
+            {"t": "安全", "r": "あんぜん"},
+            {"t": "の"},
+            {"t": "ために"},
+            {"t": "予定", "r": "よてい"},
+            {"t": "を"},
+            {"t": "変更しました", "r": "へんこうしました", "l": "変更する"}
+          ],
+          "english": "We had planned to climb the mountain, but changed our plans for safety."
+        },
+        {
+          "tokens": [
+            {"t": "代わりに", "r": "かわりに"},
+            {"t": "、"},
+            {"t": "近く", "r": "ちかく"},
+            {"t": "の"},
+            {"t": "温泉", "r": "おんせん"},
+            {"t": "へ"},
+            {"t": "行く", "r": "いく"},
+            {"t": "ことにしました"}
+          ],
+          "english": "Instead, we decided to visit a nearby hot spring."
+        },
+        {
+          "tokens": [
+            {"t": "温泉", "r": "おんせん"},
+            {"t": "に"},
+            {"t": "入っている", "r": "はいっている", "l": "入る"},
+            {"t": "間"},
+            {"t": "に"},
+            {"t": "、"},
+            {"t": "外", "r": "そと"},
+            {"t": "の"},
+            {"t": "雨", "r": "あめ"},
+            {"t": "が"},
+            {"t": "少しずつ"},
+            {"t": "弱くなりました", "r": "よわくなりました", "l": "弱くなる"}
+          ],
+          "english": "While we were in the hot spring, the rain outside gradually became weaker."
+        },
+        {
+          "tokens": [
+            {"t": "その後"},
+            {"t": "、"},
+            {"t": "近く", "r": "ちかく"},
+            {"t": "の"},
+            {"t": "店", "r": "みせ"},
+            {"t": "で"},
+            {"t": "地元", "r": "じもと"},
+            {"t": "の"},
+            {"t": "料理", "r": "りょうり"},
+            {"t": "を"},
+            {"t": "食べました", "r": "たべました", "l": "食べる"}
+          ],
+          "english": "After that, we ate local food at a nearby restaurant."
+        },
+        {
+          "tokens": [
+            {"t": "山", "r": "やま"},
+            {"t": "に"},
+            {"t": "登れなかった", "r": "のぼれなかった", "l": "登る"},
+            {"t": "のは"},
+            {"t": "残念", "r": "ざんねん"},
+            {"t": "でした"},
+            {"t": "が"},
+            {"t": "、"},
+            {"t": "友達", "r": "ともだち"},
+            {"t": "と"},
+            {"t": "楽しい"},
+            {"t": "時間", "r": "じかん"},
+            {"t": "を"},
+            {"t": "過ごせました", "r": "すごせました", "l": "過ごす"}
+          ],
+          "english": "Although it was disappointing that we couldn't climb the mountain, we had a wonderful time together."
+        },
+        {
+          "tokens": [
+            {"t": "予定", "r": "よてい"},
+            {"t": "どおり"},
+            {"t": "に"},
+            {"t": "ならない"},
+            {"t": "こと"},
+            {"t": "も"},
+            {"t": "あります"},
+            {"t": "が"},
+            {"t": "、"},
+            {"t": "その"},
+            {"t": "時"},
+            {"t": "に"},
+            {"t": "できる"},
+            {"t": "こと"},
+            {"t": "を"},
+            {"t": "楽しむ", "r": "たのしむ"},
+            {"t": "こと"},
+            {"t": "も"},
+            {"t": "大切", "r": "たいせつ"},
+            {"t": "だ"},
+            {"t": "と"},
+            {"t": "感じました", "r": "かんじました", "l": "感じる"}
+          ],
+          "english": "I realized that although things do not always go according to plan, it is also important to enjoy what you can do in the moment."
+        }
+      ],
+      "questions": [
+        {
+          "question": "この旅行で最初に予定していたことは何ですか。",
+          "question_reading": "このりょこうでさいしょによていしていたことはなんですか。",
+          "question_english": "What had they originally planned to do on this trip?",
+          "options": [
+            "温泉に入る",
+            "山に登る",
+            "海で泳ぐ",
+            "町を見学する"
+          ],
+          "answer": 1,
+          "sentence": 3
+        },
+        {
+          "question": "どうして予定を変更しましたか。",
+          "question_reading": "どうしてよていをへんこうしましたか。",
+          "question_english": "Why did they change their plans?",
+          "options": [
+            "友達が疲れていたから",
+            "お金が足りなかったから",
+            "雨が降り、安全を考えたから",
+            "山が遠すぎたから"
+          ],
+          "answer": 2,
+          "sentence": 2
+        },
+        {
+          "question": "この旅行を通して筆者が感じたことは何ですか。",
+          "question_reading": "このりょこうをとおしてひっしゃがかんじたことはなんですか。",
+          "question_english": "What did the author realize through this trip?",
+          "options": [
+            "旅行では必ず予定を守るべきだ",
+            "雨の日は旅行しないほうがいい",
+            "計画どおりに進まなくても、その時にできることを楽しむのが大切だ",
+            "山へ行くより町へ行くほうがいい"
+          ],
+          "answer": 2,
+          "sentence": 8
+        }
+      ]
+    }
+  ]
+}
