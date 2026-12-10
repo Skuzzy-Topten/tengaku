@@ -81,7 +81,7 @@ TenGaku is an iOS app for learning Japanese from **JLPT N5 to N1**: vocabulary, 
 
 ## 7c. Reading practice
 - **読む Reading** card on Home
-- Graded passages per level, loaded from `n5_reading.json` … `n1_reading.json` (4 sample N5 passages included; format in `Data/Reading/READING_FORMAT.txt`)
+- Graded passages for every level, N5 → N1 (10 per level), loaded from `n5_reading.json` … `n1_reading.json` (format in `Data/Reading/READING_FORMAT.txt`)
 - **Level** and **Topic** filters; cards show length, question count and a ✓ when done
 - **Passage page**:
   - Text with **furigana** above each kanji (toggle), flowing as a paragraph
@@ -105,7 +105,9 @@ TenGaku is an iOS app for learning Japanese from **JLPT N5 to N1**: vocabulary, 
   - Choose which particles to drill, with a cheat sheet of their uses
   - Only one correct option is ever shown (へ and に are never both offered when both fit)
   - After answering: the full sentence, why that particle is used, and audio
-- Data in `Data/Sentences/n5_sentences.json` … `n1_sentences.json` (20 sample N5 sentences included)
+  - Explains special uses too: quoting with と (買おうと思う), becoming with に (上手になる), getting used to with に (〜に慣れる)
+- Pieces keep their grammar attached (来てから, 大切な, 着いたばかり), so tiles read naturally at N4–N1
+- **20 sentences for every level, N5 → N1** (100 total), in `Data/Sentences/n5_sentences.json` … `n1_sentences.json`
 
 ## 8. Quizzes & study
 - **Question types**: Japanese → English, English → Japanese, **listening** (hear and choose the meaning), **fill in the blank** (grammar) and **writing** (kanji)
@@ -205,3 +207,5 @@ TenGaku is an iOS app for learning Japanese from **JLPT N5 to N1**: vocabulary, 
 | Kanji | `Data/Kanji/n5_kanji.json` … `n1_kanji.json` |
 | Kanji stroke data | `Data/KanjiVG/` |
 | Conversations | `Data/Conversation/n5_conversation.json` … `n1_conversation.json` (format in `FORMAT.txt`) |
+| Reading passages | `Data/Reading/n5_reading.json` … `n1_reading.json` (10 per level; format in `READING_FORMAT.txt`) |
+| Sentences | `Data/Sentences/n5_sentences.json` … `n1_sentences.json` (20 per level) |

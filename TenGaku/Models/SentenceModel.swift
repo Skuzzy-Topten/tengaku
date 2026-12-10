@@ -85,6 +85,10 @@ enum SentenceRules {
     private static let attaching: Set<String> = [
         "は", "が", "を", "に", "で", "へ", "と", "も", "の", "から", "まで", "や", "か", "ね", "よ",
         "です", "でした", "。", "、", "！", "？",
+        // N4–N1 pieces that belong to the word before them (来て + から, 大切 + な)
+        "な", "ので", "なので", "のに", "までに", "より", "よりも", "には", "では", "でも", "にも",
+        "への", "での", "だけ", "だけは", "しか", "ほど", "こそ", "さえ", "でさえ", "とは", "ばかり",
+        "でしょう", "のです", "だから",
     ]
 
     static func attaches(_ text: String) -> Bool { attaching.contains(text) }
