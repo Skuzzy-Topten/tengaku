@@ -46,27 +46,30 @@ enum QuizBuilder {
     }
 
     /// Builds a mixed-direction multiple-choice quiz from vocabulary items.
-    nonisolated static func makeVocabularyQuiz(from items: [VocabularyItem], count: Int = 10) -> [QuizQuestion] {
+    nonisolated static func makeVocabularyQuiz(from items: [VocabularyItem], count: Int = 10, learnedIDs: Set<String> = []) -> [QuizQuestion] {
         let pool = deduped(items, by: \.english)
         guard pool.count >= 4 else { return [] }
 
-        return pool.shuffled().prefix(count).map { vocabQuestion($0, pool: pool, direction: .randomVocab) }
+        return newFirst(pool, count: count, learnedIDs: learnedIDs) { "vocab-\($0.id)" }
+            .map { vocabQuestion($0, pool: pool, direction: .randomVocab) }
     }
 
     /// Builds a mixed-direction multiple-choice quiz from kanji items.
-    nonisolated static func makeKanjiQuiz(from items: [KanjiItem], count: Int = 10) -> [QuizQuestion] {
+    nonisolated static func makeKanjiQuiz(from items: [KanjiItem], count: Int = 10, learnedIDs: Set<String> = []) -> [QuizQuestion] {
         let pool = deduped(items) { kanjiMeaning($0) }
         guard pool.count >= 4 else { return [] }
 
-        return pool.shuffled().prefix(count).map { kanjiQuestion($0, pool: pool, direction: .randomKanji) }
+        return newFirst(pool, count: count, learnedIDs: learnedIDs) { "kanji-\($0.id)" }
+            .map { kanjiQuestion($0, pool: pool, direction: .randomKanji) }
     }
 
     /// Builds a mixed-direction multiple-choice quiz from grammar points.
-    nonisolated static func makeGrammarQuiz(from items: [GrammarItem], count: Int = 10) -> [QuizQuestion] {
+    nonisolated static func makeGrammarQuiz(from items: [GrammarItem], count: Int = 10, learnedIDs: Set<String> = []) -> [QuizQuestion] {
         let pool = deduped(items, by: \.meaning)
         guard pool.count >= 4 else { return [] }
 
-        return pool.shuffled().prefix(count).map { grammarQuestion($0, pool: pool, direction: .randomGrammar) }
+        return newFirst(pool, count: count, learnedIDs: learnedIDs) { "grammar-\($0.id)" }
+            .map { grammarQuestion($0, pool: pool, direction: .randomGrammar) }
     }
 
     /// Builds a kana drill: read the kana and pick its romaji, pick the kana for
@@ -204,6 +207,31 @@ enum QuizBuilder {
         }
 
         return reviews + fresh.shuffled()
+    }
+
+    /// How many new items today's session could still teach at a level, using the
+    /// same rules as `makeDailySession` (deduped pools, at least 4 items per pool).
+    /// Zero means the level is finished as far as the session is concerned.
+    nonisolated static func remainingNew(
+        learnedIDs: Set<String>,
+        vocabulary: [VocabularyItem],
+        kanji: [KanjiItem],
+        grammar: [GrammarItem]
+    ) -> Int {
+        var count = 0
+        let vocabPool = deduped(vocabulary, by: \.english)
+        if vocabPool.count >= 4 {
+            count += vocabPool.filter { !learnedIDs.contains("vocab-\($0.id)") }.count
+        }
+        let kanjiPool = deduped(kanji) { kanjiMeaning($0) }
+        if kanjiPool.count >= 4 {
+            count += kanjiPool.filter { !learnedIDs.contains("kanji-\($0.id)") }.count
+        }
+        let grammarPool = deduped(grammar, by: \.meaning)
+        if grammarPool.count >= 4 {
+            count += grammarPool.filter { !learnedIDs.contains("grammar-\($0.id)") }.count
+        }
+        return count
     }
 
     // MARK: - Question builders
@@ -457,5 +485,17 @@ enum QuizBuilder {
     nonisolated private static func deduped<T>(_ items: [T], by key: (T) -> String) -> [T] {
         var seen = Set<String>()
         return items.filter { seen.insert(key($0)).inserted }
+    }
+
+    /// Picks `count` items for a Study quiz: items not learned yet come first, in list
+    /// order (so Study works through the list like Today's session), then learned ones at
+    /// random to fill any space. When everything is learned it's a random review.
+    /// Question order is shuffled either way.
+    nonisolated private static func newFirst<T>(
+        _ pool: [T], count: Int, learnedIDs: Set<String>, id: (T) -> String
+    ) -> [T] {
+        let unlearned = pool.filter { !learnedIDs.contains(id($0)) }
+        let learned = pool.filter { learnedIDs.contains(id($0)) }.shuffled()
+        return Array((unlearned.prefix(count) + learned).prefix(count)).shuffled()
     }
 }

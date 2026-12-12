@@ -1,6 +1,7 @@
 import SwiftUI
 
 struct VocabularyView: View {
+    @EnvironmentObject private var learned: LearnedStore
     @Namespace private var cardZoom
 
     @AppStorage("selectedLevel") private var selectedLevel: Level = .n5
@@ -77,6 +78,14 @@ struct VocabularyView: View {
                         .pickerStyle(.menu)
                         .selectSound(on: selectedDifficulty)
                     }
+
+                    Divider()
+
+                    LevelProgressRow(
+                        level: selectedLevel.rawValue,
+                        learned: allItems.filter { learned.isLearned("vocab-\($0.id)") }.count,
+                        total: allItems.count
+                    )
                 }
                 .padding(.horizontal, 14)
                 .padding(.vertical, 10)
@@ -98,7 +107,7 @@ struct VocabularyView: View {
                 } else {
                     if filteredItems.count >= 4 {
                         NavigationLink {
-                            QuizView { QuizBuilder.makeVocabularyQuiz(from: filteredItems) }
+                            QuizView { QuizBuilder.makeVocabularyQuiz(from: filteredItems, learnedIDs: Set(learned.learnedDates.keys)) }
                         } label: {
                             HStack(spacing: 8) {
                                 Image("icon-play")
@@ -197,4 +206,5 @@ struct VocabularyView: View {
 
 #Preview {
     VocabularyView()
+        .environmentObject(LearnedStore())
 }

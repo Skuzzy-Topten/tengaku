@@ -21,7 +21,7 @@ enum BackupManager {
 
     /// Store blobs persisted by the ObservableObject stores.
     private static let dataKeys = [
-        "learnedItems", "reviewItems",
+        "learnedItems", "reviewItems", Achievements.earnedKey,
         "bookmarkedWords", "bookmarkedGrammar", "bookmarkedKanji"
     ]
     /// @AppStorage settings, grouped by value type.
@@ -34,7 +34,7 @@ enum BackupManager {
     ]
     private static let intKeys = [
         "goalVocabulary", "goalGrammar", "goalKanji", "reminderHour", "reminderMinute",
-        ReviewStore.retentionKey
+        ReviewStore.retentionKey, "celebratedXPLevel"
     ]
     private static let boolKeys = [
         "reminderEnabled", "hasOnboarded", "showFurigana", SoundEffects.enabledKey,

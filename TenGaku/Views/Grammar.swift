@@ -1,6 +1,7 @@
 import SwiftUI
 
 struct GrammarView: View {
+    @EnvironmentObject private var learned: LearnedStore
     @Namespace private var cardZoom
 
     @AppStorage("selectedGrammarLevel") private var selectedLevel: Level = .n5
@@ -76,6 +77,14 @@ struct GrammarView: View {
                         .pickerStyle(.menu)
                         .selectSound(on: selectedCategory)
                     }
+
+                    Divider()
+
+                    LevelProgressRow(
+                        level: selectedLevel.rawValue,
+                        learned: allItems.filter { learned.isLearned("grammar-\($0.id)") }.count,
+                        total: allItems.count
+                    )
                 }
                 .padding(.horizontal, 14)
                 .padding(.vertical, 10)
@@ -97,7 +106,7 @@ struct GrammarView: View {
                 } else {
                     if filteredItems.count >= 4 {
                         NavigationLink {
-                            QuizView { QuizBuilder.makeGrammarQuiz(from: filteredItems) }
+                            QuizView { QuizBuilder.makeGrammarQuiz(from: filteredItems, learnedIDs: Set(learned.learnedDates.keys)) }
                         } label: {
                             HStack(spacing: 8) {
                                 Image("icon-play")
@@ -191,4 +200,5 @@ struct GrammarView: View {
 #Preview {
     GrammarView()
         .environmentObject(GrammarBookmarkStore())
+        .environmentObject(LearnedStore())
 }

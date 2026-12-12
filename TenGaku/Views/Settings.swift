@@ -354,6 +354,9 @@ struct SettingsView: View {
         withAnimation(.snappy(duration: 0.25)) {
             learned.resetAll()
             reviews.resetAll()
+            // Badges and the celebrated level start over too.
+            UserDefaults.standard.removeObject(forKey: Achievements.earnedKey)
+            UserDefaults.standard.set(0, forKey: "celebratedXPLevel")
             bookmarks.removeAll()
             grammarBookmarks.removeAll()
             kanjiBookmarks.removeAll()
@@ -460,6 +463,13 @@ struct SettingsView: View {
             Text("kanjivg.tagaini.net")
                 .font(.caption)
                 .foregroundColor(.secondary)
+
+            Text("The dictionary uses the [JMdict](https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project) and [KANJIDIC2](https://www.edrdg.org/wiki/index.php/KANJIDIC_Project) files. These files are the property of the [Electronic Dictionary Research and Development Group](https://www.edrdg.org/), and are used in conformance with the Group's [licence](https://www.edrdg.org/edrdg/licence.html) (CC BY-SA 4.0).")
+                .font(.caption)
+                .foregroundColor(.secondary)
+                .tint(.primary)
+                .fixedSize(horizontal: false, vertical: true)
+                .padding(.top, 4)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(.horizontal, 14)

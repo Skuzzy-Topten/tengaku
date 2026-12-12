@@ -1,6 +1,7 @@
 import SwiftUI
 
 struct KanjiView: View {
+    @EnvironmentObject private var learned: LearnedStore
     @Namespace private var cardZoom
 
     @AppStorage("selectedKanjiLevel") private var selectedLevel: Level = .n5
@@ -48,6 +49,14 @@ struct KanjiView: View {
                         .pickerStyle(.menu)
                         .selectSound(on: selectedLevel)
                     }
+
+                    Divider()
+
+                    LevelProgressRow(
+                        level: selectedLevel.rawValue,
+                        learned: allItems.filter { learned.isLearned("kanji-\($0.id)") }.count,
+                        total: allItems.count
+                    )
                 }
                 .padding(.horizontal, 14)
                 .padding(.vertical, 10)
@@ -66,7 +75,7 @@ struct KanjiView: View {
                 } else {
                     if displayedItems.count >= 4 {
                         NavigationLink {
-                            QuizView { QuizBuilder.makeKanjiQuiz(from: displayedItems) }
+                            QuizView { QuizBuilder.makeKanjiQuiz(from: displayedItems, learnedIDs: Set(learned.learnedDates.keys)) }
                         } label: {
                             HStack(spacing: 8) {
                                 Image("icon-play")

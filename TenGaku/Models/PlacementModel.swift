@@ -42,6 +42,31 @@ enum Placement {
         UserDefaults.standard.set(Date(), forKey: dateKey)
     }
 
+    /// When today's session has nothing new left at the current level, moves up a level.
+    /// Only screens still on the finished level move, so a tab the learner set on
+    /// purpose to another level stays where it is. Returns (from, to) when it moved.
+    @discardableResult
+    static func advanceIfFinished(learned: [String: Date]) -> (from: String, to: String)? {
+        let defaults = UserDefaults.standard
+        let current = defaults.string(forKey: "selectedLevel") ?? "N5"
+        guard let index = levels.firstIndex(of: current), index + 1 < levels.count else { return nil }
+
+        let learnedIDs = Set(learned.keys)
+        let remaining = QuizBuilder.remainingNew(
+            learnedIDs: learnedIDs,
+            vocabulary: VocabularyLoader.load(level: current),
+            kanji: KanjiLoader.load(level: current),
+            grammar: GrammarLoader.load(level: current)
+        )
+        guard remaining == 0 else { return nil }
+
+        let next = levels[index + 1]
+        for key in levelKeys where (defaults.string(forKey: key) ?? "N5") == current {
+            defaults.set(next, forKey: key)
+        }
+        return (current, next)
+    }
+
     /// 2 word questions, 1 grammar and 1 kanji, multiple choice only.
     /// No listening, writing or typing, so it stays quick and works without sound.
     static func questions(for level: String) -> [QuizQuestion] {
