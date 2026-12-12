@@ -13,6 +13,7 @@ Built with SwiftUI for iOS 26, using Liquid Glass.
 - **Kanji stroke order** animation and **writing practice** (trace stroke by stroke)
 - **Hiragana & Katakana** charts, sounds, stroke order and drills
 - **Conversations**: everyday dialogues read aloud with two voices; they unlock as you learn each level, or all at once with a quick test
+- **Offline dictionary**: any word or kanji (JMdict + KANJIDIC2), in English, romaji, kana or kanji, plus a **camera scan** for menus and signs
 
 ### Practice (new)
 - **Spaced review with FSRS**, the algorithm used by Anki
@@ -37,6 +38,7 @@ Built with SwiftUI for iOS 26, using Liquid Glass.
 - **Placement test** at onboarding (and in Settings): a short adaptive test that suggests your starting level and opens every tab there
 - **Today's session**: due reviews mixed with new items
 - **Daily, weekly or monthly goals**, streaks and a learning calendar
+- **XP, levels and 31 badges** ("100 kanji learned", "7-day streak", "N5 complete"…), celebrated as you earn them
 - **Progress page** with mastery per level and a 7-day review forecast
 
 ### Feel
@@ -66,6 +68,21 @@ All learning content is JSON in `TenGaku/Data/`, one file per level:
 | Sentences | `Sentences/n5_sentences.json` … `n1_sentences.json` |
 
 Adding more content means editing these files. No code changes are needed.
+
+### Dictionary
+
+The offline dictionary is `Data/Dictionary/dictionary.sqlite`, built from the EDRDG's
+[JMdict](https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project) and
+[KANJIDIC2](https://www.edrdg.org/wiki/index.php/KANJIDIC_Project) files (CC BY-SA 4.0).
+To build or refresh it, follow the steps at the top of `Tools/BuildDictionary.swift`.
+Rebuild before each release so the data stays current, as the licence asks.
+
+## Credits
+
+- Stroke-order data: [KanjiVG](https://kanjivg.tagaini.net), CC BY-SA 3.0
+- Dictionary data: JMdict and KANJIDIC2, property of the
+  [Electronic Dictionary Research and Development Group](https://www.edrdg.org/),
+  used in conformance with the Group's [licence](https://www.edrdg.org/edrdg/licence.html)
 
 ---
 

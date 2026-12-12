@@ -35,6 +35,7 @@ struct HomeView: View {
                 VStack(alignment: .leading, spacing: 16) {
                     header
                     streakCard
+                    LevelCard()
                     studyButton
                     if reviews.dueCount > 0 {
                         reviewButton
@@ -222,6 +223,14 @@ struct HomeView: View {
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
                     NavigationLink {
+                        DictionaryView()
+                    } label: {
+                        Image(systemName: "character.book.closed")
+                    }
+                    .accessibilityLabel("Dictionary")
+                }
+                ToolbarItem(placement: .topBarTrailing) {
+                    NavigationLink {
                         SearchView()
                     } label: {
                         Image(systemName: "magnifyingglass")
@@ -310,7 +319,8 @@ struct HomeView: View {
     /// Due reviews plus new items at the selected level, sized to the remaining
     /// goals. Once goals are met and nothing is due, falls back to extra practice.
     private func makeSession() -> [QuizQuestion] {
-        let level = vocabLevel.rawValue
+        // Finished this level (e.g. before this update)? Start the next one.
+        let level = Placement.advanceIfFinished(learned: learned.learnedDates)?.to ?? vocabLevel.rawValue
         let vocabulary = VocabularyLoader.load(level: level)
         let kanji = KanjiLoader.load(level: level)
         let grammar = GrammarLoader.load(level: level)

@@ -16,6 +16,8 @@ struct StatsView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 20) {
                 overviewGrid
+                LevelCard()
+                    .riseIn(delay: 0.2)
                 masterySection
                 reviewSection
                     .riseIn(delay: 0.45)

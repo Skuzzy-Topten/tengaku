@@ -206,6 +206,31 @@ enum QuizBuilder {
         return reviews + fresh.shuffled()
     }
 
+    /// How many new items today's session could still teach at a level, using the
+    /// same rules as `makeDailySession` (deduped pools, at least 4 items per pool).
+    /// Zero means the level is finished as far as the session is concerned.
+    nonisolated static func remainingNew(
+        learnedIDs: Set<String>,
+        vocabulary: [VocabularyItem],
+        kanji: [KanjiItem],
+        grammar: [GrammarItem]
+    ) -> Int {
+        var count = 0
+        let vocabPool = deduped(vocabulary, by: \.english)
+        if vocabPool.count >= 4 {
+            count += vocabPool.filter { !learnedIDs.contains("vocab-\($0.id)") }.count
+        }
+        let kanjiPool = deduped(kanji) { kanjiMeaning($0) }
+        if kanjiPool.count >= 4 {
+            count += kanjiPool.filter { !learnedIDs.contains("kanji-\($0.id)") }.count
+        }
+        let grammarPool = deduped(grammar, by: \.meaning)
+        if grammarPool.count >= 4 {
+            count += grammarPool.filter { !learnedIDs.contains("grammar-\($0.id)") }.count
+        }
+        return count
+    }
+
     // MARK: - Question builders
 
     /// Builds one vocabulary question in the given direction.

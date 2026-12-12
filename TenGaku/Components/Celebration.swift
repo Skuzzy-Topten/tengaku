@@ -71,16 +71,20 @@ struct LearnedCheckIcon: View {
 /// when a goal is reached or the day's streak is extended.
 struct CelebrationOverlay: ViewModifier {
     @EnvironmentObject private var learned: LearnedStore
+    @EnvironmentObject private var reviews: ReviewStore
     @AppStorage("goalPeriod") private var goalPeriod: VocabularyCalendarView.GoalPeriod = .daily
     @AppStorage("goalVocabulary") private var goalVocabulary: Int = 10
     @AppStorage("goalGrammar") private var goalGrammar: Int = 3
     @AppStorage("goalKanji") private var goalKanji: Int = 5
     @AppStorage(ConversationUnlocks.testedLevelsKey) private var testedLevelsRaw = ""
+    /// Highest XP level already celebrated (0 = not set yet).
+    @AppStorage("celebratedXPLevel") private var celebratedLevel = 0
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     @State private var current: Celebration?
     @State private var confettiBurst = 0
-    @State private var dismissTask: Task<Void, Never>?
+    @State private var queue: [Queued] = []
+    @State private var runner: Task<Void, Never>?
 
     private let calendar = Calendar.current
 
@@ -90,6 +94,12 @@ struct CelebrationOverlay: ViewModifier {
         let tint: Color
         let title: String
         let subtitle: String
+    }
+
+    private struct Queued {
+        let celebration: Celebration
+        let sound: SoundEffect
+        let confetti: Bool
     }
 
     func body(content: Content) -> some View {
@@ -113,9 +123,28 @@ struct CelebrationOverlay: ViewModifier {
             .sensoryFeedback(.success, trigger: confettiBurst)
             .onChange(of: learned.learnedDates) { old, new in
                 // Only react to a single item being marked, not restores or resets.
-                guard new.count == old.count + 1,
-                      let added = new.first(where: { old[$0.key] == nil }) else { return }
-                celebrate(added: added.key, old: old, new: new)
+                if new.count == old.count + 1,
+                   let added = new.first(where: { old[$0.key] == nil }) {
+                    celebrate(added: added.key, old: old, new: new)
+                    // That was the last new item at this level: move up.
+                    if let move = Placement.advanceIfFinished(learned: new) {
+                        show(Celebration(
+                            icon: "arrow.up.circle.fill",
+                            tint: .green,
+                            title: "\(move.from) complete! On to \(move.to)",
+                            subtitle: "Today's session now teaches \(move.to)"
+                        ), sound: .celebrate, confetti: true)
+                    }
+                }
+                checkAchievements(announce: new.count == old.count + 1)
+            }
+            .onChange(of: reviews.items.values.reduce(0) { $0 + $1.reps }) { old, new in
+                // Reviews give XP and count toward review badges.
+                checkAchievements(announce: new == old + 1)
+            }
+            .task {
+                // First launch after updating: record what's already earned, quietly.
+                checkAchievements(announce: false)
             }
             .onChange(of: testedLevelsRaw) { old, new in
                 // A level's unlock test was just passed.
@@ -126,9 +155,37 @@ struct CelebrationOverlay: ViewModifier {
                     tint: .orange,
                     title: "All \(level) conversations unlocked",
                     subtitle: "Test passed. Time to talk!"
-                ), sound: .unlock)
-                if !reduceMotion { confettiBurst += 1 }
+                ), sound: .unlock, confetti: true)
             }
+    }
+
+    /// Level-ups and new badges, queued after any goal or streak message.
+    /// `announce` is false for launches, restores and resets: those update quietly.
+    private func checkAchievements(announce: Bool) {
+        let stats = Achievements.stats(learned: learned, reviews: reviews)
+        let level = Achievements.level(for: stats.xp)
+        let newBadges = Achievements.recordNewBadges(stats)
+
+        if announce && celebratedLevel > 0 && level > celebratedLevel {
+            show(Celebration(
+                icon: "star.circle.fill",
+                tint: .yellow,
+                title: "Level \(level)!",
+                subtitle: Achievements.title(for: level)
+            ), sound: .celebrate, confetti: true)
+        }
+        // Never go down (un-marking items), so a level is only celebrated once.
+        if level > celebratedLevel { celebratedLevel = level }
+
+        guard announce else { return }
+        for badge in newBadges.prefix(3) {
+            show(Celebration(
+                icon: badge.symbol,
+                tint: badge.tint,
+                title: "Badge earned: \(badge.title)",
+                subtitle: badge.detail
+            ), sound: .unlock, confetti: true)
+        }
     }
 
     private func celebrate(added id: String, old: [String: Date], new: [String: Date]) {
@@ -144,8 +201,7 @@ struct CelebrationOverlay: ViewModifier {
                     tint: .orange,
                     title: opened == 1 ? "New conversation unlocked" : "\(opened) conversations unlocked",
                     subtitle: "Find it in the \(level) Conversation tab"
-                ), sound: .unlock)
-                if !reduceMotion { confettiBurst += 1 }
+                ), sound: .unlock, confetti: true)
                 return
             }
         }
@@ -173,8 +229,7 @@ struct CelebrationOverlay: ViewModifier {
                 tint: allMet ? .orange : .primary,
                 title: allMet ? "All \(period) goals reached" : "\(goal.name) goal reached",
                 subtitle: allMet ? "Amazing work. お疲れ様!" : "\(goal.target) of \(goal.target) this \(periodUnit)"
-            ), sound: .celebrate)
-            if !reduceMotion { confettiBurst += 1 }
+            ), sound: .celebrate, confetti: true)
             return
         }
 
@@ -195,23 +250,37 @@ struct CelebrationOverlay: ViewModifier {
         dates.filter { $0.key.hasPrefix(prefix) && interval.contains($0.value) }.count
     }
 
-    private func show(_ celebration: Celebration, sound: SoundEffect) {
-        // Let the check-mark pop (and its sound) land first.
-        dismissTask?.cancel()
-        dismissTask = Task { @MainActor in
+    /// Adds a banner to the queue; banners show one after another.
+    private func show(_ celebration: Celebration, sound: SoundEffect, confetti: Bool = false) {
+        queue.append(Queued(celebration: celebration, sound: sound, confetti: confetti))
+        startRunner()
+    }
+
+    private func startRunner() {
+        guard runner == nil else { return }
+        runner = Task { @MainActor in
+            // Let the check-mark pop (and its sound) land first.
             try? await Task.sleep(for: .seconds(0.25))
-            guard !Task.isCancelled else { return }
-            current = celebration
-            SoundEffects.play(sound)
-            try? await Task.sleep(for: .seconds(2.8))
-            guard !Task.isCancelled else { return }
-            current = nil
+            while !queue.isEmpty, !Task.isCancelled {
+                let next = queue.removeFirst()
+                current = next.celebration
+                SoundEffects.play(next.sound)
+                if next.confetti && !reduceMotion { confettiBurst += 1 }
+                try? await Task.sleep(for: .seconds(2.8))
+                guard !Task.isCancelled else { break }
+                current = nil
+                try? await Task.sleep(for: .seconds(0.35))
+            }
+            runner = nil
         }
     }
 
+    /// Tapping a banner skips to the next one.
     private func dismiss() {
-        dismissTask?.cancel()
+        runner?.cancel()
+        runner = nil
         current = nil
+        if !queue.isEmpty { startRunner() }
     }
 
     private func banner(_ celebration: Celebration) -> some View {

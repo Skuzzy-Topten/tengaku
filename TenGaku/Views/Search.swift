@@ -68,6 +68,26 @@ struct SearchView: View {
         }.prefix(limit))
     }
 
+    /// Not in the app's lists: offer the full offline dictionary.
+    private var dictionaryLink: some View {
+        NavigationLink {
+            DictionaryView(initialQuery: trimmed)
+        } label: {
+            HStack {
+                Image(systemName: "character.book.closed")
+                Text("Look up “\(trimmed)” in the dictionary")
+                    .font(.subheadline.weight(.medium))
+                Spacer()
+                Image(systemName: "chevron.right")
+                    .font(.footnote.weight(.semibold))
+            }
+            .foregroundColor(.primary)
+            .padding()
+            .background(Color.primary.opacity(0.06), in: RoundedRectangle(cornerRadius: 6))
+        }
+        .buttonStyle(.pressable)
+    }
+
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 20) {
@@ -82,7 +102,8 @@ struct SearchView: View {
                 if trimmed.isEmpty {
                     message("Search words, grammar, and kanji from N5 to N1 in English, romaji, kana, or kanji.")
                 } else if vocabularyResults.isEmpty && grammarResults.isEmpty && kanjiResults.isEmpty {
-                    message("No results for “\(trimmed)”.")
+                    message("No results for “\(trimmed)” in your N5–N1 lists.")
+                    dictionaryLink
                 } else {
                     if !kanjiResults.isEmpty {
                         section("Kanji", count: kanjiResults.count) {
