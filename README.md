@@ -50,7 +50,7 @@ Built with SwiftUI for iOS 26, using Liquid Glass.
 - Appearance, furigana, sound effects, review retention and daily reminders
 - **Backup**: export and import your progress, reviews, bookmarks and settings
 
-See **[FEATURES.md](FEATURES.md)** for the full feature list.
+See **[FEATURES.md](FEATURES.md)** for the full feature list and **[ANIMATIONS.md](ANIMATIONS.md)** for every animation, haptic and sound.
 
 ---
 

@@ -24,6 +24,19 @@ TenGaku is an iOS app for learning Japanese from **JLPT N5 to N1**: vocabulary, 
 - **Word of the day**, which opens its detail page
 - **Progress card**: mastery bar for your current level, plus learned, saved and best-streak counts; opens the full progress page
 
+## 2b. Widgets (Today)
+- **Home Screen**, soft orange tint like the Today card:
+  - **Small**: streak with flame, goal %, a goal bar, reviews due and "Keep your streak" / "Done today" / "Goal met 🎉"
+  - **Medium**: big streak on the left; Words / Grammar / Kanji goal bars (turn green when met), level, and reviews due or "Next review in 3 hours"
+- **Lock Screen**:
+  - **Circle**: goal ring with the streak in the middle
+  - **Rectangle**: "12-day streak", "8 due · Goal 60%" and the status line
+  - **Inline** (above the clock): 🔥 12 · 8 due
+- Stays correct without opening the app: it redraws every hour, at midnight (streak and daily goal reset) and when reviews come due
+- Follows the daily, weekly or monthly goal setting
+- Updates straight away when you learn or review something; works with tinted and clear Home Screen styles
+- Data is shared through the App Group `group.com.skuzzy.Tengaku` (`Shared/WidgetSnapshot.swift`, `Models/WidgetBridge.swift`, `TenGakuWidget/`)
+
 ## 3. Vocabulary
 - Words from **N5 to N1**, each level sorted into **Basic, Intermediate and Advanced**
 - **Level** and **Difficulty** filters, plus **search** in English, romaji, kana or kanji
