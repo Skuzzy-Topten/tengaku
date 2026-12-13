@@ -7,19 +7,22 @@ TenGaku is an iOS app for learning Japanese from **JLPT N5 to N1**: vocabulary, 
 ## 1. Navigation
 - **Bottom navbar** (floating glass bar) with five tabs: **Home · Vocabulary · Grammar · Kanji · Conversation**
 - Sliding highlight between tabs, icon bounce and a soft tick sound
-- **Search** and **Settings** buttons at the top of Home
+- **Dictionary**, **Search** and **Settings** buttons at the top of Home
 
 ## 2. Home
-- **Streak card**: current day streak with a flame that pulses on days you haven't studied yet, plus a "Study today" / "Done today" status
-- **Today's session**: one study session that mixes reviews that are due with new vocabulary, grammar and kanji
-  - New items continue in order each day, up to 10 words, 5 kanji and 3 grammar points, sized to what's left of your goal
-  - **Moves up a level automatically** when nothing new is left (N5 → N4…), with a "N5 complete! On to N4" message; tabs you set to another level on purpose stay where they are
-- **Review due** button showing how many reviews are waiting
-- **Goal card**: Vocabulary, Grammar and Kanji progress against your daily, weekly or monthly goals
-- **Quick stats**: learned, saved and due counts, counting up when Home opens
-- **Hiragana & Katakana** shortcut (charts, audio and drills)
+- **Header**: greeting, today's date and a **streak chip** (flame that pulses on days you haven't studied yet, "Study today" / "Done today")
+- **Today card** (soft orange tint), the main thing on the screen:
+  - Headline with what's waiting, e.g. "12 to review · 8 new"
+  - One goal bar for all three goals, with Words / Grammar / Kanji ticks underneath
+  - **Start today's session** button: mixes reviews that are due with new vocabulary, grammar and kanji
+    - New items continue in order each day, up to 10 words, 5 kanji and 3 grammar points, sized to what's left of your goal
+    - **Moves up a level automatically** when nothing new is left (N5 → N4…), with a "N5 complete! On to N4" message; tabs you set to another level on purpose stay where they are
+  - Level / XP row with the badge count, opening Achievements
+- **Practice grid**: six tinted tiles in two columns
+  - **Reviews** (always shown: "X due now" with a count badge, or when the next review comes)
+  - **Reading** (shows "N5 · 3 of 10 read"), **Sentences**, **Conjugation**, **Kana**, **Dictionary**
 - **Word of the day**, which opens its detail page
-- **Progress** shortcut to the full progress page
+- **Progress card**: mastery bar for your current level, plus learned, saved and best-streak counts; opens the full progress page
 
 ## 3. Vocabulary
 - Words from **N5 to N1**, each level sorted into **Basic, Intermediate and Advanced**
@@ -72,7 +75,7 @@ TenGaku is an iOS app for learning Japanese from **JLPT N5 to N1**: vocabulary, 
   - **Unlock with a quick test**: 10 questions from the level; 8 or more right opens every conversation in it
 
 ## 7b. Conjugation drills
-- **Conjugation** card on Home (活用)
+- **活 Conjugation** tile in the Practice grid on Home
 - **Verbs**: ます, ない, て, past (た), past negative, potential, passive, causative, volitional, ば-conditional, command
 - **Adjectives** (い and な): negative, past, past negative, て-form, adverb — including いい → よくない
 - Setup: level, verbs / adjectives / both, which forms to drill, and a live **cheat sheet** (書く, 食べる, する, 来る, 高い, いい, 静か)
@@ -83,7 +86,7 @@ TenGaku is an iOS app for learning Japanese from **JLPT N5 to N1**: vocabulary, 
 - Mistakes go into reviews (each word + form is tracked separately); drills don't count toward learned goals
 
 ## 7c. Reading practice
-- **読む Reading** card on Home
+- **読 Reading** tile in the Practice grid on Home, showing how many passages you've read at your level
 - Graded passages for every level, N5 → N1 (10 per level), loaded from `n5_reading.json` … `n1_reading.json` (format in `Data/Reading/READING_FORMAT.txt`)
 - **Level** and **Topic** filters; cards show length, question count and a ✓ when done
 - **Passage page**:
@@ -98,7 +101,7 @@ TenGaku is an iOS app for learning Japanese from **JLPT N5 to N1**: vocabulary, 
 - Finishing the questions marks the passage done (counts toward your streak)
 
 ## 7d. Sentence building
-- **文 Sentences** card on Home, with a Level picker
+- **文 Sentences** tile in the Practice grid on Home, with a Level picker inside
 - **Word order**: see the English, then **drag or tap** the pieces (私は, 毎朝, コーヒーを, 飲みます。) into order
   - Drag to reorder inside the answer, drag back out or tap to remove
   - Furigana on every piece, Clear / Check, audio after checking
@@ -131,7 +134,7 @@ TenGaku is an iOS app for learning Japanese from **JLPT N5 to N1**: vocabulary, 
 - Intervals grow beyond a month for well-known items, up to years
 - **Review retention** setting (80–95%) in Settings
 - Existing review progress converts automatically
-- The due count appears on Home and the Progress page
+- **Reviews** tile on Home, always shown: the due count, or when the next review comes; the Progress page has a 7-day forecast
 
 ## 10. Calendar, goals & streaks
 - **Calendar** (open it from Vocabulary, Grammar, Kanji or Conversation) marking the days you learned something
@@ -154,7 +157,7 @@ TenGaku is an iOS app for learning Japanese from **JLPT N5 to N1**: vocabulary, 
 - Nothing found? **Look up "…" in the dictionary** opens the full dictionary
 
 ## 12b. Dictionary (offline)
-- **Dictionary** button at the top of Home (next to Search)
+- **Dictionary** tile in the Practice grid on Home, plus a book button at the top (next to Search)
 - Every Japanese word in **JMdict** (~200,000 entries) and every kanji in **KANJIDIC2** (~13,000), fully offline
 - Search in **English, romaji, kana or kanji**; conjugated forms are found too (食べました → 食べる, 行った → 行く, 高くない → 高い, 勉強しています → 勉強する)
 - Results show reading, short meaning, a **Common** tag, and your **N-level** tag if the word is in your lists
@@ -176,7 +179,7 @@ TenGaku is an iOS app for learning Japanese from **JLPT N5 to N1**: vocabulary, 
 - Messages queue up and show one after another (tap one to skip to the next)
 
 ## 13b. XP, levels & badges
-- **Level card** on Home and the Progress page: level, XP, a bar to the next level and the badge count
+- **Level row** in the Today card on Home and a **level card** on the Progress page: level, XP, a bar to the next level and the badge count
 - **XP** for everything you learn: word +10, kanji +15, grammar +20, conversation +25, reading passage +40, sentence +10, kana +5, each review +2, each study day +20
 - **Levels** need 50 more XP each time (100, 250, 450, 700…), with a title every few levels: Beginner 初心者, Learner 学習者, Student 学生, Scholar 学者, Expert 達人, Master 名人
 - **111 badges** in nine groups:
