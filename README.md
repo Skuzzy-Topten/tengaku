@@ -38,7 +38,7 @@ Built with SwiftUI for iOS 26, using Liquid Glass.
 - **Placement test** at onboarding (and in Settings): a short adaptive test that suggests your starting level and opens every tab there
 - **Today's session**: due reviews mixed with new items
 - **Daily, weekly or monthly goals**, streaks and a learning calendar
-- **XP, levels and 31 badges** ("100 kanji learned", "7-day streak", "N5 complete"…), celebrated as you earn them
+- **XP, levels and 111 badges** ("100 kanji learned", "7-day streak", "N5 complete"…), celebrated as you earn them
 - **Progress page** with mastery per level and a 7-day review forecast
 
 ### Feel

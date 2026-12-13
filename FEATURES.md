@@ -179,13 +179,16 @@ TenGaku is an iOS app for learning Japanese from **JLPT N5 to N1**: vocabulary, 
 - **Level card** on Home and the Progress page: level, XP, a bar to the next level and the badge count
 - **XP** for everything you learn: word +10, kanji +15, grammar +20, conversation +25, reading passage +40, sentence +10, kana +5, each review +2, each study day +20
 - **Levels** need 50 more XP each time (100, 250, 450, 700…), with a title every few levels: Beginner 初心者, Learner 学習者, Student 学生, Scholar 学者, Expert 達人, Master 名人
-- **31 badges** in six groups:
-  - Words: first word, 100, 500, 1,000
-  - Grammar: 10, 50, 150
-  - Kanji: 10, 100, 300, plus 46 kana
-  - Streaks: 3, 7, 30, 100 days in a row
-  - Practice: 100 and 1,000 reviews, first and 10 reading passages, 20 sentences, 5 conversations
-  - JLPT levels: halfway and complete for N5 → N1
+- **111 badges** in nine groups:
+  - Words (10): 1, 10, 50, 100, 250, 500, 1,000, 1,500, 2,000, 2,500
+  - Grammar (8): 1, 10, 25, 50, 100, 150, 200, 250
+  - Kanji & kana (11): kanji 1, 10, 25, 50, 100, 200, 300, 400; kana 10, 46, 92
+  - Streaks (12): 3, 7, 14, 30, 50, 100, 200, 365 days in a row; 10, 30, 100, 365 study days in total
+  - Reviews (9): 10, 100, 500, 1,000, 5,000, 10,000 reviews; 10, 100, 500 cards remembered 3+ weeks apart
+  - Reading, sentences & conversations (14): passages 1, 5, 10, 25, 50; sentences 1, 20, 50, 100; conversations 1, 5, 10, 25, 50
+  - JLPT levels (30): for each of N5 → N1, a quarter, half and all of the level, plus every word, every grammar point and every kanji of it
+  - Milestones (9): 100, 500, 1,000, 3,000 items in total; XP level 5, 10, 15, 20, 30
+  - Habits (8): 25, 50, 100 items in one day; early bird (before 7 am, once and 10 days); night owl (after 11 pm, once and 10 days); 10 weekend days
 - **Achievements page**: locked badges show a progress bar; tap any badge for details, progress or the date it was earned
 - **"Level 5!"** and **"Badge earned"** banners with confetti, after any goal or streak message
 - Worked out from your existing progress, so updating the app gives credit for what you've already done (quietly, without a flood of banners)
