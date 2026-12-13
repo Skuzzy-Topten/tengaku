@@ -85,6 +85,8 @@ struct CelebrationOverlay: ViewModifier {
     @State private var confettiBurst = 0
     @State private var queue: [Queued] = []
     @State private var runner: Task<Void, Never>?
+    /// Level Completion Report waiting to pop up after the banners.
+    @State private var reportToShow: LevelReport?
 
     private let calendar = Calendar.current
 
@@ -135,8 +137,23 @@ struct CelebrationOverlay: ViewModifier {
                             subtitle: "Today's session now teaches \(move.to)"
                         ), sound: .celebrate, confetti: true)
                     }
+                    // Finished every word, grammar point and kanji in a level: save its
+                    // report and open it once the "complete" banner has had its moment.
+                    if let level = ConversationUnlocks.level(containing: added.key),
+                       let report = LevelReports.recordIfComplete(level, learned: new) {
+                        Task {
+                            try? await Task.sleep(for: .seconds(3))
+                            reportToShow = report
+                        }
+                    }
                 }
                 checkAchievements(announce: new.count == old.count + 1)
+            }
+            .sheet(item: $reportToShow) { report in
+                NavigationStack {
+                    LevelReportView(report: report, isPopup: true)
+                }
+                .presentationDragIndicator(.visible)
             }
             .onChange(of: reviews.items.values.reduce(0) { $0 + $1.reps }) { old, new in
                 // Reviews give XP and count toward review badges.
@@ -145,6 +162,7 @@ struct CelebrationOverlay: ViewModifier {
             .task {
                 // First launch after updating: record what's already earned, quietly.
                 checkAchievements(announce: false)
+                LevelReports.backfill(learned: learned.learnedDates)
             }
             .onChange(of: testedLevelsRaw) { old, new in
                 // A level's unlock test was just passed.

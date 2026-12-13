@@ -122,6 +122,14 @@ Rules we follow:
 ### Conjugation
 - Option pills pop when turned on; setup sections rise in; drills reuse the Quiz animations (choose and type modes).
 
+### Kanji Match
+- Selected card grows to 103% with a green outline (`.snappy 0.2`) and a select tick.
+- Right pair: both cards turn green, dim and pop slightly (`popOnChange`, strength 0.15), a check scales in, correct sound and success haptic.
+- Mix-up: both cards flash red and shake (`ShakeEffect`), wrong sound and error haptic; the red fades after 0.45 s.
+- A cleared board slides out to the left and the next slides in from the right, with a swish.
+- Results scale in; stars bounce once; confetti for a perfect game or a new best time.
+- Home tile and setup screen use `pressable` and `riseIn`.
+
 ### Progress page (Stats)
 - Numbers count up; bars fill.
 - 7-day review forecast bars **grow one by one** (spring 0.6 s, 0.05 s stagger after 0.5 s).
@@ -134,6 +142,10 @@ Rules we follow:
 ### Achievements
 - Level card and badge grid rise in; XP and level numbers roll.
 - Earned badges bounce when you open them.
+
+### Level Completion Report
+- Pops up as a sheet 3 s after the "complete" banner and its confetti, so they don't overlap.
+- Certificate, "What you learned" and practice rows rise in one after another; the counts count up.
 
 ### Dictionary and camera scan
 - Bookmark icon swaps with `.symbolEffect(.replace)`.

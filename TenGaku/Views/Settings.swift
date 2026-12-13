@@ -357,6 +357,8 @@ struct SettingsView: View {
             // Badges and the celebrated level start over too.
             UserDefaults.standard.removeObject(forKey: Achievements.earnedKey)
             UserDefaults.standard.set(0, forKey: "celebratedXPLevel")
+            KanjiMatch.levels.forEach { UserDefaults.standard.removeObject(forKey: KanjiMatch.bestKey($0)) }
+            LevelReports.reset()
             bookmarks.removeAll()
             grammarBookmarks.removeAll()
             kanjiBookmarks.removeAll()

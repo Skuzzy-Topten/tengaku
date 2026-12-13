@@ -18,7 +18,7 @@ TenGaku is an iOS app for learning Japanese from **JLPT N5 to N1**: vocabulary, 
     - New items continue in order each day, up to 10 words, 5 kanji and 3 grammar points, sized to what's left of your goal
     - **Moves up a level automatically** when nothing new is left (N5 → N4…), with a "N5 complete! On to N4" message; tabs you set to another level on purpose stay where they are
   - Level / XP row with the badge count, opening Achievements
-- **Practice grid**: six tinted tiles in two columns
+- **Practice grid**: six tinted tiles in two columns, plus a full-width **Kanji Match** game tile underneath
   - **Reviews** (always shown: "X due now" with a count badge, or when the next review comes)
   - **Reading** (shows "N5 · 3 of 10 read"), **Sentences**, **Conjugation**, **Kana**, **Dictionary**
 - **Word of the day**, which opens its detail page
@@ -128,6 +128,16 @@ TenGaku is an iOS app for learning Japanese from **JLPT N5 to N1**: vocabulary, 
 - Pieces keep their grammar attached (来てから, 大切な, 着いたばかり), so tiles read naturally at N4–N1
 - **20 sentences for every level, N5 → N1** (100 total), in `Data/Sentences/n5_sentences.json` … `n1_sentences.json`
 
+## 7e. Kanji Match (game)
+- **Kanji Match** tile (full width, green) under the Practice grid on Home; shows your best time
+- Tap a kanji on the left, then its meaning on the right (or the other way round); tap again to undo
+- **3 boards of 5 pairs** (15 kanji); meanings on a board never look alike, so every pair is clear
+- Level picker (N5 → N1) and **Only kanji I've learned** (needs 5 learned at that level)
+- Timer and mistake counter; right pairs turn green with a check, mix-ups shake red
+- Results: 1–3 stars (3 for no mistakes, 2 for up to 3), time, mistakes, **best time per level** and confetti for a perfect game or a new best
+- Kanji you mix up go into your **reviews** and are listed with a link to their page; matching doesn't mark kanji learned
+- Best times are included in Backup and cleared by Reset progress
+
 ## 8. Quizzes & study
 - **Question types**: Japanese → English, English → Japanese, **listening** (hear and choose the meaning), **fill in the blank** (grammar) and **writing** (kanji)
 - Quizzes for vocabulary, grammar, kanji, kana, reviews, today's session and conversation unlock tests
@@ -163,6 +173,15 @@ TenGaku is an iOS app for learning Japanese from **JLPT N5 to N1**: vocabulary, 
 - **Mastery by level**: N5 → N1 cards with Vocabulary, Grammar and Kanji bars, plus an overall percentage
 - **Review queue**: items in each review stage and a **Next 7 days** forecast chart
 - Everything animates in when the page opens
+
+## 11b. Level Completion Reports
+- When every word, grammar point and kanji in a level is learned, its **report pops up** a few seconds after the "N5 complete! On to N4" banner
+- **Certificate card**: the level in a stamp-style circle with 完了, "Level complete", words / grammar / kanji counts and the date finished; each level has its own colour (N5 orange, N4 pink, N3 purple, N2 indigo, N1 teal)
+- **What you learned**: words, grammar and kanji totals, plus reading passages, sentences built and conversations at that level ("7 of 10")
+- **Share certificate**: shares a light-mode image of the card (Messages, Instagram, Photos…)
+- Saved and frozen at completion, so it reads like a certificate; listed under **Level reports** on the Progress page
+- Levels finished before this update get their reports quietly at launch (dated the day the last item was learned)
+- Included in Backup; cleared by Reset progress
 
 ## 12. Search
 - Search **all levels at once**

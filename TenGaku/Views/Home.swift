@@ -51,6 +51,8 @@ struct HomeView: View {
                         .riseIn(delay: 0.1)
                     practiceGrid
                         .riseIn(delay: 0.12)
+                    kanjiMatchTile
+                        .riseIn(delay: 0.14)
 
                     if let wordOfDay {
                         VStack(alignment: .leading, spacing: 10) {
@@ -321,6 +323,53 @@ struct HomeView: View {
             }
             .buttonStyle(.pressable).tapSound(.press)
         }
+    }
+
+    /// Full-width game tile under the grid (keeps the grid an even 2 × 3).
+    private var kanjiMatchTile: some View {
+        NavigationLink { KanjiMatchView() } label: {
+            HStack(spacing: 14) {
+                HStack(spacing: 4) {
+                    Text("日")
+                    Image(systemName: "arrow.left.arrow.right")
+                        .font(.caption2.weight(.bold))
+                    Text("sun")
+                        .font(.caption.weight(.semibold))
+                }
+                .font(.title3.weight(.bold))
+                .foregroundStyle(Color.green)
+                .frame(width: 92, height: 46)
+                .background(Color.green.opacity(0.15), in: RoundedRectangle(cornerRadius: 12))
+
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Kanji Match")
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundColor(.primary)
+                    Text(kanjiMatchSubtitle)
+                        .font(.caption)
+                        .foregroundColor(.secondary)
+                        .lineLimit(1)
+                }
+                Spacer(minLength: 0)
+                Image(systemName: "gamecontroller.fill")
+                    .foregroundStyle(Color.green.opacity(0.8))
+            }
+            .padding(14)
+            .background(Color.green.opacity(0.07), in: RoundedRectangle(cornerRadius: 16))
+            .overlay(RoundedRectangle(cornerRadius: 16).stroke(Color.green.opacity(0.22), lineWidth: 1))
+            .contentShape(RoundedRectangle(cornerRadius: 16))
+        }
+        .buttonStyle(.pressable)
+        .tapSound(.press)
+        .accessibilityLabel("Kanji Match game. \(kanjiMatchSubtitle)")
+    }
+
+    private var kanjiMatchSubtitle: String {
+        let level = UserDefaults.standard.string(forKey: "kanjiMatchLevel") ?? "N5"
+        let best = UserDefaults.standard.double(forKey: KanjiMatch.bestKey(level))
+        return best > 0
+            ? "\(level) · best \(KanjiMatch.timeText(best))"
+            : "Match kanji to meanings, beat the clock"
     }
 
     /// Always visible, so learners know where reviews live even when nothing is due.

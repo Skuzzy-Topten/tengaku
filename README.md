@@ -33,6 +33,9 @@ Built with SwiftUI for iOS 26, using Liquid Glass.
   - **20 sentences per level**, N5 → N1
   - **Word order**: drag or tap pieces into a sentence; other natural word orders are accepted
   - **Particles**: fill in は / が / を / に / で / へ / と / も, with an explanation of why that particle is used
+- **Kanji Match (game)**
+  - Tap a kanji, then its meaning: 3 boards of 5 pairs against the clock
+  - Stars, best time per level, and mix-ups go into your reviews
 
 ### Track
 - **Placement test** at onboarding (and in Settings): a short adaptive test that suggests your starting level and opens every tab there
@@ -40,6 +43,7 @@ Built with SwiftUI for iOS 26, using Liquid Glass.
 - **Daily, weekly or monthly goals**, streaks and a learning calendar
 - **XP, levels and 111 badges** ("100 kanji learned", "7-day streak", "N5 complete"…), celebrated as you earn them
 - **Progress page** with mastery per level and a 7-day review forecast
+- **Level Completion Reports**: a shareable certificate and summary of everything you learned when you finish a level
 
 ### Feel
 - Celebrations and confetti for goals, streaks, perfect quizzes and unlocks

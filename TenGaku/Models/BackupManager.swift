@@ -21,7 +21,7 @@ enum BackupManager {
 
     /// Store blobs persisted by the ObservableObject stores.
     private static let dataKeys = [
-        "learnedItems", "reviewItems", Achievements.earnedKey,
+        "learnedItems", "reviewItems", Achievements.earnedKey, LevelReports.key,
         "bookmarkedWords", "bookmarkedGrammar", "bookmarkedKanji"
     ]
     /// @AppStorage settings, grouped by value type.
@@ -30,15 +30,15 @@ enum BackupManager {
         "selectedKanjiLevel", "selectedGrammarLevel", "selectedKanaScript", "goalPeriod",
         "selectedConversationLevel", ConversationUnlocks.testedLevelsKey, "reviewMode",
         "conjugationLevel", "conjugationWords", "conjugationVerbForms", "conjugationAdjectiveForms",
-        "selectedReadingLevel", "sentenceLevel", "particleDrillSet", Placement.resultKey
+        "selectedReadingLevel", "sentenceLevel", "particleDrillSet", Placement.resultKey, "kanjiMatchLevel"
     ]
     private static let intKeys = [
         "goalVocabulary", "goalGrammar", "goalKanji", "reminderHour", "reminderMinute",
         ReviewStore.retentionKey, "celebratedXPLevel"
-    ]
+    ] + KanjiMatch.levels.map(KanjiMatch.bestKey)
     private static let boolKeys = [
         "reminderEnabled", "hasOnboarded", "showFurigana", SoundEffects.enabledKey,
-        "conversationShowReading", "conversationShowTranslation", "conjugationTyped", "readingShowTranslation",
+        "conversationShowReading", "conversationShowTranslation", "conjugationTyped", "readingShowTranslation", "kanjiMatchLearnedOnly",
     ]
 
     static func makeSnapshot() -> BackupSnapshot {

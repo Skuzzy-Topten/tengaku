@@ -19,6 +19,8 @@ struct StatsView: View {
                 LevelCard()
                     .riseIn(delay: 0.2)
                 masterySection
+                LevelReportsSection()
+                    .riseIn(delay: 0.4)
                 reviewSection
                     .riseIn(delay: 0.45)
             }
