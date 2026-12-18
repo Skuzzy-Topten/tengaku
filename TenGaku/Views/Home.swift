@@ -199,6 +199,8 @@ struct HomeView: View {
                 }
             }
 
+            sessionBadges
+
             NavigationLink {
                 QuizView { makeSession() }
             } label: {
@@ -208,7 +210,7 @@ struct HomeView: View {
                         .resizable()
                         .aspectRatio(contentMode: .fit)
                         .frame(width: 14, height: 14)
-                    Text(newTotal == 0 && reviews.dueCount == 0 ? "Extra practice" : "Start today's session")
+                    Text(newTotal == 0 ? "Extra practice" : "Start today's session")
                 }
                 .font(.subheadline.weight(.semibold))
                 .foregroundStyle(Color(.systemBackground))
@@ -236,13 +238,31 @@ struct HomeView: View {
     }
 
     private var sessionHeadline: String {
-        let due = min(reviews.dueCount, 15)
-        switch (due > 0, newTotal > 0) {
-        case (true, true): return "\(due) to review · \(newTotal) new"
-        case (true, false): return "\(due) to review"
-        case (false, true): return "\(newTotal) new to learn"
-        case (false, false): return "Goal met 🎉"
+        let due = sessionReviews
+        if newTotal == 0 { return "Goal met 🎉" }
+        return due > 0 ? "\(due) to review · \(newTotal) new" : "\(newTotal) new to learn"
+    }
+
+    /// Small badges above the Start button: new items per type, then reviews.
+    private var sessionBadges: some View {
+        HStack(spacing: 6) {
+            if sessionVocabulary > 0 { sessionBadge("\(sessionVocabulary) new words", tint: .orange) }
+            if sessionKanji > 0 { sessionBadge("\(sessionKanji) new kanji", tint: .orange) }
+            if sessionGrammar > 0 { sessionBadge("\(sessionGrammar) new grammar", tint: .orange) }
+            if sessionReviews > 0 { sessionBadge("\(sessionReviews) review", tint: .secondary) }
         }
+        .lineLimit(1)
+        .minimumScaleFactor(0.8)
+    }
+
+    private func sessionBadge(_ text: String, tint: Color) -> some View {
+        Text(text)
+            .font(.caption2.weight(.semibold).monospacedDigit())
+            .foregroundStyle(tint)
+            .padding(.horizontal, 8)
+            .padding(.vertical, 4)
+            .background(tint.opacity(0.14), in: Capsule())
+            .contentTransition(.numericText())
     }
 
     private func goalPill(_ title: String, _ progress: Int, _ target: Int) -> some View {
@@ -474,8 +494,19 @@ struct HomeView: View {
     private var newKanji: Int { min(max(goalKanji - kanjiProgress, 0), 5) }
     private var newTotal: Int { newVocabulary + newGrammar + newKanji }
 
+    /// What the session actually adds. A type whose goal is already met still gets a
+    /// few new items (5 words, 3 kanji, 2 grammar) so sessions never turn into reviews
+    /// only. A goal set to 0 turns that type off.
+    private var sessionVocabulary: Int { goalVocabulary <= 0 ? 0 : (newVocabulary > 0 ? newVocabulary : 5) }
+    private var sessionKanji: Int { goalKanji <= 0 ? 0 : (newKanji > 0 ? newKanji : 3) }
+    private var sessionGrammar: Int { goalGrammar <= 0 ? 0 : (newGrammar > 0 ? newGrammar : 2) }
+    private var sessionNewTotal: Int { sessionVocabulary + sessionKanji + sessionGrammar }
+    private var sessionReviews: Int {
+        min(reviews.dueCount, QuizBuilder.sessionReviewLimit(newCount: sessionNewTotal))
+    }
+
     /// Due reviews plus new items at the selected level, sized to the remaining
-    /// goals. Once goals are met and nothing is due, falls back to extra practice.
+    /// goals. New items always outnumber reviews; extra reviews wait in Review.
     private func makeSession() -> [QuizQuestion] {
         // Finished this level (e.g. before this update)? Start the next one.
         let level = Placement.advanceIfFinished(learned: learned.learnedDates)?.to ?? vocabLevel.rawValue
@@ -488,7 +519,6 @@ struct HomeView: View {
             + grammar.map { "grammar-\($0.id)" }
         let learnedIDs = Set(ids.filter { learned.isLearned($0) })
 
-        let extra = newTotal == 0 && reviews.dueCount == 0
         let session = QuizBuilder.makeDailySession(
             dueIDs: reviews.dueIDs,
             learnedIDs: learnedIDs,
@@ -498,12 +528,12 @@ struct HomeView: View {
             allVocabulary: VocabularyLoader.loadAll(),
             allKanji: KanjiLoader.loadAll(),
             allGrammar: GrammarLoader.loadAll(),
-            newVocabulary: extra ? 5 : newVocabulary,
-            newKanji: extra ? 3 : newKanji,
-            newGrammar: extra ? 2 : newGrammar
+            newVocabulary: sessionVocabulary,
+            newKanji: sessionKanji,
+            newGrammar: sessionGrammar
         )
         // A finished level has nothing new left; keep practising it instead.
-        return session.isEmpty ? QuizBuilder.makeVocabularyQuiz(from: vocabulary) : session
+        return session.isEmpty ? QuizBuilder.makeVocabularyQuiz(from: vocabulary, learnedIDs: learnedIDs) : session
     }
 
     private func loadWordOfDay() {

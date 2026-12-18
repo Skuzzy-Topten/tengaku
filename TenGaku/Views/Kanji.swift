@@ -6,6 +6,8 @@ struct KanjiView: View {
 
     @AppStorage("selectedKanjiLevel") private var selectedLevel: Level = .n5
     @State private var allItems: [KanjiItem] = []
+    /// The next level's kanji, used by Study once this level is all learned.
+    @State private var nextLevelItems: [KanjiItem] = []
     @State private var searchText = ""
 
     enum Level: String, CaseIterable, Identifiable {
@@ -16,6 +18,36 @@ struct KanjiView: View {
         case n1 = "N1"
 
         var id: String { rawValue }
+
+        /// The level after this one (N5 → N4 … N2 → N1); nil for N1.
+        var next: Level? {
+            let all = Self.allCases
+            guard let i = all.firstIndex(of: self), i + 1 < all.count else { return nil }
+            return all[i + 1]
+        }
+    }
+
+    private var learnedIDs: Set<String> { Set(learned.learnedDates.keys) }
+    private var isSearching: Bool { !searchText.trimmingCharacters(in: .whitespaces).isEmpty }
+
+    /// New kanji in this level alone (no backfill).
+    private var listNewCount: Int {
+        QuizBuilder.studyNewCount(kanji: displayedItems, learnedIDs: learnedIDs)
+    }
+
+    /// The next level's kanji, for Study once this level is nearly all learned. Off while searching.
+    private var studyBackfill: [KanjiItem] {
+        isSearching || listNewCount >= 10 ? [] : nextLevelItems
+    }
+
+    /// Shown under Study when this level has no new kanji left.
+    private var backfillNote: String? {
+        guard listNewCount == 0, !displayedItems.isEmpty, !isSearching else { return nil }
+        guard let next = selectedLevel.next,
+              nextLevelItems.contains(where: { !learned.isLearned("kanji-\($0.id)") }) else {
+            return "All \(selectedLevel.rawValue) kanji learned 🎉"
+        }
+        return "All \(selectedLevel.rawValue) kanji learned · new kanji come from \(next.rawValue)"
     }
 
     private var displayedItems: [KanjiItem] {
@@ -75,7 +107,7 @@ struct KanjiView: View {
                 } else {
                     if displayedItems.count >= 4 {
                         NavigationLink {
-                            QuizView { QuizBuilder.makeKanjiQuiz(from: displayedItems, learnedIDs: Set(learned.learnedDates.keys)) }
+                            QuizView { QuizBuilder.makeKanjiQuiz(from: displayedItems, learnedIDs: learnedIDs, backfill: studyBackfill) }
                         } label: {
                             HStack(spacing: 8) {
                                 Image("icon-play")
@@ -84,6 +116,7 @@ struct KanjiView: View {
                                     .aspectRatio(contentMode: .fit)
                                     .frame(width: 14, height: 14)
                                 Text("Study")
+                                StudyNewBadge(count: QuizBuilder.studyNewCount(kanji: displayedItems, learnedIDs: learnedIDs, backfill: studyBackfill))
                             }
                             .font(.subheadline.weight(.semibold))
                             .foregroundStyle(Color(.systemBackground))
@@ -93,6 +126,13 @@ struct KanjiView: View {
                         }
                         .buttonStyle(.pressable)
                         .tapSound(.press)
+
+                        if let note = backfillNote {
+                            Label(note, systemImage: "sparkles")
+                                .font(.caption)
+                                .foregroundStyle(.secondary)
+                                .frame(maxWidth: .infinity, alignment: .center)
+                        }
                     }
 
                     HStack {
@@ -154,6 +194,7 @@ struct KanjiView: View {
             .searchable(text: $searchText, placement: .navigationBarDrawer(displayMode: .always), prompt: "Search kanji")
             .task(id: selectedLevel) {
                 allItems = KanjiLoader.load(level: selectedLevel.rawValue)
+                nextLevelItems = selectedLevel.next.map { KanjiLoader.load(level: $0.rawValue) } ?? []
             }
         }
     }

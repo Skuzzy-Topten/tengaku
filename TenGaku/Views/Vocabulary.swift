@@ -8,7 +8,40 @@ struct VocabularyView: View {
     @AppStorage("selectedDifficulty") private var selectedDifficulty: Difficulty = .basic
 
     @State private var allItems: [VocabularyItem] = []
+    /// The next level's words, used by Study once this level is all learned.
+    @State private var nextLevelItems: [VocabularyItem] = []
     @State private var searchText = ""
+
+    private var learnedIDs: Set<String> { Set(learned.learnedDates.keys) }
+
+    /// New words in the selected list alone (no backfill).
+    private var listNewCount: Int {
+        QuizBuilder.studyNewCount(vocabulary: filteredItems, learnedIDs: learnedIDs)
+    }
+
+    /// Other difficulties at this level (harder ones first), then the next level.
+    /// Study takes new words from here once the selected list is nearly all learned.
+    /// Off while searching.
+    private var studyBackfill: [VocabularyItem] {
+        guard searchText.trimmingCharacters(in: .whitespaces).isEmpty, listNewCount < 10 else { return [] }
+        let tiers = Difficulty.allCases
+        guard let index = tiers.firstIndex(of: selectedDifficulty) else { return [] }
+        let order = tiers[(index + 1)...] + tiers[..<index]
+        return order.flatMap { tier in allItems.filter { $0.tier == tier.rawValue.lowercased() } } + nextLevelItems
+    }
+
+    /// Shown under Study when the selected list has no new words left.
+    private var backfillNote: String? {
+        guard listNewCount == 0, !filteredItems.isEmpty, searchText.trimmingCharacters(in: .whitespaces).isEmpty else { return nil }
+        let nextLevelIDs = Set(nextLevelItems.map(\.id))
+        guard let source = studyBackfill.first(where: { !learned.isLearned("vocab-\($0.id)") }) else {
+            return "All \(selectedLevel.rawValue) words learned 🎉"
+        }
+        if nextLevelIDs.contains(source.id), let next = selectedLevel.next {
+            return "All \(selectedLevel.rawValue) words learned · new words come from \(next.rawValue)"
+        }
+        return "All \(selectedDifficulty.rawValue) words learned · new words come from \(source.tier.capitalized)"
+    }
 
     private var filteredItems: [VocabularyItem] {
         let base = allItems.filter { $0.tier == selectedDifficulty.rawValue.lowercased() }
@@ -31,6 +64,13 @@ struct VocabularyView: View {
         case n1 = "N1"
 
         var id: String { rawValue }
+
+        /// The level after this one (N5 → N4 … N2 → N1); nil for N1.
+        var next: Level? {
+            let all = Self.allCases
+            guard let i = all.firstIndex(of: self), i + 1 < all.count else { return nil }
+            return all[i + 1]
+        }
     }
 
     enum Difficulty: String, CaseIterable, Identifiable {
@@ -107,7 +147,7 @@ struct VocabularyView: View {
                 } else {
                     if filteredItems.count >= 4 {
                         NavigationLink {
-                            QuizView { QuizBuilder.makeVocabularyQuiz(from: filteredItems, learnedIDs: Set(learned.learnedDates.keys)) }
+                            QuizView { QuizBuilder.makeVocabularyQuiz(from: filteredItems, learnedIDs: learnedIDs, backfill: studyBackfill) }
                         } label: {
                             HStack(spacing: 8) {
                                 Image("icon-play")
@@ -116,6 +156,7 @@ struct VocabularyView: View {
                                     .aspectRatio(contentMode: .fit)
                                     .frame(width: 14, height: 14)
                                 Text("Study")
+                                StudyNewBadge(count: QuizBuilder.studyNewCount(vocabulary: filteredItems, learnedIDs: learnedIDs, backfill: studyBackfill))
                             }
                             .font(.subheadline.weight(.semibold))
                             .foregroundStyle(Color(.systemBackground))
@@ -125,6 +166,13 @@ struct VocabularyView: View {
                         }
                         .buttonStyle(.pressable)
                         .tapSound(.press)
+
+                        if let note = backfillNote {
+                            Label(note, systemImage: "sparkles")
+                                .font(.caption)
+                                .foregroundStyle(.secondary)
+                                .frame(maxWidth: .infinity, alignment: .center)
+                        }
                     }
 
                     HStack {
@@ -199,6 +247,7 @@ struct VocabularyView: View {
             .searchable(text: $searchText, placement: .navigationBarDrawer(displayMode: .always), prompt: "Search words")
             .task(id: selectedLevel) {
                 allItems = VocabularyLoader.load(level: selectedLevel.rawValue)
+                nextLevelItems = selectedLevel.next.map { VocabularyLoader.load(level: $0.rawValue) } ?? []
             }
         }
     }

@@ -27,6 +27,8 @@ struct QuizQuestion: Identifiable {
     var promptTag: String? = nil
     /// Read aloud after answering (the correct form).
     var answerSpeech: String? = nil
+    /// True when this item hasn't been learned yet; shows a "New" badge instead of "Review".
+    var isNew = false
 }
 
 enum QuizBuilder {
@@ -46,30 +48,91 @@ enum QuizBuilder {
     }
 
     /// Builds a mixed-direction multiple-choice quiz from vocabulary items.
-    nonisolated static func makeVocabularyQuiz(from items: [VocabularyItem], count: Int = 10, learnedIDs: Set<String> = []) -> [QuizQuestion] {
-        let pool = deduped(items, by: \.english)
-        guard pool.count >= 4 else { return [] }
-
-        return newFirst(pool, count: count, learnedIDs: learnedIDs) { "vocab-\($0.id)" }
-            .map { vocabQuestion($0, pool: pool, direction: .randomVocab) }
+    /// `backfill` supplies new items once this list runs low (see `studyPicks`).
+    nonisolated static func makeVocabularyQuiz(from items: [VocabularyItem], count: Int = 10, learnedIDs: Set<String> = [], backfill: [VocabularyItem] = []) -> [QuizQuestion] {
+        let (picks, choices) = studyPicks(items, backfill: backfill, count: count, learnedIDs: learnedIDs, key: \.english) { "vocab-\($0.id)" }
+        return markingNew(learnedIDs, picks.map { vocabQuestion($0, pool: choices, direction: .randomVocab) })
     }
 
     /// Builds a mixed-direction multiple-choice quiz from kanji items.
-    nonisolated static func makeKanjiQuiz(from items: [KanjiItem], count: Int = 10, learnedIDs: Set<String> = []) -> [QuizQuestion] {
-        let pool = deduped(items) { kanjiMeaning($0) }
-        guard pool.count >= 4 else { return [] }
-
-        return newFirst(pool, count: count, learnedIDs: learnedIDs) { "kanji-\($0.id)" }
-            .map { kanjiQuestion($0, pool: pool, direction: .randomKanji) }
+    nonisolated static func makeKanjiQuiz(from items: [KanjiItem], count: Int = 10, learnedIDs: Set<String> = [], backfill: [KanjiItem] = []) -> [QuizQuestion] {
+        let (picks, choices) = studyPicks(items, backfill: backfill, count: count, learnedIDs: learnedIDs, key: { kanjiMeaning($0) }) { "kanji-\($0.id)" }
+        return markingNew(learnedIDs, picks.map { kanjiQuestion($0, pool: choices, direction: .randomKanji) })
     }
 
     /// Builds a mixed-direction multiple-choice quiz from grammar points.
-    nonisolated static func makeGrammarQuiz(from items: [GrammarItem], count: Int = 10, learnedIDs: Set<String> = []) -> [QuizQuestion] {
-        let pool = deduped(items, by: \.meaning)
-        guard pool.count >= 4 else { return [] }
+    nonisolated static func makeGrammarQuiz(from items: [GrammarItem], count: Int = 10, learnedIDs: Set<String> = [], backfill: [GrammarItem] = []) -> [QuizQuestion] {
+        let (picks, choices) = studyPicks(items, backfill: backfill, count: count, learnedIDs: learnedIDs, key: \.meaning) { "grammar-\($0.id)" }
+        return markingNew(learnedIDs, picks.map { grammarQuestion($0, pool: choices, direction: .randomGrammar) })
+    }
 
-        return newFirst(pool, count: count, learnedIDs: learnedIDs) { "grammar-\($0.id)" }
-            .map { grammarQuestion($0, pool: pool, direction: .randomGrammar) }
+    /// How many new (not yet learned) items a Study quiz would include, backfill included.
+    nonisolated static func studyNewCount(vocabulary items: [VocabularyItem], learnedIDs: Set<String>, count: Int = 10, backfill: [VocabularyItem] = []) -> Int {
+        newCount(items, backfill: backfill, count: count, learnedIDs: learnedIDs, key: \.english) { "vocab-\($0.id)" }
+    }
+
+    nonisolated static func studyNewCount(kanji items: [KanjiItem], learnedIDs: Set<String>, count: Int = 10, backfill: [KanjiItem] = []) -> Int {
+        newCount(items, backfill: backfill, count: count, learnedIDs: learnedIDs, key: { kanjiMeaning($0) }) { "kanji-\($0.id)" }
+    }
+
+    nonisolated static func studyNewCount(grammar items: [GrammarItem], learnedIDs: Set<String>, count: Int = 10, backfill: [GrammarItem] = []) -> Int {
+        newCount(items, backfill: backfill, count: count, learnedIDs: learnedIDs, key: \.meaning) { "grammar-\($0.id)" }
+    }
+
+    /// Picks a Study quiz: new items from the list first (in list order), then new items
+    /// from `backfill` (the rest of the level, then the next level), and learned items
+    /// only to fill what's left. `choices` is the pool wrong answers are drawn from.
+    nonisolated private static func studyPicks<T>(
+        _ items: [T], backfill: [T], count: Int, learnedIDs: Set<String>,
+        key: (T) -> String, id: (T) -> String
+    ) -> (picks: [T], choices: [T]) {
+        let pool = deduped(items, by: key)
+        guard pool.count >= 4 else { return ([], []) }
+
+        let unlearned = pool.filter { !learnedIDs.contains(id($0)) }
+        let extra = unlearned.count >= count ? [] : backfillItems(pool: pool, backfill: backfill, learnedIDs: learnedIDs, key: key, id: id)
+        let learnedItems = pool.filter { learnedIDs.contains(id($0)) }.shuffled()
+        let picks = Array((unlearned.prefix(count) + extra.prefix(count) + learnedItems).prefix(count)).shuffled()
+        return (picks, pool + extra.prefix(count))
+    }
+
+    nonisolated private static func newCount<T>(
+        _ items: [T], backfill: [T], count: Int, learnedIDs: Set<String>,
+        key: (T) -> String, id: (T) -> String
+    ) -> Int {
+        let pool = deduped(items, by: key)
+        guard pool.count >= 4 else { return 0 }
+        let own = pool.filter { !learnedIDs.contains(id($0)) }.count
+        guard own < count else { return count }
+        return min(own + backfillItems(pool: pool, backfill: backfill, learnedIDs: learnedIDs, key: key, id: id).count, count)
+    }
+
+    /// Unlearned items from `backfill` that aren't in `pool` and don't share its answers.
+    nonisolated private static func backfillItems<T>(
+        pool: [T], backfill: [T], learnedIDs: Set<String>,
+        key: (T) -> String, id: (T) -> String
+    ) -> [T] {
+        guard !backfill.isEmpty else { return [] }
+        let used = Set(pool.map(key))
+        return deduped(backfill, by: key).filter {
+            !used.contains(key($0)) && !learnedIDs.contains(id($0))
+        }
+    }
+
+    /// Flags each question that isn't learned yet so the quiz can show a "New" badge.
+    nonisolated private static func markingNew(_ learnedIDs: Set<String>, _ questions: [QuizQuestion]) -> [QuizQuestion] {
+        questions.map { question in
+            var q = question
+            q.isNew = !learnedIDs.contains(q.learnedID)
+            return q
+        }
+    }
+
+    /// How many due reviews today's session includes next to `newCount` new items.
+    /// Reviews are capped at about half the new items (at least 3) so new items always
+    /// outnumber reviews; the rest wait in the Review session. With nothing new, up to 15.
+    nonisolated static func sessionReviewLimit(newCount: Int) -> Int {
+        newCount == 0 ? 15 : max((newCount + 1) / 2, 3)
     }
 
     /// Builds a kana drill: read the kana and pick its romaji, pick the kana for
@@ -173,13 +236,6 @@ enum QuizBuilder {
         newKanji: Int,
         newGrammar: Int
     ) -> [QuizQuestion] {
-        let reviews = makeReviewQuiz(
-            dueIDs: dueIDs,
-            vocabulary: allVocabulary,
-            kanji: allKanji,
-            grammar: allGrammar
-        )
-
         var fresh: [QuizQuestion] = []
 
         let vocabPool = deduped(vocabulary, by: \.english)
@@ -206,7 +262,20 @@ enum QuizBuilder {
                 .map { grammarQuestion($0, pool: grammarPool, direction: .randomGrammar) }
         }
 
-        return reviews + fresh.shuffled()
+        for i in fresh.indices { fresh[i].isNew = true }
+
+        // An item missed earlier today is both "due" and still unlearned; ask it once, as new.
+        let freshIDs = Set(fresh.map(\.learnedID))
+        let reviews = makeReviewQuiz(
+            dueIDs: dueIDs.filter { !freshIDs.contains($0) },
+            vocabulary: allVocabulary,
+            kanji: allKanji,
+            grammar: allGrammar,
+            count: sessionReviewLimit(newCount: fresh.count)
+        )
+
+        // Mix them so new items show up throughout instead of after a block of reviews.
+        return (reviews + fresh).shuffled()
     }
 
     /// How many new items today's session could still teach at a level, using the

@@ -77,11 +77,15 @@ struct QuizView: View {
         VStack(spacing: 20) {
             GrowingProgressBar(fraction: Double(index + 1) / Double(questions.count))
 
-            Text("Question \(index + 1) of \(questions.count)")
-                .font(.footnote)
-                .foregroundColor(.secondary)
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .contentTransition(.numericText(value: Double(index)))
+            HStack {
+                Text("Question \(index + 1) of \(questions.count)")
+                    .font(.footnote)
+                    .foregroundColor(.secondary)
+                    .contentTransition(.numericText(value: Double(index)))
+                Spacer()
+                learningBadge(question)
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
 
             ZStack {
                 VStack(spacing: 10) {
@@ -179,8 +183,31 @@ struct QuizView: View {
         }
     }
 
+    /// "✨ New word / kanji / grammar" for items you're learning for the first time,
+    /// "Review" for ones you've learned. Kana drills, conjugation and retry rounds
+    /// don't track learning, so they get no badge.
+    @ViewBuilder
+    private func learningBadge(_ question: QuizQuestion) -> some View {
+        if question.tracksProgress && question.marksLearned {
+            let kind = question.learnedID.hasPrefix("kanji-") ? "kanji"
+                : question.learnedID.hasPrefix("grammar-") ? "grammar" : "word"
+            let tint = question.isNew ? Color.orange : Color.secondary
+            Label(question.isNew ? "New \(kind)" : "Review",
+                  systemImage: question.isNew ? "sparkles" : "arrow.clockwise")
+                .font(.footnote.weight(.bold))
+                .foregroundStyle(question.isNew ? Color.white : tint)
+                .padding(.horizontal, 10)
+                .padding(.vertical, 5)
+                .background(question.isNew ? tint : tint.opacity(0.15), in: Capsule())
+                .transition(.scale.combined(with: .opacity))
+                .id("badge-\(question.id)")
+        }
+    }
+
     @ViewBuilder
     private func promptContent(_ question: QuizQuestion) -> some View {
+        // Learning items (words, kanji, grammar) say whether they're new or a review.
+        // The badge itself is shown in the header row (see `learningBadge`).
         if let tag = question.promptTag {
             Text(tag)
                 .font(.caption.weight(.semibold))
@@ -468,6 +495,7 @@ struct QuizView: View {
             copy.explanation = question.explanation
             copy.promptTag = question.promptTag
             copy.answerSpeech = question.answerSpeech
+            copy.isNew = question.isNew
             return copy
         }
         start(retry, retry: true)
@@ -629,6 +657,22 @@ struct QuizView: View {
         }
         if finished && !isRetry {
             onFinish?(score, questions.count)
+        }
+    }
+}
+
+/// "N new" pill shown inside a Study button; hidden when the quiz has nothing new.
+struct StudyNewBadge: View {
+    let count: Int
+
+    var body: some View {
+        if count > 0 {
+            Text("\(count) new")
+                .font(.caption2.weight(.bold).monospacedDigit())
+                .foregroundStyle(.white)
+                .padding(.horizontal, 7)
+                .padding(.vertical, 2)
+                .background(Color.orange, in: Capsule())
         }
     }
 }

@@ -7,6 +7,8 @@ struct GrammarView: View {
     @AppStorage("selectedGrammarLevel") private var selectedLevel: Level = .n5
     @State private var selectedCategory: String = "All"
     @State private var allItems: [GrammarItem] = []
+    /// The next level's grammar, used by Study once this level is all learned.
+    @State private var nextLevelItems: [GrammarItem] = []
     @State private var searchText = ""
 
     enum Level: String, CaseIterable, Identifiable {
@@ -17,6 +19,42 @@ struct GrammarView: View {
         case n1 = "N1"
 
         var id: String { rawValue }
+
+        /// The level after this one (N5 → N4 … N2 → N1); nil for N1.
+        var next: Level? {
+            let all = Self.allCases
+            guard let i = all.firstIndex(of: self), i + 1 < all.count else { return nil }
+            return all[i + 1]
+        }
+    }
+
+    private var learnedIDs: Set<String> { Set(learned.learnedDates.keys) }
+    private var isSearching: Bool { !searchText.trimmingCharacters(in: .whitespaces).isEmpty }
+
+    /// New grammar points in the selected list alone (no backfill).
+    private var listNewCount: Int {
+        QuizBuilder.studyNewCount(grammar: filteredItems, learnedIDs: learnedIDs)
+    }
+
+    /// Other categories at this level, then the next level. Study takes new points
+    /// from here once the selected list is nearly all learned. Off while searching.
+    private var studyBackfill: [GrammarItem] {
+        guard !isSearching, listNewCount < 10 else { return [] }
+        let otherCategories = selectedCategory == "All" ? [] : allItems.filter { $0.category != selectedCategory }
+        return otherCategories + nextLevelItems
+    }
+
+    /// Shown under Study when the selected list has no new grammar left.
+    private var backfillNote: String? {
+        guard listNewCount == 0, !filteredItems.isEmpty, !isSearching else { return nil }
+        let nextLevelIDs = Set(nextLevelItems.map(\.id))
+        guard let source = studyBackfill.first(where: { !learned.isLearned("grammar-\($0.id)") }) else {
+            return "All \(selectedLevel.rawValue) grammar learned 🎉"
+        }
+        if nextLevelIDs.contains(source.id), let next = selectedLevel.next {
+            return "All \(selectedLevel.rawValue) grammar learned · new grammar comes from \(next.rawValue)"
+        }
+        return "All \(selectedCategory) learned · new grammar comes from other categories"
     }
 
     private var categories: [String] {
@@ -106,7 +144,7 @@ struct GrammarView: View {
                 } else {
                     if filteredItems.count >= 4 {
                         NavigationLink {
-                            QuizView { QuizBuilder.makeGrammarQuiz(from: filteredItems, learnedIDs: Set(learned.learnedDates.keys)) }
+                            QuizView { QuizBuilder.makeGrammarQuiz(from: filteredItems, learnedIDs: learnedIDs, backfill: studyBackfill) }
                         } label: {
                             HStack(spacing: 8) {
                                 Image("icon-play")
@@ -115,6 +153,7 @@ struct GrammarView: View {
                                     .aspectRatio(contentMode: .fit)
                                     .frame(width: 14, height: 14)
                                 Text("Study")
+                                StudyNewBadge(count: QuizBuilder.studyNewCount(grammar: filteredItems, learnedIDs: learnedIDs, backfill: studyBackfill))
                             }
                             .font(.subheadline.weight(.semibold))
                             .foregroundStyle(Color(.systemBackground))
@@ -124,6 +163,13 @@ struct GrammarView: View {
                         }
                         .buttonStyle(.pressable)
                         .tapSound(.press)
+
+                        if let note = backfillNote {
+                            Label(note, systemImage: "sparkles")
+                                .font(.caption)
+                                .foregroundStyle(.secondary)
+                                .frame(maxWidth: .infinity, alignment: .center)
+                        }
                     }
 
                     HStack {
@@ -176,6 +222,7 @@ struct GrammarView: View {
             .searchable(text: $searchText, placement: .navigationBarDrawer(displayMode: .always), prompt: "Search grammar")
             .task(id: selectedLevel) {
                 allItems = GrammarLoader.load(level: selectedLevel.rawValue)
+                nextLevelItems = selectedLevel.next.map { GrammarLoader.load(level: $0.rawValue) } ?? []
                 selectedCategory = "All"
             }
         }
